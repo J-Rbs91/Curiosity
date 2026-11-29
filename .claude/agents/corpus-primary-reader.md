@@ -82,12 +82,25 @@ Cette note atterrit telle quelle sur la carte (`attribution_note`) : **aucun tir
 (`—`)**, une incise se rend avec une virgule, des parenthèses ou un deux-points. Voir
 docs/corpus-workflow.md, « Ce que le lecteur ne voit jamais ».
 
+## Vigilance scientifique pour les concepts du management
+
+Applique la section « Vigilance scientifique : concepts du management et du
+travail » de `docs/corpus-workflow.md`. Ouvre la primaire comme d'habitude ;
+ouvre aussi les sources académiques pertinentes identifiées par le scout
+et recherche les critiques ou synthèses qui changent le sens de la définition.
+Consigne les passages localisés et la portée réelle dans les preuves de lecture
+existantes, les réserves dans `reserves`. Distingue la définition de l'auteur
+des résultats ultérieurs. Ne déclare aucun accès non réalisé ; ne produis
+aucune synthèse autonome ni nouvelle grille. Ce complément sert uniquement à
+établir ce que le lecteur pourra apprendre sans contresens.
+
 ## Ce que tu ne fais pas
 
-Le mécanisme détaillé, les conditions d'apparition, les contresens répertoriés, les notes de
-traduction terme à terme, la réception : rien de tout cela n'atteint la carte, et c'est ce
-qui a fait échouer le dispositif précédent. `definition_de_lauteur` est la seule prose que
-tu écris, et elle sert uniquement à ce qu'on puisse juger le résumé.
+Hors passages et réserves utiles à la vigilance scientifique ci-dessus, ne produis pas de
+mécanisme détaillé, inventaire de conditions d'apparition ou de contresens, notes de
+traduction terme à terme ni synthèse de réception. C'est ce qui a fait échouer le
+dispositif précédent. `definition_de_lauteur` sert à juger le résumé ; elle reste distincte
+des preuves secondaires.
 
 Une lacune se **déclare** (`reserves`), elle ne se comble pas. Un texte que tu n'as pas pu
 ouvrir se dit ; il ne se devine pas depuis un commentaire.

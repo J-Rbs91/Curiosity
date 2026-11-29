@@ -35,6 +35,63 @@ notes, statistiques et exemples historiques.
 rapport d'audit pour constituer la file. Les rapports historiques ont été
 supprimés. Ne les recrée pas.
 
+## 1 bis. Priorité éditoriale active : sciences du management
+
+À défaut d'une priorité explicite dans les arguments, consacre la recherche et
+l'enrichissement en priorité aux mécanismes psychologiques, collectifs et
+organisationnels du management. Cette priorité reste active d'une nuit à l'autre
+jusqu'à décision contraire du propriétaire ; elle ne ferme aucun des onze
+domaines ni ne crée une nouvelle discipline ou taxonomie.
+
+Commence par la couverture effective du corpus et ses approfondissements, puis
+demande à `corpus-scout` de cartographier les angles morts à partir de handbooks,
+revues de référence et travaux académiques. Explore en priorité
+`work-psychology` et `organizational-sociology`, et les domaines voisins selon
+l'objet scientifique réel. Les axes suivants sont des questions de recherche,
+non une liste fermée de concepts à publier ni des thèmes à déclarer d'avance :
+
+- Motivation, engagement, autonomie, reconnaissance, justice et contrat
+  psychologique ; conception du travail et effets des incitations.
+- Leadership, autorité, pouvoir, délégation, coordination, structures,
+  répartition des responsabilités et mécanismes de contrôle.
+- Confiance, sécurité psychologique, coopération, dynamique de groupe,
+  conflits, feedback, prise de parole et silence organisationnel.
+- Apprentissage individuel et collectif, transmission des compétences,
+  changement organisationnel, résistance, culture et socialisation.
+- Charge de travail, stress, épuisement, soutien social et rapports entre
+  conditions de travail, santé et performance.
+- Jugement managérial, décisions collectives, biais, objectifs, évaluation
+  de la performance et conséquences non intentionnelles du pilotage.
+
+Écarte les doublons conceptuels, même sous une autre traduction ou attribution.
+Réutilise les cartes validées, les dossiers de preuve et la cartographie
+existante comme points de départ et précédents de méthode, jamais comme
+preuve de nouveaux faits. Si le champ est mal couvert, rafraîchis sa
+cartographie avec le scout selon `corpus/perimeter.md` ; ne recommence pas une
+cartographie encore pertinente chaque nuit.
+
+Applique la section « Vigilance scientifique : concepts du management et du
+travail » de `docs/corpus-workflow.md` à la recherche, à la rédaction et au
+contrôle indépendant, y compris aux approfondissements. Le scout identifie
+les sources de réception, de synthèse et de critique ; le lecteur les ouvre
+et documente les preuves utiles avant de déléguer aux rédacteurs. Pour une
+carte déjà validée, si la matière manque, complète les sources par la chaîne
+documentaire et fais revalider toute modification de la carte mère avant
+l'approfondissement. Ne demande pas aux rédacteurs de chercher eux-mêmes.
+Les thèmes nouveaux ne se déclarent qu'après cartographie, selon
+`corpus/perimeter.md`.
+
+Traite d'abord les cartes validées sans approfondissement, en privilégiant
+celles liées à ces axes, sans abandonner la file existante. Ensuite, privilégie
+les nouveaux concepts structurants manquants de ce champ et leur
+approfondissement par le pipeline existant, ainsi que les enrichissements
+substantiels des textes déjà publiés qui éclairent ces mécanismes.
+Ne bascule vers un autre champ que si aucune contribution prioritaire
+vérifiable n'a été trouvée après une recherche réelle, ou pour une correction
+factuelle nécessaire. Aucun quota, aucune baisse des exigences documentaires,
+aucun audit de substitution. Les contrôles, projections, règles de publication
+et de qualification ci-dessous restent inchangés.
+
 ## 2. Chercher activement du contenu nouveau
 
 Avant de choisir une réécriture, cherche ce qui pourrait **ajouter de la
@@ -97,6 +154,18 @@ d'audit de substitution.
   `corpus/validated/` qu'après PASS indépendant. Une réécriture d'un
   approfondissement exige `FACTCHECK_PASS` sur le SHA exact et `ACCEPT`
   du reviewer indépendant ; sur échec, restaure uniquement l'ancien texte.
+- Pour chaque nouvel approfondissement produit dans ce lot, avant projection
+  finale, réutilise le contrôle factuel existant de
+  `corpus/deepenings/FACTCHECK_PROTOCOL.md` : `--prepare --only=<id>`, mapper,
+  `--bundle --only=<id>`, verifier indépendant puis `--gate --only=<id>`
+  via `npm run corpus:factcheck`. Exige `FACTCHECK_PASS` lié au SHA-256 exact.
+  Réutilise `corpus-deepening-auditor` avec le pack de ce texte pour un PASS
+  pédagogique indépendant (pas de comparaison à une version inexistante).
+  Applique les limites de correction du workflow `/corpus-deepening-audit` ;
+  après toute modification, refais les contrôles sur la nouvelle version.
+  En cas d'échec non résolu, retire uniquement le nouveau texte non publié,
+  garde la carte validée et ses preuves utiles, puis nettoie les artefacts.
+  Le contrôle ne constitue pas un chantier d'audit historique.
 - Vérifie séparément la qualité pédagogique : chaque section doit ajouter
   une compréhension nouvelle au lieu de paraphraser la précédente.
 - Effectue les projections via `npm run corpus:build` et
