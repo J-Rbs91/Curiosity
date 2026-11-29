@@ -35,6 +35,51 @@ notes, statistiques et exemples historiques.
 rapport d'audit pour constituer la file. Les rapports historiques ont été
 supprimés. Ne les recrée pas.
 
+## 1 bis. Priorité éditoriale active : sciences du management
+
+À défaut d'une priorité explicite dans les arguments, consacre la recherche et
+l'enrichissement en priorité aux mécanismes psychologiques, collectifs et
+organisationnels du management. Cette priorité reste active d'une nuit à l'autre
+jusqu'à décision contraire du propriétaire ; elle ne ferme aucun des onze
+domaines ni ne crée une nouvelle discipline ou taxonomie.
+
+Commence par la couverture effective du corpus et ses approfondissements, puis
+demande à `corpus-scout` de cartographier les angles morts à partir de handbooks,
+revues de référence et travaux académiques. Explore en priorité
+`work-psychology` et `organizational-sociology`, et les domaines voisins selon
+l'objet scientifique réel. Les axes suivants sont des questions de recherche,
+non une liste fermée de concepts à publier ni des thèmes à déclarer d'avance :
+
+- Motivation, engagement, autonomie, reconnaissance, justice et contrat
+  psychologique ; conception du travail et effets des incitations.
+- Leadership, autorité, pouvoir, délégation, coordination, structures,
+  répartition des responsabilités et mécanismes de contrôle.
+- Confiance, sécurité psychologique, coopération, dynamique de groupe,
+  conflits, feedback, prise de parole et silence organisationnel.
+- Apprentissage individuel et collectif, transmission des compétences,
+  changement organisationnel, résistance, culture et socialisation.
+- Charge de travail, stress, épuisement, soutien social et rapports entre
+  conditions de travail, santé et performance.
+- Jugement managérial, décisions collectives, biais, objectifs, évaluation
+  de la performance et conséquences non intentionnelles du pilotage.
+
+Écarte les doublons conceptuels, même sous une autre traduction ou attribution.
+Distingue théories, résultats empiriques, limites et conditions de validité ;
+ne transforme pas un modèle populaire ou un conseil de management en fait
+scientifique. Les thèmes nouveaux ne se déclarent qu'après cartographie,
+selon `corpus/perimeter.md`.
+
+Traite d'abord les cartes validées sans approfondissement, en privilégiant
+celles liées à ces axes, sans abandonner la file existante. Ensuite, privilégie
+les nouveaux concepts structurants manquants de ce champ et leur
+approfondissement par le pipeline existant, ainsi que les enrichissements
+substantiels des textes déjà publiés qui éclairent ces mécanismes.
+Ne bascule vers un autre champ que si aucune contribution prioritaire
+vérifiable n'a été trouvée après une recherche réelle, ou pour une correction
+factuelle nécessaire. Aucun quota, aucune baisse des exigences documentaires,
+aucun audit de substitution. Les contrôles, projections, règles de publication
+et de qualification ci-dessous restent inchangés.
+
 ## 2. Chercher activement du contenu nouveau
 
 Avant de choisir une réécriture, cherche ce qui pourrait **ajouter de la
