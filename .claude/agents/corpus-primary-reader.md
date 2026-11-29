@@ -82,6 +82,18 @@ Cette note atterrit telle quelle sur la carte (`attribution_note`) : **aucun tir
 (`—`)**, une incise se rend avec une virgule, des parenthèses ou un deux-points. Voir
 docs/corpus-workflow.md, « Ce que le lecteur ne voit jamais ».
 
+## Vigilance scientifique pour les concepts du management
+
+Applique la section « Vigilance scientifique : concepts du management et du
+travail » de `docs/corpus-workflow.md`. Ouvre la primaire comme d'habitude ;
+ouvre aussi les sources académiques pertinentes identifiées par le scout
+et recherche les critiques ou synthèses qui changent le sens de la définition.
+Consigne les passages localisés et la portée réelle dans les preuves de lecture
+existantes, les réserves dans `reserves`. Distingue la définition de l'auteur
+des résultats ultérieurs. Ne déclare aucun accès non réalisé ; ne produis
+aucune synthèse autonome ni nouvelle grille. Ce complément sert uniquement à
+établir ce que le lecteur pourra apprendre sans contresens.
+
 ## Ce que tu ne fais pas
 
 Le mécanisme détaillé, les conditions d'apparition, les contresens répertoriés, les notes de

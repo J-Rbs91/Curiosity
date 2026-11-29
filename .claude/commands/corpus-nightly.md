@@ -64,10 +64,22 @@ non une liste fermée de concepts à publier ni des thèmes à déclarer d'avanc
   de la performance et conséquences non intentionnelles du pilotage.
 
 Écarte les doublons conceptuels, même sous une autre traduction ou attribution.
-Distingue théories, résultats empiriques, limites et conditions de validité ;
-ne transforme pas un modèle populaire ou un conseil de management en fait
-scientifique. Les thèmes nouveaux ne se déclarent qu'après cartographie,
-selon `corpus/perimeter.md`.
+Réutilise les cartes validées, les dossiers de preuve et la cartographie
+existante comme points de départ et précédents de méthode, jamais comme
+preuve de nouveaux faits. Si le champ est mal couvert, rafraîchis sa
+cartographie avec le scout selon `corpus/perimeter.md` ; ne recommence pas une
+cartographie encore pertinente chaque nuit.
+
+Applique la section « Vigilance scientifique : concepts du management et du
+travail » de `docs/corpus-workflow.md` à la recherche, à la rédaction et au
+contrôle indépendant, y compris aux approfondissements. Le scout identifie
+les sources de réception, de synthèse et de critique ; le lecteur les ouvre
+et documente les preuves utiles avant de déléguer aux rédacteurs. Pour une
+carte déjà validée, si la matière manque, complète les sources par la chaîne
+documentaire et fais revalider toute modification de la carte mère avant
+l'approfondissement. Ne demande pas aux rédacteurs de chercher eux-mêmes.
+Les thèmes nouveaux ne se déclarent qu'après cartographie, selon
+`corpus/perimeter.md`.
 
 Traite d'abord les cartes validées sans approfondissement, en privilégiant
 celles liées à ces axes, sans abandonner la file existante. Ensuite, privilégie
@@ -142,6 +154,18 @@ d'audit de substitution.
   `corpus/validated/` qu'après PASS indépendant. Une réécriture d'un
   approfondissement exige `FACTCHECK_PASS` sur le SHA exact et `ACCEPT`
   du reviewer indépendant ; sur échec, restaure uniquement l'ancien texte.
+- Pour chaque nouvel approfondissement produit dans ce lot, avant projection
+  finale, réutilise le contrôle factuel existant de
+  `corpus/deepenings/FACTCHECK_PROTOCOL.md` : `--prepare --only=<id>`, mapper,
+  `--bundle --only=<id>`, verifier indépendant puis `--gate --only=<id>`
+  via `npm run corpus:factcheck`. Exige `FACTCHECK_PASS` lié au SHA-256 exact.
+  Réutilise `corpus-deepening-auditor` avec le pack de ce texte pour un PASS
+  pédagogique indépendant (pas de comparaison à une version inexistante).
+  Applique les limites de correction du workflow `/corpus-deepening-audit` ;
+  après toute modification, refais les contrôles sur la nouvelle version.
+  En cas d'échec non résolu, retire uniquement le nouveau texte non publié,
+  garde la carte validée et ses preuves utiles, puis nettoie les artefacts.
+  Le contrôle ne constitue pas un chantier d'audit historique.
 - Vérifie séparément la qualité pédagogique : chaque section doit ajouter
   une compréhension nouvelle au lieu de paraphraser la précédente.
 - Effectue les projections via `npm run corpus:build` et

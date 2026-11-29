@@ -209,6 +209,54 @@ d'autre.
 Le test qui discrimine, à poser avant de valider le geste : **est-ce que je viens de
 répondre à la question, ou de la rendre plus petite ?**
 
+### Vigilance scientifique : concepts du management et du travail
+
+La fidélité au texte fondateur ne prouve pas la validité actuelle d'une théorie.
+Pour les concepts psychologiques, collectifs et organisationnels traités dans
+l'enrichissement management, applique les règles suivantes aux **seules
+affirmations destinées au lecteur**, sans nouveau dossier obligatoire ni grille
+de notation. Elles précisent le contrôle de la prose (§5), sans remplacer
+les quatre questions, les verdicts, le schéma ou les plafonds existants.
+
+- **Nature de l'énoncé.** Distingue définition, modèle théorique, hypothèse,
+  observation empirique, relation causale établie et prescription normative.
+  Une théorie historique ou controversée est enseignable comme telle, jamais
+  comme une loi démontrée. La popularité n'est pas une preuve.
+- **État de la recherche.** En complément du texte fondateur intégralement
+  consulté, cherche activement les synthèses académiques pertinentes, revues
+  systématiques, méta-analyses, réplications, critiques et travaux contradictoires
+  dans les bases existantes, en français et en langue originale. Ouvre les
+  textes qui peuvent réellement modifier l'interprétation. Une citation par
+  un tiers, un DOI ou un résumé indexé n'établit pas leur contenu. L'absence
+  de résultat ou d'accès n'établit ni consensus ni réfutation.
+- **Qualité et portée.** Pèse l'adéquation du plan d'étude, des mesures, de la
+  population, du contexte professionnel et du niveau d'analyse (individu,
+  équipe, organisation). Ne convertis pas une association en causalité, une
+  moyenne en règle individuelle, une intention en effet, une expérience
+  locale en loi universelle. Une méta-analyse ne garantit pas à elle seule
+  la causalité ; considère hétérogénéité et limites si elles changent le sens.
+- **Attribution et traduction.** Distingue formulation originale, évolution
+  du concept et vulgarisation ultérieure. Préserve le sens des termes dans
+  leur contexte, y compris les différences entre concepts proches.
+- **Décision éditoriale.** Une limite déterminante pour comprendre l'accroche
+  ou le résumé doit être perceptible dès la carte, par une formulation
+  exacte et proportionnée. Ne reporte pas un contresens dans l'approfondissement.
+  Si la qualification ne tient pas honnêtement dans les plafonds, resserre
+  sur le mécanisme distinctif établi ; si ce n'est pas possible, diffère la
+  carte. Ne supprime pas une nuance essentielle pour respecter une longueur.
+
+Le scout recherche les pistes, le lecteur ouvre les preuves utiles et le
+rédacteur ne s'appuie que sur les lectures effectivement documentées. Les
+références, passages localisés et réserves qui soutiennent une affirmation
+ou une nuance lecteur rejoignent les sources, notes et preuves existantes,
+avec leur niveau d'accès réel. Pas d'archive de recherches infructueuses
+hors réserves nécessaires à la reprise. Le contrôleur aveugle recherche
+indépendamment les objections susceptibles de changer le sens de la carte ;
+une implication trompeuse relève de `prose: deborde` et de REWORK, même si
+la phrase peut être rapprochée d'une source historique. Il ne reçoit aucun
+raisonnement amont supplémentaire. Si une correction ne suffit pas dans les
+deux tours existants, ne publie pas.
+
 ---
 
 ## 4. La chaîne — quatre agents

@@ -30,6 +30,19 @@ comme une affirmation à vérifier.
    pas ? C'est la seule question qui porte sur nos mots, et la plus facile à manquer :
    un adjectif suffit. → `fidele` / `deborde` / `trop-etroite`
 
+## Vigilance scientifique pour les concepts du management
+
+Lis la section « Vigilance scientifique : concepts du management et du travail »
+de `docs/corpus-workflow.md`. Sans recevoir de dossier amont, recherche toi-même
+les travaux contradictoires et synthèses pertinents qui pourraient modifier le
+sens de l'accroche et du résumé. Contrôle aussi leurs présupposés implicites :
+statut théorique, causalité, généralisation, niveau d'analyse, traduction,
+conditions et limites essentielles. Une formulation littéralement fidèle à
+un texte historique mais trompeuse quant à l'état des connaissances relève de
+`prose: deborde`, REWORK. Un manque de preuve ne vaut pas réfutation ni consensus.
+Garde les quatre questions et le format de verdict existants ; cite dans
+`notes` les passages effectivement ouverts qui motivent ta décision.
+
 ## La règle qui borne ton travail
 
 **Ce dossier est la carte entière. Il n'y a rien derrière à vérifier.**

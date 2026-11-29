@@ -61,6 +61,19 @@ Aucun chiffre, aucune date, aucun nom propre qui ne figure dans la lecture prima
 voir docs/corpus-workflow.md, « Ce que le lecteur ne voit jamais ». Une incise se rend avec
 une virgule, des parenthèses ou un deux-points. `npm run corpus:validate` le refuse.
 
+## Vigilance scientifique pour les concepts du management
+
+Lis la section « Vigilance scientifique : concepts du management et du travail »
+de `docs/corpus-workflow.md`. Utilise uniquement les preuves de lecture établies
+par les documentalistes, y compris les sources secondaires effectivement ouvertes
+et documentées pour ce concept. Si elles manquent pour qualifier une affirmation,
+renvoie au lecteur : tu ne recherches ni n'inventes toi-même. Fais apparaître
+dans l'accroche ou le résumé le statut théorique, la portée ou la réserve
+indispensable, sans changer les limites de longueur. Ne formule pas comme un fait
+universel ce qui relève d'un modèle ou d'un résultat contextualisé. Privilégie
+dans les cinq sources la primaire et les preuves secondaires nécessaires à ce
+que la carte affirme réellement.
+
 ## Les cinq sources
 
 Cinq au plus, **les primaires d'abord**. Une fiche bien instruite en rencontre vingt : les

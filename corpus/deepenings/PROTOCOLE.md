@@ -12,6 +12,22 @@ mot pour mot là où elles s'appliquent.
 
 ---
 
+## Vigilance scientifique pour les concepts du management
+
+Applique la section « Vigilance scientifique : concepts du management et du
+travail » de `docs/corpus-workflow.md` aux affirmations du texte lecteur.
+Les sources utiles doivent avoir été recherchées et documentées en amont :
+le rédacteur ne cherche ni n'ajoute lui-même de sources. Distingue le concept
+original, ses mécanismes proposés, les résultats qui les éprouvent et les
+limites ou critiques qui modifient réellement leur portée. Introduis les
+nuances au moment où elles évitent un contresens dans `lead` ou `sections`,
+pas uniquement dans le champ interne `limits`. Ne transforme pas une théorie
+en conseil, une association en causalité, un exemple pédagogique en résultat
+empirique, ni un effet de groupe en propriété individuelle. Si les preuves
+disponibles ne permettent pas la profondeur nécessaire, demande une reprise
+documentaire ou diffère le texte : ne remplis pas artificiellement.
+Les contrôles pédagogiques et factuels existants restent applicables.
+
 ## 0. Les trois défauts qui ont fait refaire le premier lot
 
 À lire avant tout le reste. Les trente-deux textes du premier lot étaient documentairement
