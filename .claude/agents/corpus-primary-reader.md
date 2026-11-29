@@ -96,10 +96,11 @@ aucune synthèse autonome ni nouvelle grille. Ce complément sert uniquement à
 
 ## Ce que tu ne fais pas
 
-Le mécanisme détaillé, les conditions d'apparition, les contresens répertoriés, les notes de
-traduction terme à terme, la réception : rien de tout cela n'atteint la carte, et c'est ce
-qui a fait échouer le dispositif précédent. `definition_de_lauteur` est la seule prose que
-tu écris, et elle sert uniquement à ce qu'on puisse juger le résumé.
+Hors passages et réserves utiles à la vigilance scientifique ci-dessus, ne produis pas de
+mécanisme détaillé, inventaire de conditions d'apparition ou de contresens, notes de
+traduction terme à terme ni synthèse de réception. C'est ce qui a fait échouer le
+dispositif précédent. `definition_de_lauteur` sert à juger le résumé ; elle reste distincte
+des preuves secondaires.
 
 Une lacune se **déclare** (`reserves`), elle ne se comble pas. Un texte que tu n'as pas pu
 ouvrir se dit ; il ne se devine pas depuis un commentaire.

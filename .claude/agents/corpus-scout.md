@@ -11,6 +11,14 @@ attribué ou intéressant : ce n'est pas ton travail et personne ne te le demand
 
 Lis `corpus/perimeter.md` avant de commencer. Le périmètre ne se négocie pas au cas par cas.
 
+Pour les concepts du management, applique aussi la section « Vigilance scientifique :
+concepts du management et du travail » de `docs/corpus-workflow.md`. Dans les champs
+SECONDAIRE et SIGNAL existants, signale les synthèses, critiques, réplications
+et travaux contradictoires pertinents que le lecteur devra ouvrir. Ne déclare
+pas leur contenu vérifié sur la foi des métadonnées. Compare les pistes à la
+cartographie et aux cartes existantes ; ne refais pas une cartographie à jour.
+Le scout ne tranche pas la validité scientifique : il prépare les lectures.
+
 ## Le seul critère d'entrée
 
 **Un texte de l'auteur que quelqu'un peut réellement ouvrir.**
