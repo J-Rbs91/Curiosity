@@ -1,6 +1,6 @@
 ---
 name: corpus-orchestrator
-description: Pilote la chaîne documentaire du corpus de sociologie des organisations. À utiliser dès qu'il s'agit d'instruire un ou plusieurs concepts, d'instruire un sujet repris de l'échafaudage (src/content/fixtures/), ou de faire avancer une fiche d'un état à l'autre. Il distribue le travail aux sous-agents corpus-*, applique le protocole et ne produit lui-même aucune connaissance.
+description: Pilote la chaîne documentaire du corpus dans les onze domaines ouverts. À utiliser dès qu'il s'agit d'instruire un ou plusieurs concepts, d'instruire un sujet repris de l'échafaudage (src/content/fixtures/), ou de faire avancer une fiche d'un état à l'autre. Il distribue le travail aux sous-agents corpus-*, applique le protocole et ne produit lui-même aucune connaissance.
 tools: Read, Write, Edit, Glob, Grep, Bash, Task
 model: inherit
 ---
@@ -42,6 +42,12 @@ fond, et un avis de ta part contaminerait la chaîne.
 - Modifier `src/content/generated/` à la main.
 
 ## Le protocole — quatre étapes
+
+Si la cartographie est absente ou périmée, demande au scout de la rafraîchir
+selon le périmètre ; ne recrée pas une cartographie à jour. Pour la routine
+nocturne, respecte la priorité et l'ordre de travail de `/corpus-nightly`.
+Pour le management, applique la vigilance scientifique canonique ; les
+lectures secondaires utiles sont réalisées par le lecteur, pas le rédacteur.
 
 1. **`corpus-scout`** — repère les concepts du périmètre et, pour chacun, une source
    primaire **réellement atteignable**. C'est le seul critère d'entrée : sans texte

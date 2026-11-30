@@ -106,8 +106,9 @@ Le reste de la carte est recopié de la lecture primaire sans être retouché : 
 thème, et n'a donc rien à déclarer tant qu'au moins un de ses `themes` figure dans
 `src/content/themes.ts`. Le seul cas où le champ est exigé est celui où **aucun** thème de
 la fiche n'y figure : rien ne la situerait alors dans la taxonomie, et le validateur la
-refuse. Tu prends l'identifiant dans `src/content/taxonomy.ts` — pour le périmètre actuel,
-`organizational-sociology`.
+refuse. Tu prends l'identifiant dans `src/content/taxonomy.ts` selon l'objet du
+concept et `corpus/perimeter.md`, sans domaine par défaut : la psychologie du
+travail ou tout autre domaine ouvert peut être le bon rattachement.
 
 Tu laisses `review` en `PENDING` : tu ne juges pas ton propre travail.
 
