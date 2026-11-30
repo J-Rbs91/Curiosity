@@ -5,8 +5,11 @@
 Pour tout travail périodique ou nocturne sur le corpus, exécuter
 `/corpus-nightly` selon `.claude/commands/corpus-nightly.md`.
 **Ne pas remplacer cette mission par un audit général** : le livrable est
-l'enrichissement documentaire et éditorial réellement publiable. Aucune
-réexécution automatique des audits sur la base de leur absence d'historique.
+l'enrichissement documentaire et éditorial réellement publiable. Par défaut,
+la recherche et l'instruction de nouveaux concepts précèdent la maintenance
+et les approfondissements de cartes existantes, sans quota ni baisse des gates.
+Le planificateur doit charger la commande depuis la dernière base main vérifiée.
+Aucune réexécution automatique des audits sur la base de leur absence d'historique.
 Les audits et contrôles restent éphémères, y compris leurs verdicts détaillés
 et rapports finaux ; seuls les contenus, sources exploitées et projections
 nécessaires à l'application sont enregistrés.

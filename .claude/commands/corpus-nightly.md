@@ -6,10 +6,12 @@ allowed-tools: Task, Read, Write, Edit, Glob, Grep, Bash
 
 # Routine éditoriale de Curiosity
 
-Mission : faire progresser les connaissances **que le lecteur trouve réellement dans
-Curiosity**. Ce n'est PAS une routine d'audit. Le travail n'est réussi que s'il aboutit
-à une carte publiée, un approfondissement publié, une correction factuelle/pédagogique
-utile, ou de nouvelles sources exploitées pour l'un de ces contenus.
+Mission principale : étendre les connaissances **que le lecteur trouve réellement dans
+Curiosity**, en instruisant des concepts absents du corpus avant la maintenance.
+Une exécution doit tenter réellement la création de nouvelles cartes, sans quota
+de publication ni abaissement des exigences. Une correction ou un approfondissement
+isolé peut être utile, mais ne remplace pas cette tentative. Ce n'est PAS une routine
+d'audit. Une priorité explicite du propriétaire peut déroger à cet ordre pour la session.
 
 Lis `CLAUDE.md`, `docs/corpus-workflow.md`, `corpus/perimeter.md`,
 `corpus/deepenings/PROTOCOLE.md` et les commandes de rédaction concernées.
@@ -18,9 +20,16 @@ notes, statistiques et exemples historiques.
 
 ## 1. Prendre connaissance de l'état réel
 
-- Relève `main`, son SHA, les PR ouvertes sur le corpus, la branche de travail et
-  `git status --short`. Ne traite pas simultanément une carte déjà modifiée par
-  un autre agent ou couverte par une PR ouverte.
+- Vérifie le SHA distant de `main` (par exemple `git ls-remote origin refs/heads/main`),
+  actualise les références distantes, puis relève le SHA de base de la branche de
+  travail, les PR ouvertes et `git status --short`. Le planificateur doit lancer
+  la session depuis une base à jour et charger cette commande depuis cette base.
+  Si le SHA ou la version de la commande ne peut pas être confirmé, signale le
+  blocage ; ne poursuis pas avec un ancien protocole. Ne force jamais une mise à
+  jour d'un arbre partagé ou sale : utilise une branche/session isolée issue du
+  SHA distant vérifié, ou arrête si l'environnement ne le permet pas.
+  Ne traite pas simultanément une carte déjà modifiée par un autre agent ou
+  couverte par une PR ouverte.
 - Utilise `npm run corpus:audit` pour les données de couverture (sortie console
   uniquement) et la liste effective de `corpus/validated/`, `corpus/deepenings/`,
   `corpus/candidates/`, `corpus/review/` et `corpus/rejected/`.
@@ -81,24 +90,28 @@ l'approfondissement. Ne demande pas aux rédacteurs de chercher eux-mêmes.
 Les thèmes nouveaux ne se déclarent qu'après cartographie, selon
 `corpus/perimeter.md`.
 
-Traite d'abord les cartes validées sans approfondissement, en privilégiant
-celles liées à ces axes, sans abandonner la file existante. Ensuite, privilégie
-les nouveaux concepts structurants manquants de ce champ et leur
-approfondissement par le pipeline existant, ainsi que les enrichissements
-substantiels des textes déjà publiés qui éclairent ces mécanismes.
-Ne bascule vers un autre champ que si aucune contribution prioritaire
-vérifiable n'a été trouvée après une recherche réelle, ou pour une correction
-factuelle nécessaire. Aucun quota, aucune baisse des exigences documentaires,
-aucun audit de substitution. Les contrôles, projections, règles de publication
-et de qualification ci-dessous restent inchangés.
+Instruis d'abord les nouveaux concepts structurants manquants de ce champ
+par le pipeline existant. Une carte validée peut être publiée sans attendre
+son approfondissement. Complète ensuite les approfondissements nouveaux ou
+manquants en privilégiant ce champ ; la file existante reste disponible.
+Les améliorations de textes existants passent après ces travaux, sauf
+correction factuelle nécessaire. Ne bascule vers un autre champ que si aucune
+contribution prioritaire vérifiable n'a été trouvée après une recherche réelle.
+Aucun quota, aucune baisse des exigences documentaires, aucun audit de
+substitution. Les contrôles, projections, règles de publication et de
+qualification ci-dessous restent inchangés.
 
 ## 2. Chercher activement du contenu nouveau
 
-Avant de choisir une réécriture, cherche ce qui pourrait **ajouter de la
-connaissance** : concept absent du corpus, mécanisme manquant, nouveau texte
-primaire réellement accessible, publication académique récente et pertinente,
-réception francophone, contradiction scientifique sérieuse, source désormais
-disponible pour un dossier auparavant bloqué.
+Avant tout approfondissement manquant ou réécriture (sauf dérogation
+explicite ou erreur factuelle nécessitant une intervention immédiate), lance
+une recherche de **concepts absents du corpus**. Réutilise les angles morts
+et pistes existants, et explore des pistes alternatives si la première est
+bloquée. Une recherche de sources pour une carte déjà publiée ne compte
+pas comme tentative de création. La découverte doit déboucher sur
+l'instruction des candidats réellement éligibles, pas seulement sur une liste.
+Une fois cette tentative faite, cherche aussi les mécanismes manquants,
+sources nouvelles, contradictions ou sources débloquant des dossiers existants.
 
 Mobilise `corpus-scout`, puis les lecteurs/documentalistes du pipeline
 `/corpus` pour vérifier l'accès au texte et sa valeur réelle. Recherche
@@ -116,14 +129,27 @@ en cours de publication). Pas de moisson de liens inexploités.
 
 ## 3. Choisir un livrable éditorial, pas un lot d'audits
 
-À partir de la matière vraiment vérifiable, choisis le travail qui maximise
-l'intérêt du lecteur, sans quota artificiel ni remplissage :
+Ordre de travail par défaut : A, puis B, puis C ou D selon leur intérêt réel.
+Commence par A et réserve d'emblée le temps/contexte nécessaire à la
+recherche, à l'instruction et au contrôle d'une nouvelle carte. Ne laisse
+pas une révision historique ni un approfondissement long absorber cette
+capacité. N'engage B sur une carte existante, C ou D qu'après une tentative
+réelle de A et si le budget restant permet de terminer et contrôler le
+travail ; une erreur factuelle urgente peut être traitée en priorité, mais
+ne dispense de la recherche que si elle épuise effectivement le budget.
+Si un candidat est bloqué, respecte les limites de correction et passe à
+une autre piste éligible tant que le budget le permet. Préserve en dernier
+lieu la capacité nécessaire aux contrôles finaux et à la PR ; n'entame pas
+une étape que tu ne peux raisonnablement pas terminer. Ne fixe ni quota de
+cartes ni durée arbitraire. La priorité explicite du propriétaire prévaut.
 
 A. **Nouvelle carte** : un concept encore absent, structurant et sourçable.
    Utilise `/corpus <sujet>` et son pipeline scout, lecteur primaire, rédacteur,
    contrôleur aveugle, puis `/corpus-publish`. Accompagne-la d'un
-   approfondissement si la matière documentaire le permet ; ne bloque pas
-   la carte sur un texte long artificiel.
+   approfondissement si la matière documentaire et le budget le permettent ;
+   ne bloque pas la carte sur un texte long artificiel ou un approfondissement
+   refusé. Termine et contrôle la carte avant de consommer le budget d'un
+   texte long.
 
 B. **Approfondissement manquant** sur une carte déjà validée :
    utilise `/corpus-deepen <conceptId>` avec les sources établies.
@@ -143,9 +169,18 @@ D. **Réparation ciblée d'une carte ou de ses sources** lorsque c'est la
    citation, résumé ou lien, faire contrôler et reprojeter la carte.
 
 Ne fabrique pas une modification cosmétique pour « produire quelque chose ».
-Si aucune amélioration vérifiable n'est possible, explique ce qui manque
-en quelques lignes, ne crée aucune PR vide et n'ouvre aucun chantier
-d'audit de substitution.
+Si aucun nouveau concept ne peut être instruit, indique les pistes réellement
+examinées, les obstacles et les éventuels replis B/C/D. Ne présente pas ces
+replis comme un enrichissement en nouveaux concepts. Si aucune amélioration
+vérifiable n'est possible, explique ce qui manque en quelques lignes, ne
+crée aucune PR vide et n'ouvre aucun chantier d'audit de substitution.
+
+Si `Task` est indisponible, utilise uniquement un mécanisme de délégation
+réellement disponible, par exemple des sessions `claude -p --agent` distinctes
+si l'environnement les autorise. Respecte les entrées, les rôles et
+l'aveuglement ; ne remplace jamais le contrôleur indépendant par l'auteur.
+Si la délégation ou les accès documentaires nécessaires sont impossibles,
+déclare le blocage plutôt que d'inventer une lecture ou un verdict.
 
 ## 4. Contrôler les changements réels
 
@@ -202,6 +237,11 @@ tests et laisse la qualification indépendante prévue par `CLAUDE.md`.
 
 Réponds succinctement avec les résultats vérifiables du lot :
 
+- SHA distant de main, SHA de base et confirmation de la commande chargée.
+- Mission A : tentée ou non, pistes examinées, candidats réellement instruits,
+  et motif factuel si aucune carte n'est validée (ou si la tentative est
+  interrompue). Distingue absence de résultat, manque de budget et blocage
+  d'exécution ; une maintenance réussie ne vaut pas réussite de A.
 - Nouvelles cartes publiables : nombre, IDs et sujets.
 - Approfondissements créés : nombre, IDs et nouvelle valeur pédagogique.
 - Articles réellement améliorés : nombre, IDs, et **ce qui a changé sur le fond**.
