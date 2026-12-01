@@ -3091,6 +3091,39 @@ export const generatedConcepts: Concept[] = [
     ]
   },
   {
+    "id": "mythe-et-ceremonie-decouplage",
+    "slug": "mythe-et-ceremonie-decouplage",
+    "title": "Découplage, mythe et cérémonie",
+    "authorLabel": "John W. Meyer, Brian Rowan",
+    "hookQuestion": "Pourquoi garder une structure formelle que l'activité réelle ne suit pas ?",
+    "shortExplanation": "Proposition théorique : la structure formelle, tirée de mythes institutionnels qui légitiment, est découplée d'activités qui varient selon des considérations pratiques.",
+    "authors": [],
+    "themes": [
+      "organisation-formelle-reelle"
+    ],
+    "themeLabel": "Organisation réelle vs organisation formelle",
+    "attributionNote": "L'article est signé de deux noms, dans cet ordre, sous le titre : « John W. Meyer and Brian Rowan », avec l'affiliation « Stanford University » (American Journal of Sociology, vol. 83, n° 2, septembre 1977, p. 340, signature relue sur l'image de la page). Aucun auteur principal n'est déclaré : le concept est de Meyer et Rowan, pas de Meyer seul. L'article renvoie trois fois à un texte antérieur des deux mêmes auteurs, « Notes on the Structure of Educational Organizations », communication présentée au congrès annuel de l'American Sociological Association à San Francisco en 1975 (liste de références, p. 362), à propos de la légitimité (p. 349), de l'école (p. 354) et de l'évitement de l'inspection par les tiers (p. 359) ; cette communication n'a pas été ouverte. Le vocabulaire du « couplage lâche » n'est pas d'eux : ils le reprennent explicitement de March et Olsen (1976) et de Weick (1976), p. 343. Que le mot « decoupling » apparaisse ici pour la première fois dans ce sens n'est pas établi.",
+    "quotation": {
+      "text": "[…] le découplage permet aux organisations de maintenir des structures formelles standardisées, légitimantes, tandis que leurs activités varient […].",
+      "reference": "John W. Meyer et Brian Rowan, « Institutionalized Organizations: Formal Structure as Myth and Ceremony », American Journal of Sociology, vol. 83, n° 2, septembre 1977, p. 340-363, p. 357, section « Resolving Inconsistencies »",
+      "translationNote": "Traduit pour cette fiche, traduction non publiée"
+    },
+    "sources": [
+      {
+        "label": "John W. Meyer et Brian Rowan, « Institutionalized Organizations: Formal Structure as Myth and Ceremony », American Journal of Sociology, vol. 83, n° 2, 1977, p. 340-363.",
+        "kind": "primary",
+        "reference": "10.1086/226550",
+        "url": "https://doi.org/10.1086/226550"
+      },
+      {
+        "label": "Dragoş Zelinschi, Yves Levant et Nicolas Berland, « Les motivations au découplage, au-delà de la seule quête de légitimité, l'exemple de l'introduction de l'IFRS 8 », congrès Comptabilités, économie et société, Montpellier, 2011.",
+        "kind": "francophone-reception",
+        "reference": "p. 1-8",
+        "url": "https://hal.science/hal-00650596"
+      }
+    ]
+  },
+  {
     "id": "nasa-tlx",
     "slug": "nasa-tlx",
     "title": "NASA-TLX : la charge en six dimensions",
@@ -4282,6 +4315,51 @@ export const generatedConcepts: Concept[] = [
         "kind": "primary",
         "reference": "10.1098/rstb.1990.0101",
         "url": "https://doi.org/10.1098/rstb.1990.0101"
+      }
+    ]
+  },
+  {
+    "id": "routines-organisationnelles",
+    "slug": "routines-organisationnelles",
+    "title": "Routines organisationnelles",
+    "authorLabel": "Martha S. Feldman, Brian T. Pentland",
+    "hookQuestion": "Une routine ne fait-elle que se répéter, ou peut-elle changer en étant exécutée ?",
+    "shortExplanation": "Cadre théorique : une routine unit son idée (aspect ostensif) et ses exécutions (aspect performatif) ; retenues dans l'idée, certaines variations peuvent la changer.",
+    "authors": [],
+    "themes": [
+      "changement-organisationnel"
+    ],
+    "themeLabel": "Changement organisationnel",
+    "attributionNote": "Article cosigné à parts égales, les noms étant rangés par ordre alphabétique selon la note des auteurs (p. 94). La définition de la routine comme schéma d'actions répétitif, reconnaissable et interdépendant, impliquant plusieurs acteurs, n'est pas d'eux : ils disent l'avoir distillée de la littérature (p. 96). Les termes « ostensif » et « performatif » sont empruntés à Bruno Latour (p. 100). Leur revient l'application de cette distinction aux routines, la relation récursive entre les deux aspects et la thèse d'un changement endogène par la seule exécution de la routine.",
+    "quotation": {
+      "text": "L'aspect ostensif de la routine est l'idée ; l'aspect performatif, la mise en acte.",
+      "reference": "Martha S. Feldman et Brian T. Pentland, « Reconceptualizing Organizational Routines as a Source of Flexibility and Change », Administrative Science Quarterly, vol. 48, n° 1, 2003, p. 94-118, p. 102",
+      "translationNote": "Traduit pour cette fiche, traduction non publiée"
+    },
+    "sources": [
+      {
+        "label": "Martha S. Feldman et Brian T. Pentland, « Reconceptualizing Organizational Routines as a Source of Flexibility and Change », Administrative Science Quarterly, vol. 48, n° 1, 2003.",
+        "kind": "primary",
+        "reference": "p. 94-118 · 10.2307/3556620",
+        "url": "https://escholarship.org/uc/item/6rb6f923"
+      },
+      {
+        "label": "Markus C. Becker, Nathalie Lazaric, Richard R. Nelson et Sidney G. Winter, « Applying organizational routines in understanding organizational change », Industrial and Corporate Change, vol. 14, n° 5, 2005.",
+        "kind": "secondary-academic",
+        "reference": "p. 777, 782-783 · 10.1093/icc/dth071",
+        "url": "https://hal.science/hal-00457068"
+      },
+      {
+        "label": "Martha S. Feldman, Brian T. Pentland, Luciana D'Adderio et Nathalie Lazaric, « Beyond Routines as Things: Introduction to the Special Issue on Routine Dynamics », Organization Science, vol. 27, n° 3, 2016.",
+        "kind": "secondary-academic",
+        "reference": "p. 2-3 (version HAL) · 10.1287/orsc.2016.1070",
+        "url": "https://shs.hal.science/halshs-01310289"
+      },
+      {
+        "label": "Mickaël David et Frantz Rowe, « Le rôle des systèmes d'information d'entreprise dans l'évolutivité des routines organisationnelles », Finance Contrôle Stratégie, 18-4, 2015.",
+        "kind": "francophone-reception",
+        "reference": "§ 2, § 19 · 10.4000/fcs.1731",
+        "url": "https://univ-tours.hal.science/hal-01559512"
       }
     ]
   },

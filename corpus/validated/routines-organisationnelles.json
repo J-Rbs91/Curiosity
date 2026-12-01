@@ -1,0 +1,112 @@
+{
+  "$schema": "../schema/carte.schema.json",
+  "id": "routines-organisationnelles",
+  "slug": "routines-organisationnelles",
+  "status": "VALIDATED",
+  "title": "Routines organisationnelles",
+  "themes": [
+    "changement-organisationnel"
+  ],
+  "theme_labels": {
+    "changement-organisationnel": "Changement organisationnel"
+  },
+  "authors": [
+    {
+      "name": "Martha S. Feldman",
+      "app_author_id": null
+    },
+    {
+      "name": "Brian T. Pentland",
+      "app_author_id": null
+    }
+  ],
+  "attribution_note": "Article cosigné à parts égales, les noms étant rangés par ordre alphabétique selon la note des auteurs (p. 94). La définition de la routine comme schéma d'actions répétitif, reconnaissable et interdépendant, impliquant plusieurs acteurs, n'est pas d'eux : ils disent l'avoir distillée de la littérature (p. 96). Les termes « ostensif » et « performatif » sont empruntés à Bruno Latour (p. 100). Leur revient l'application de cette distinction aux routines, la relation récursive entre les deux aspects et la thèse d'un changement endogène par la seule exécution de la routine.",
+  "quotation": {
+    "text": "L'aspect ostensif de la routine est l'idée ; l'aspect performatif, la mise en acte.",
+    "attributed_to": null,
+    "reference": "Martha S. Feldman et Brian T. Pentland, « Reconceptualizing Organizational Routines as a Source of Flexibility and Change », Administrative Science Quarterly, vol. 48, n° 1, 2003, p. 94-118.",
+    "locator": "p. 102",
+    "language": "fr",
+    "original_text": "The ostensive aspect of the routine is the idea; the performative aspect, the enactment.",
+    "original_language": "en",
+    "translation": {
+      "kind": "in-house",
+      "translator": "Traduction de Curiosity d'après l'original anglais, non publiée.",
+      "edition": null
+    }
+  },
+  "hook": "Une routine ne fait-elle que se répéter, ou peut-elle changer en étant exécutée ?",
+  "summary": "Cadre théorique : une routine unit son idée (aspect ostensif) et ses exécutions (aspect performatif) ; retenues dans l'idée, certaines variations peuvent la changer.",
+  "sources": [
+    {
+      "label": "Martha S. Feldman et Brian T. Pentland, « Reconceptualizing Organizational Routines as a Source of Flexibility and Change », Administrative Science Quarterly, vol. 48, n° 1, 2003.",
+      "kind": "primary",
+      "locator": "p. 94-118",
+      "doi_isbn": "10.2307/3556620",
+      "url": "https://escholarship.org/uc/item/6rb6f923",
+      "consulted": "full-text"
+    },
+    {
+      "label": "Markus C. Becker, Nathalie Lazaric, Richard R. Nelson et Sidney G. Winter, « Applying organizational routines in understanding organizational change », Industrial and Corporate Change, vol. 14, n° 5, 2005.",
+      "kind": "secondary-academic",
+      "locator": "p. 777, 782-783",
+      "doi_isbn": "10.1093/icc/dth071",
+      "url": "https://hal.science/hal-00457068",
+      "consulted": "full-text"
+    },
+    {
+      "label": "Martha S. Feldman, Brian T. Pentland, Luciana D'Adderio et Nathalie Lazaric, « Beyond Routines as Things: Introduction to the Special Issue on Routine Dynamics », Organization Science, vol. 27, n° 3, 2016.",
+      "kind": "secondary-academic",
+      "locator": "p. 2-3 (version HAL)",
+      "doi_isbn": "10.1287/orsc.2016.1070",
+      "url": "https://shs.hal.science/halshs-01310289",
+      "consulted": "full-text"
+    },
+    {
+      "label": "Mickaël David et Frantz Rowe, « Le rôle des systèmes d'information d'entreprise dans l'évolutivité des routines organisationnelles », Finance Contrôle Stratégie, 18-4, 2015.",
+      "kind": "francophone-reception",
+      "locator": "§ 2, § 19",
+      "doi_isbn": "10.4000/fcs.1731",
+      "url": "https://univ-tours.hal.science/hal-01559512",
+      "consulted": "full-text"
+    }
+  ],
+  "review": {
+    "reviewer": "contrôle aveugle",
+    "date": "2026-12-01",
+    "attribution": "confirmee",
+    "quotation": "verbatim",
+    "sources": "resolvent",
+    "prose": "fidele",
+    "verdict": "PASS",
+    "rounds": 1,
+    "notes": [
+      "Source primaire : PDF téléchargé depuis eScholarship (https://escholarship.org/content/qt6rb6f923/qt6rb6f923.pdf, 26 p. PDF : 1 p. de garde eScholarship + scan JSTOR de 25 p.). Le scan n'a pas de couche texte ; je l'ai passé en OCR (tesseract, 300 dpi). Les folios imprimés se lisent en pied de page (« 95/ASQ, March 2003 » … « 117/ ») et donnent la correspondance PDF p. n = folio 92+n. La première page porte « Administrative Science Quarterly, 48 (2003): 94-118 ». verify_reference sur 10.2307/3556620 : conclusive true, aucun écart (Feldman, Pentland, 2003, ASQ).",
+      "Citation : à la p. 102 (PDF p. 10), sous l'intertitre « Routines as a Combination of Ostensive and Performative Aspects », je lis : « The ostensive aspect of the routine is the idea; the performa-tive aspect, the enactment. » C'est identique à original_text. La traduction est déclarée « in-house » et elle est exacte : « L'aspect ostensif de la routine est l'idée ; l'aspect performatif, la mise en acte ». Le localisateur p. 102 est juste.",
+      "Attribution : j'ai vérifié les trois éléments de attribution_note dans le texte. (a) Note d'auteurs, p. 94 : « Because the paper is an equal collaboration, the order of authorship is alphabetical. » (b) P. 96 : « Based on our reading of this literature, we have distilled what we call a core definition: an organizational routine is a repetitive, recognizable pattern of interdependent actions, involving multiple actors. » (c) Latour : le résumé (p. 94) dit « We adapt Latour's distinction between ostensive and performative » et la p. 100 dit « We adopt language proposed by Latour (1986) in his analysis of power ». La thèse du changement endogène est à la p. 95 : « organizational routines are inherently capable of endogenous change ». La paternité de l'application aux routines est confirmée par un tiers, Feldman et al. 2016 (version HAL, p. 2) : « The foundational theoretical articulation of routine dynamics is arguably the article by Feldman and Pentland (2003) ».",
+      "Prose : le summary dit qu'une routine unit son idée et ses exécutions, et que des variations retenues dans l'idée peuvent la changer. Le texte le porte. P. 101 : « Organizational routines consist of two aspects […] Both of these aspects are necessary for an organizational routine to exist. » P. 108-109 : « members of the organization may or may not choose to incorporate variations into the ostensive part of the routine. » Le « certaines » et le « peuvent » du summary restent donc dans la modalité de la source. L'étiquette « Cadre théorique » qualifie correctement le statut de l'article, qui est une proposition conceptuelle et non un résultat empirique. Le hook est une question ; il n'affirme rien au-delà du texte.",
+      "Vigilance, état de la recherche : j'ai ouvert Hodgson 2023, « How stable routines can empower varied behaviors », ICC 32(6), DOI 10.1093/icc/dtad054, PDF OUP. P. 1326, il reprend Koumakhov et Daoud (2017) : l'approche ostensive-performative « faces serious difficulties in accounting for reflexivity and subjectivity », et elle confond « two, otherwise separate, concepts », l'ostensif relevant de la cognition et le performatif de l'action. Becker et al. 2005, p. 782, note aussi qu'il y a « more agreement on the appropriateness of some sort of 'dual ontology' for routines than there is on the characterization of the levels ». Ces critiques portent sur la clarté de la définition. Elles ne réfutent pas la thèse résumée par la carte, et le summary présente le cadre comme celui des auteurs, sans en faire un consensus. Je ne retiens donc pas de motif de REWORK. Un approfondissement pourrait les mentionner ; ce n'est pas une exigence de la carte.",
+      "Nuance hors motif : le summary écrit « son idée », au singulier, ce qui suit littéralement la citation (« the idea »). Les auteurs précisent toutefois, p. 101, que l'ostensif n'est pas « a single, unified object » mais qu'il « incorporates the subjective understandings of diverse participants ». Feldman et al. 2016 (HAL p. 2-3) le reformulent en « enacted patterns ». Cette précision pourrait servir à un approfondissement ; elle ne rend pas la carte trompeuse.",
+      "Source 2, Becker, Lazaric, Nelson et Winter 2005 : PDF HAL https://hal.science/hal-00457068/document (18 p.). L'API HAL donne ICC 14(5), p. 775-791. verify_reference sur 10.1093/icc/dth071 : conclusive true, aucun écart. Les localisateurs résolvent avec les folios de l'éditeur reproduits dans le dépôt. P. 777 : « change endogenously because human actors are involved in carrying out routines […] (Feldman, 2000, Feldman and Pentland, 2003) ». P. 782-783 : présentation de la distinction ostensif/performatif et des difficultés empiriques qu'elle pose. Remarque : la notice HAL écrit « Richard P. Nelson » ; Crossref et la fiche donnent « Richard R. Nelson », qui est la forme correcte.",
+      "Source 3, Feldman, Pentland, D'Adderio et Lazaric 2016 : PDF HAL https://shs.hal.science/halshs-01310289/document (11 p.). verify_reference sur 10.1287/orsc.2016.1070 : conclusive true, aucun écart. Les p. 2-3 de la version HAL contiennent bien la section « Routine Dynamics » et le passage sur Feldman et Pentland (2003) comme articulation fondatrice.",
+      "Source 4, David et Rowe 2015 : PDF HAL https://univ-tours.hal.science/hal-01559512/document (29 p., paragraphes numérotés). verify_reference sur 10.4000/fcs.1731 : conclusive true, aucun écart. Le § 2 reprend en français la définition « un schéma répétitif et reconnaissable d'actions interdépendantes impliquant de multiples acteurs » (Feldman et Pentland, 2003). Le § 19 traite de la stabilité des routines et de la réflexivité, en citant Feldman 2000. Remarque hors motif : David et Rowe placent la définition « p. 95 » ; dans le scan elle est p. 96, comme l'indique attribution_note.",
+      "Non atteint : je n'ai pas consulté l'édition ASQ sur la plateforme de l'éditeur (JSTOR/SAGE). Le scan eScholarship est une reproduction JSTOR à la pagination d'origine, ce qui suffit pour le localisateur. Semantic Scholar a répondu 429 (Too Many Requests) à une recherche de critiques ; OpenAlex, Crossref et HAL ont répondu. Je n'ai pas ouvert Koumakhov et Daoud 2017 lui-même : je ne le connais que par la citation de Hodgson, et je ne lui attribue rien au-delà de ce que Hodgson en cite."
+    ]
+  },
+  "notes": [
+    "Rédaction : « Cadre théorique » en tête du résumé porte la réserve de la lecture : l'article propose une ontologie et un cadre, sans données nouvelles ; l'exemple du recrutement et l'épisode de la visioconférence sont stylisés ou imaginés (p. 109).",
+    "Rédaction : « peuvent la changer » rend « Endogenous change can occur simply as a result of engaging in the routine » (p. 112) ; la carte ne dit ni que le changement est démontré ni que les routines s'améliorent, les auteurs écartant l'adaptation fonctionnelle nécessaire (p. 112). « Retenues dans l'idée » rend « selectively retained in the ostensive aspect » (p. 112) ; « certaines » rend le caractère sélectif.",
+    "Rédaction : « son idée » rend « the abstract, generalized idea of the routine » (p. 101) et la citation retenue (p. 102) ; « ses exécutions » rend « specific actions, by specific people, in specific places and times » (p. 101), et « mise en acte » dans la citation rend « enactment ».",
+    "Rédaction : « changer en étant exécutée » dans l'accroche rend « merely by its ongoing performance » (p. 94) ; l'accroche est une question et n'affirme pas la thèse.",
+    "Rédaction : le résumé ne dit pas l'opposition à la lecture inertielle des routines (habitude, programme, gène). La lecture demande de la formuler avec mesure (opposition partielle, p. 95 et 115 ; Becker et al. 2005 y voient un prolongement de Winter 1995) ; elle ne tenait pas sous 170 caractères avec la définition et la réserve théorique.",
+    "Rédaction : attribution_note condensée pour l'affichage depuis la note de la lecture : affiliations universitaires retirées, mention non vérifiée de Stene (1940) et renvoi à Feldman (2000), non lu, laissés au dossier.",
+    "Rédaction : titre au pluriel, aligné sur l'identifiant ; « ostensif » et « performatif » sont définis dans le résumé par leurs équivalents (idée, exécutions), comme la lecture le demande.",
+    "Sources : le chapitre du Cambridge Handbook of Routine Dynamics (2021, doi 10.1017/9781108993340.002), consulté en métadonnées seulement, n'est pas projeté : il n'appuie aucune affirmation de la carte. Becker et al. (2005) est retenu comme réception critique indépendante, Feldman et al. (2016) comme autolimitation des auteurs (« but one possible analytic »), David et Rowe (2015) comme réception francophone.",
+    "Sources : le locator de Feldman et al. (2016) renvoie à la pagination provisoire de la version HAL (1-9), qui n'est pas celle de la version publiée, non ouverte (HTTP 403).",
+    "Réserve de la lecture : texte primaire lu par OCR d'un fac-similé image ; la phrase citée (p. 102) a été relue sur l'image, comme les p. 94, 101 et 112 sur lesquelles reposent l'accroche et le résumé.",
+    "Réserve de la lecture : traduction in-house, aucune traduction française publiée trouvée ; « enactment » rendu par « mise en acte » plutôt que « performance ».",
+    "Réserve de la lecture : Latour (1986), source des termes, non ouvert ; Stene (1940) non vérifié ; l'expression « abstract, narrative description » attribuée par Becker et al. (2005) à l'article de 2003 n'y a pas été trouvée et n'est pas reprise.",
+    "Rédaction : authors[].app_author_id recopiés à null depuis la lecture. La lecture déclare authorship COAUTHORED ; le schéma de carte n'a pas de champ pour le dire, l'information passe par les deux auteurs et l'attribution_note."
+  ],
+  "dossier": null
+}
