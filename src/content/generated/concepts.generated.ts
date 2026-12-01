@@ -4319,51 +4319,6 @@ export const generatedConcepts: Concept[] = [
     ]
   },
   {
-    "id": "routines-organisationnelles",
-    "slug": "routines-organisationnelles",
-    "title": "Routines organisationnelles",
-    "authorLabel": "Martha S. Feldman, Brian T. Pentland",
-    "hookQuestion": "Une routine ne fait-elle que se répéter, ou peut-elle changer en étant exécutée ?",
-    "shortExplanation": "Cadre théorique : une routine unit son idée (aspect ostensif) et ses exécutions (aspect performatif) ; retenues dans l'idée, certaines variations peuvent la changer.",
-    "authors": [],
-    "themes": [
-      "changement-organisationnel"
-    ],
-    "themeLabel": "Changement organisationnel",
-    "attributionNote": "Article cosigné à parts égales, les noms étant rangés par ordre alphabétique selon la note des auteurs (p. 94). La définition de la routine comme schéma d'actions répétitif, reconnaissable et interdépendant, impliquant plusieurs acteurs, n'est pas d'eux : ils disent l'avoir distillée de la littérature (p. 96). Les termes « ostensif » et « performatif » sont empruntés à Bruno Latour (p. 100). Leur revient l'application de cette distinction aux routines, la relation récursive entre les deux aspects et la thèse d'un changement endogène par la seule exécution de la routine.",
-    "quotation": {
-      "text": "L'aspect ostensif de la routine est l'idée ; l'aspect performatif, la mise en acte.",
-      "reference": "Martha S. Feldman et Brian T. Pentland, « Reconceptualizing Organizational Routines as a Source of Flexibility and Change », Administrative Science Quarterly, vol. 48, n° 1, 2003, p. 94-118, p. 102",
-      "translationNote": "Traduit pour cette fiche, traduction non publiée"
-    },
-    "sources": [
-      {
-        "label": "Martha S. Feldman et Brian T. Pentland, « Reconceptualizing Organizational Routines as a Source of Flexibility and Change », Administrative Science Quarterly, vol. 48, n° 1, 2003.",
-        "kind": "primary",
-        "reference": "p. 94-118 · 10.2307/3556620",
-        "url": "https://escholarship.org/uc/item/6rb6f923"
-      },
-      {
-        "label": "Markus C. Becker, Nathalie Lazaric, Richard R. Nelson et Sidney G. Winter, « Applying organizational routines in understanding organizational change », Industrial and Corporate Change, vol. 14, n° 5, 2005.",
-        "kind": "secondary-academic",
-        "reference": "p. 777, 782-783 · 10.1093/icc/dth071",
-        "url": "https://hal.science/hal-00457068"
-      },
-      {
-        "label": "Martha S. Feldman, Brian T. Pentland, Luciana D'Adderio et Nathalie Lazaric, « Beyond Routines as Things: Introduction to the Special Issue on Routine Dynamics », Organization Science, vol. 27, n° 3, 2016.",
-        "kind": "secondary-academic",
-        "reference": "p. 2-3 (version HAL) · 10.1287/orsc.2016.1070",
-        "url": "https://shs.hal.science/halshs-01310289"
-      },
-      {
-        "label": "Mickaël David et Frantz Rowe, « Le rôle des systèmes d'information d'entreprise dans l'évolutivité des routines organisationnelles », Finance Contrôle Stratégie, 18-4, 2015.",
-        "kind": "francophone-reception",
-        "reference": "§ 2, § 19 · 10.4000/fcs.1731",
-        "url": "https://univ-tours.hal.science/hal-01559512"
-      }
-    ]
-  },
-  {
     "id": "savoir-ouvrier-mis-en-regles",
     "slug": "savoir-ouvrier-mis-en-regles",
     "title": "Le savoir ouvrier mis en règles",
