@@ -3091,39 +3091,6 @@ export const generatedConcepts: Concept[] = [
     ]
   },
   {
-    "id": "mythe-et-ceremonie-decouplage",
-    "slug": "mythe-et-ceremonie-decouplage",
-    "title": "Découplage, mythe et cérémonie",
-    "authorLabel": "John W. Meyer, Brian Rowan",
-    "hookQuestion": "Pourquoi garder une structure formelle que l'activité réelle ne suit pas ?",
-    "shortExplanation": "Proposition théorique : la structure formelle, tirée de mythes institutionnels qui légitiment, est découplée d'activités qui varient selon des considérations pratiques.",
-    "authors": [],
-    "themes": [
-      "organisation-formelle-reelle"
-    ],
-    "themeLabel": "Organisation réelle vs organisation formelle",
-    "attributionNote": "L'article est signé de deux noms, dans cet ordre, sous le titre : « John W. Meyer and Brian Rowan », avec l'affiliation « Stanford University » (American Journal of Sociology, vol. 83, n° 2, septembre 1977, p. 340, signature relue sur l'image de la page). Aucun auteur principal n'est déclaré : le concept est de Meyer et Rowan, pas de Meyer seul. L'article renvoie trois fois à un texte antérieur des deux mêmes auteurs, « Notes on the Structure of Educational Organizations », communication présentée au congrès annuel de l'American Sociological Association à San Francisco en 1975 (liste de références, p. 362), à propos de la légitimité (p. 349), de l'école (p. 354) et de l'évitement de l'inspection par les tiers (p. 359) ; cette communication n'a pas été ouverte. Le vocabulaire du « couplage lâche » n'est pas d'eux : ils le reprennent explicitement de March et Olsen (1976) et de Weick (1976), p. 343. Que le mot « decoupling » apparaisse ici pour la première fois dans ce sens n'est pas établi.",
-    "quotation": {
-      "text": "[…] le découplage permet aux organisations de maintenir des structures formelles standardisées, légitimantes, tandis que leurs activités varient […].",
-      "reference": "John W. Meyer et Brian Rowan, « Institutionalized Organizations: Formal Structure as Myth and Ceremony », American Journal of Sociology, vol. 83, n° 2, septembre 1977, p. 340-363, p. 357, section « Resolving Inconsistencies »",
-      "translationNote": "Traduit pour cette fiche, traduction non publiée"
-    },
-    "sources": [
-      {
-        "label": "John W. Meyer et Brian Rowan, « Institutionalized Organizations: Formal Structure as Myth and Ceremony », American Journal of Sociology, vol. 83, n° 2, 1977, p. 340-363.",
-        "kind": "primary",
-        "reference": "10.1086/226550",
-        "url": "https://doi.org/10.1086/226550"
-      },
-      {
-        "label": "Dragoş Zelinschi, Yves Levant et Nicolas Berland, « Les motivations au découplage, au-delà de la seule quête de légitimité, l'exemple de l'introduction de l'IFRS 8 », congrès Comptabilités, économie et société, Montpellier, 2011.",
-        "kind": "francophone-reception",
-        "reference": "p. 1-8",
-        "url": "https://hal.science/hal-00650596"
-      }
-    ]
-  },
-  {
     "id": "nasa-tlx",
     "slug": "nasa-tlx",
     "title": "NASA-TLX : la charge en six dimensions",
