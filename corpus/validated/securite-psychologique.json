@@ -1,0 +1,90 @@
+{
+  "$schema": "../schema/carte.schema.json",
+  "id": "securite-psychologique",
+  "slug": "securite-psychologique",
+  "status": "VALIDATED",
+  "title": "Sécurité psychologique de l'équipe",
+  "themes": [
+    "apprentissage-organisationnel"
+  ],
+  "authors": [
+    {
+      "name": "Amy C. Edmondson",
+      "app_author_id": null
+    }
+  ],
+  "attribution_note": "Le terme vient de Schein et Bennis (1965), que cite Edmondson p. 354 : la sécurité de l'individu face au changement. Edmondson, seule signataire en 1999, en fait une croyance partagée de l'équipe.",
+  "quotation": {
+    "text": "La sécurité psychologique de l'équipe se définit comme une croyance partagée que l'équipe est sûre pour la prise de risque interpersonnel.",
+    "reference": "Amy Edmondson, « Psychological Safety and Learning Behavior in Work Teams », Administrative Science Quarterly, vol. 44, n° 2, juin 1999, p. 350-383.",
+    "locator": "p. 354, section « Team Psychological Safety », première phrase",
+    "language": "fr",
+    "original_text": "Team psychological safety is defined as a shared belief that the team is safe for interpersonal risk taking.",
+    "original_language": "en",
+    "translation": {
+      "kind": "in-house",
+      "translator": "Traduction de travail du lecteur primaire, sans coupe ; 138 caractères. « Safe for » est rendu par « sûre pour », au plus près ; « sans danger pour » serait une variante admissible. Aucune traduction française publiée de l'article n'a été trouvée.",
+      "edition": null
+    }
+  },
+  "hook": "Pourquoi reconnaître une erreur coûte-t-il plus dans une équipe que dans une autre ?",
+  "summary": "Croyance partagée qu'on peut prendre la parole dans l'équipe sans y être embarrassé, rejeté ou puni. Associée à son apprentissage dans 51 équipes d'une seule entreprise.",
+  "sources": [
+    {
+      "label": "Amy C. Edmondson, « Psychological Safety and Learning Behavior in Work Teams », Administrative Science Quarterly, vol. 44, n° 2, juin 1999, p. 350-383.",
+      "kind": "primary",
+      "locator": "p. 354 ; limites p. 378-379",
+      "doi_isbn": "10.2307/2666999",
+      "url": "https://doi.org/10.2307/2666999",
+      "consulted": "full-text"
+    },
+    {
+      "label": "Róisín O'Donovan et Éilish McAuliffe, « A systematic review exploring the content and outcomes of interventions to improve psychological safety, speaking up and voice behaviour », BMC Health Services Research, 20, 2020, art. 101.",
+      "kind": "secondary-academic",
+      "locator": "p. 1-2, 6-7",
+      "doi_isbn": "10.1186/s12913-020-4931-2",
+      "url": "https://bmchealthservres.biomedcentral.com/track/pdf/10.1186/s12913-020-4931-2",
+      "consulted": "full-text"
+    },
+    {
+      "label": "Stéphanie Maillet et Gilles Marcoux, « La sécurité psychologique au travail : une perspective théorique », Ad Machina, vol. 7, n° 1, 2023, p. 304-322.",
+      "kind": "francophone-reception",
+      "locator": "p. 307, 313-316",
+      "doi_isbn": "10.1522/radm.no7.1670",
+      "url": "https://revues.uqac.ca/index.php/ad_machina/article/download/1670/1432",
+      "consulted": "full-text"
+    }
+  ],
+  "review": {
+    "reviewer": "contrôle aveugle",
+    "date": "2026-12-03",
+    "attribution": "confirmee",
+    "quotation": "verbatim",
+    "sources": "resolvent",
+    "prose": "fidele",
+    "verdict": "PASS",
+    "rounds": 1,
+    "notes": [
+      "Texte primaire ouvert en entier : PDF JSTOR, Edmondson 1999, ASQ 44(2), p. 350-383, via https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Performance/Edmondson%20Psychological%20safety.pdf (34 pages d'article, folios « 351/ASQ, June 1999 » à « 383/ASQ »).",
+      "CITATION : sur la page dont le folio est « 354/ASQ, June 1999 », la section « Team Psychological Safety » s'ouvre par « Team psychological safety is defined as a shared belief that the team is safe for interpersonal risk taking. » La phrase est identique à original_text, avec la bonne page et la bonne position. La traduction française est déclarée « in-house », sans coupe, et elle est exacte.",
+      "ATTRIBUTION : même page, « The construct has roots in early research on organizational change, in which Schein and Bennis (1965) discussed the need to create psychological safety for individuals ». L'article est signé par la seule Amy Edmondson (le résumé indique « It introduces the construct of team psychological safety »). La notice Crossref le confirme : un seul auteur. Le concept au niveau de l'équipe vient bien d'Edmondson, le terme de Schein et Bennis, et attribution_note le dit correctement. Maillet et Marcoux (p. 307) retracent la même filiation : Schein et Bennis, puis Kahn, puis Edmondson.",
+      "PROSE, résumé : à la p. 354, Edmondson écrit « a sense of confidence that the team will not embarrass, reject, or punish someone for speaking up ». Le résumé (« prendre la parole […] sans y être embarrassé, rejeté ou puni ») est donc fidèle. Le résumé de l'article (p. 350) dit « Results of a study of 51 work teams in a manufacturing company […] show that team psychological safety is associated with learning behavior ». La carte écrit « associée », pas « cause ». Les p. 378-379 indiquent les limites : coupe instantanée (« this snapshot approach provides an incomplete picture ») et entreprise unique (« conducting the study in a single company imposed limitations, suggesting caution »). « 51 équipes d'une seule entreprise » rend donc la portée de l'étude de façon proportionnée.",
+      "PROSE, accroche : la question des coûts différents de la reconnaissance d'une erreur d'une équipe à l'autre est portée par le texte. Aux p. 351-352, Edmondson parle d'« admitting errors » comme d'un risque interpersonnel et rapporte que, selon les équipes infirmières, le personnel signale ou cache les erreurs de médicament. La question n'affirme aucune causalité.",
+      "État de la recherche (vigilance management) : la revue systématique O'Donovan et McAuliffe 2020, ouverte en entier (PDF BMC, 11 p.), conclut à des résultats mitigés des interventions (« Mixed results were found », résumé p. 1 ; p. 6-7). La carte ne promet aucun effet d'intervention, ce constat ne la contredit donc pas. Une recherche OpenAlex et Crossref a fait ressortir la méta-analyse de Frazier et al. (Personnel Psychology, 2016/2017, DOI 10.1111/peps.12183) ; je n'en ai vu que la notice, pas le texte. Rien de ce que j'ai lu ne rend trompeuse une carte qui s'en tient à une association dans un échantillon délimité. Semantic Scholar a renvoyé une erreur 429 et n'a pas été interrogé.",
+      "SOURCES : verify_reference a conclu (conclusive: true) pour les trois DOI. 10.2307/2666999 : Edmondson, 1999, ASQ, aucun écart. 10.1186/s12913-020-4931-2 : O'Donovan et McAuliffe, 2020, BMC HSR ; seul écart signalé, l'apostrophe typographique de « O’Donovan », sans portée. 10.1522/radm.no7.1670 : Maillet et Marcoux, 2023, Ad machina ; aucun écart. Les trois URL affichées ont été téléchargées et contiennent bien les textes annoncés. Ad Machina 7(1) couvre les p. 304-322 et les folios 307 et 313-316 existent. Le PDF BMC est paginé « Page 1 of 11 » à « 11 of 11 », ce qui correspond au localisateur p. 1-2, 6-7."
+    ]
+  },
+  "notes": [
+    "RÉDACTION (rédacteur de cartes, 2026-12-03), d'après corpus/evidence/securite-psychologique/lecture.json seul. Hook, summary, title, attribution_note et sources réécrits ; citation recopiée sans retouche de la lecture primaire. review laissé en PENDING.",
+    "HOOK, appuis : p. 351, « by admitting an error or asking for help, an individual may appear incompetent and thus suffer a blow to his or her image » (le coût) ; p. 352, deux infirmières du même hôpital, « you're never afraid to tell the Nurse Manager » et « You get put on trial! People get blamed for mistakes » ; p. 355, la sécurité « varies from team to team », ce qu'Edmondson ajoute à Argyris et Schön. La question situe la variation entre équipes sans y répondre.",
+    "SUMMARY, appuis : « croyance partagée » et « équipe », définition p. 354 (citation). « prendre la parole sans être embarrassé, rejeté ou puni » : p. 354, « a sense of confidence that the team will not embarrass, reject, or punish someone for speaking up ». « Associée à son apprentissage » : H2, sécurité vers comportement d'apprentissage, association sur données transversales (tableau 5). « 51 équipes d'une seule entreprise » : p. 358-362 et limites p. 379 (« The cross-sectional survey design prevented a demonstration of causality » ; une seule entreprise, échantillon non représentatif). Le mot « associée » est choisi contre toute lecture causale ; la performance n'est pas mentionnée, la relation sécurité-performance passant par l'apprentissage (H3) dans le seul modèle testé.",
+    "CHIFFRE 51 : la p. 358 annonce « a list of 53 teams » mais la ventilation et les analyses portent sur 51 équipes (427 réponses de 51 équipes). La carte retient 51, le nombre des équipes analysées.",
+    "CE QUE LA CARTE ÉVITE, selon les réserves de la lecture : « organisation » (niveau d'analyse : l'équipe) ; toute assimilation à l'apprentissage en double boucle (distinction absente de l'article de 1999, vérifiée par le lecteur) ; toute causalité ou généralité à toute équipe (p. 378, une chaîne d'assemblage cadencée « is less likely to benefit from learning behavior ») ; les retombées listées par Maillet et Marcoux p. 308-310, non pondérées.",
+    "TITRE : « de l'équipe » rend le « Team » de l'expression d'Edmondson et marque le déplacement de niveau qui lui revient (note d'attribution de la lecture). 34 caractères.",
+    "SOURCES, usage réel. O'Donovan et McAuliffe 2020 (texte intégral) : p. 2, rappel de la définition d'Edmondson comme croyance partagée et phénomène de groupe, ce qui confirme la lecture du niveau d'analyse ; p. 1, 6-7, portée : revue d'interventions limitée à la santé, résultats mitigés, trois études seulement mesurant la sécurité psychologique comme résultat. Ce second point ne passe pas dans la carte, qui ne dit rien de la façon de faire naître la sécurité psychologique. Maillet et Marcoux 2023 (texte intégral) : p. 307, généalogie Schein et Bennis puis Edmondson au niveau de l'équipe, et définition en français ; p. 313-316, recherches surtout occidentales, lacune sur la manière de la cultiver, besoin de recherches longitudinales. Frazier et al. 2017 non affiché : seul le résumé a été lu (metadata-only).",
+    "ATTRIBUTION : version courte de la note de la lecture primaire. Kahn (1990), placé par Maillet et Marcoux entre Schein et Bennis et Edmondson, n'est pas cité par Edmondson en 1999 et n'a pas été ouvert : il n'apparaît pas. Schein et Bennis (1965) n'ont pas été ouverts ; ce qui en est dit vient de la phrase d'Edmondson p. 354.",
+    "DROITS : la copie primaire lue est un tirage JSTOR hébergé dans un dossier de cours du MIT, statut de diffusion non établi ; le DOI renvoie 403 au scout. À trancher par le contrôle pour l'URL affichée.",
+    "Un contrôle aveugle indépendant est nécessaire avant tout déplacement en corpus/validated."
+  ],
+  "dossier": "corpus/evidence/securite-psychologique/"
+}

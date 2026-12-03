@@ -4314,6 +4314,44 @@ export const generatedConcepts: Concept[] = [
     ]
   },
   {
+    "id": "securite-psychologique",
+    "slug": "securite-psychologique",
+    "title": "Sécurité psychologique de l'équipe",
+    "authorLabel": "Amy C. Edmondson",
+    "hookQuestion": "Pourquoi reconnaître une erreur coûte-t-il plus dans une équipe que dans une autre ?",
+    "shortExplanation": "Croyance partagée qu'on peut prendre la parole dans l'équipe sans y être embarrassé, rejeté ou puni. Associée à son apprentissage dans 51 équipes d'une seule entreprise.",
+    "authors": [],
+    "themes": [
+      "apprentissage-organisationnel"
+    ],
+    "attributionNote": "Le terme vient de Schein et Bennis (1965), que cite Edmondson p. 354 : la sécurité de l'individu face au changement. Edmondson, seule signataire en 1999, en fait une croyance partagée de l'équipe.",
+    "quotation": {
+      "text": "La sécurité psychologique de l'équipe se définit comme une croyance partagée que l'équipe est sûre pour la prise de risque interpersonnel.",
+      "reference": "Amy Edmondson, « Psychological Safety and Learning Behavior in Work Teams », Administrative Science Quarterly, vol. 44, n° 2, juin 1999, p. 350-383, p. 354, section « Team Psychological Safety », première phrase",
+      "translationNote": "Traduit pour cette fiche, traduction non publiée"
+    },
+    "sources": [
+      {
+        "label": "Amy C. Edmondson, « Psychological Safety and Learning Behavior in Work Teams », Administrative Science Quarterly, vol. 44, n° 2, juin 1999, p. 350-383.",
+        "kind": "primary",
+        "reference": "p. 354 ; limites p. 378-379 · 10.2307/2666999",
+        "url": "https://doi.org/10.2307/2666999"
+      },
+      {
+        "label": "Róisín O'Donovan et Éilish McAuliffe, « A systematic review exploring the content and outcomes of interventions to improve psychological safety, speaking up and voice behaviour », BMC Health Services Research, 20, 2020, art. 101.",
+        "kind": "secondary-academic",
+        "reference": "p. 1-2, 6-7 · 10.1186/s12913-020-4931-2",
+        "url": "https://bmchealthservres.biomedcentral.com/track/pdf/10.1186/s12913-020-4931-2"
+      },
+      {
+        "label": "Stéphanie Maillet et Gilles Marcoux, « La sécurité psychologique au travail : une perspective théorique », Ad Machina, vol. 7, n° 1, 2023, p. 304-322.",
+        "kind": "francophone-reception",
+        "reference": "p. 307, 313-316 · 10.1522/radm.no7.1670",
+        "url": "https://revues.uqac.ca/index.php/ad_machina/article/download/1670/1432"
+      }
+    ]
+  },
+  {
     "id": "seuil-d-insatisfaction-salariale",
     "slug": "seuil-d-insatisfaction-salariale",
     "title": "Le seuil au-dessous duquel on se dit mal payé",
