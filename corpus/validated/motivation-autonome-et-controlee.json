@@ -1,0 +1,101 @@
+{
+  "$schema": "../schema/carte.schema.json",
+  "id": "motivation-autonome-et-controlee",
+  "slug": "motivation-autonome-et-controlee",
+  "status": "VALIDATED",
+  "title": "La qualité de la motivation",
+  "themes": [
+    "ce-qui-engage-au-travail"
+  ],
+  "theme_labels": {
+    "ce-qui-engage-au-travail": "Ce qui donne envie de s'y mettre"
+  },
+  "authors": [
+    {
+      "name": "Richard M. Ryan",
+      "app_author_id": null
+    },
+    {
+      "name": "Edward L. Deci",
+      "app_author_id": null
+    }
+  ],
+  "attribution_note": "Article de synthèse de Ryan et Deci, sans données nouvelles : ils situent l'origine de la théorie dans leur livre commun de 1985. Le regroupement en motivation « autonome » et « contrôlée » y est présenté comme un usage de certaines études.",
+  "quotation": {
+    "text": "[…] un contexte ne produit de régulation autonome que s'il soutient l'autonomie, laissant la personne se sentir compétente, reliée et autonome.",
+    "reference": "Richard M. Ryan et Edward L. Deci, « Self-Determination Theory and the Facilitation of Intrinsic Motivation, Social Development, and Well-Being », American Psychologist, vol. 55, n° 1, janvier 2000, p. 68-78.",
+    "locator": "p. 73-74, section « Facilitating Integration of Extrinsic Motivation », fin du dernier paragraphe de la p. 73 (la phrase passe à la p. 74)",
+    "language": "fr",
+    "original_text": "[…] contexts can yield autonomous regulation only if they are autonomy supportive, thus allowing the person to feel competent, related, and autonomous.",
+    "original_language": "en",
+    "translation": {
+      "kind": "in-house",
+      "translator": "Traduction de travail du lecteur primaire ; 143 caractères. Coupe en tête : la phrase complète commence par deux propositions (« Contexts can yield external regulation if there are salient rewards or threats and the person feels competent enough to comply; contexts can yield introjected regulation if a relevant reference group endorses the activity and the person feels competent and related; but »), retirées avec le « but » qui les oppose ; la coupe ne retourne pas le sens, elle retire le contraste avec les deux formes contrôlées. Le pluriel générique « contexts … they are » est rendu par le singulier « un contexte … s'il » pour tenir sous 150 caractères (le pluriel donne 152). « Related » est rendu par « reliée » (sentiment d'appartenance), le terme « affiliation » restant possible pour le besoin. « Thus allowing » est rendu par « laissant ». Texte vérifié sur l'image des pages 73 et 74. Aucune traduction française publiée de l'article n'a été trouvée.",
+      "edition": null
+    }
+  },
+  "hook": "Travailler parce qu'on y tient ou sous la contrainte, est-ce la même motivation ?",
+  "summary": "Selon Ryan et Deci, une motivation va de la contrainte (récompense, menace, culpabilité) au plein gré, que favorise un contexte soutenant compétence, lien et autonomie.",
+  "sources": [
+    {
+      "label": "Richard M. Ryan et Edward L. Deci, « Self-Determination Theory and the Facilitation of Intrinsic Motivation, Social Development, and Well-Being », American Psychologist, vol. 55, n° 1, 2000, p. 68-78.",
+      "kind": "primary",
+      "locator": "p. 69-74",
+      "doi_isbn": "10.1037/0003-066X.55.1.68",
+      "url": "https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf",
+      "consulted": "full-text"
+    },
+    {
+      "label": "Anja Van den Broeck et al., « Beyond intrinsic and extrinsic motivation: A meta-analysis on self-determination theory's multidimensional conceptualization of work motivation », Organizational Psychology Review, 2021.",
+      "kind": "secondary-academic",
+      "locator": "manuscrit accepté, p. 2, 26-30, 37-38",
+      "doi_isbn": "10.1177/20413866211006173",
+      "url": "https://lirias.kuleuven.be/retrieve/a4e314d7-81a1-45e7-aea8-d443d36c6e90",
+      "consulted": "partial"
+    },
+    {
+      "label": "Edward L. Deci, Richard Koestner et Richard M. Ryan, « Extrinsic Rewards and Intrinsic Motivation in Education: Reconsidered Once Again », Review of Educational Research, vol. 71, n° 1, 2001, p. 1-27.",
+      "kind": "secondary-academic",
+      "locator": "p. 1-14",
+      "doi_isbn": "10.3102/00346543071001001",
+      "url": "https://www.selfdeterminationtheory.org/SDT/documents/2001_DeciKoestnerRyan.pdf",
+      "consulted": "full-text"
+    },
+    {
+      "label": "Marylène Gagné et al., « Understanding and shaping the future of work with self-determination theory », Nature Reviews Psychology, vol. 1, 2022, p. 378-392.",
+      "kind": "secondary-academic",
+      "locator": "introduction",
+      "doi_isbn": "10.1038/s44159-022-00056-w",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9088153/",
+      "consulted": "partial"
+    }
+  ],
+  "review": {
+    "reviewer": "contrôle aveugle",
+    "date": "2026-12-11",
+    "attribution": "confirmee",
+    "quotation": "verbatim",
+    "sources": "resolvent",
+    "prose": "fidele",
+    "verdict": "PASS",
+    "rounds": 1,
+    "notes": [
+      "OUVERT : https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf (texte intégral, pdftotext). Pagination imprimée 68-78, en-tête « Vol. 55, No. 1, 68-78 ». La phrase originale est lue verbatim : elle se termine en bas de la p. 73 (« ...but contexts can yield autonomous regulation only ») et se poursuit en tête de la p. 74 (« if they are autonomy supportive, thus allowing the person to feel competent, related, and autonomous. »), dans la section « Facilitating Integration of Extrinsic Motivation », dernier paragraphe. Le locator est exact et la coupe en tête est signalée par […].",
+      "TRADUCTION : traduction maison déclarée. Le passage du pluriel au singulier et la suppression de « thus » sont déclarés et ne changent pas le sens. Point mineur, non bloquant : « can yield … only if » serait rendu plus exactement par « ne peut produire … que si ». La condition nécessaire est conservée dans les deux cas.",
+      "ATTRIBUTION : dans le même texte (p. 71), « Within SDT, Deci and Ryan (1985) introduced a second subtheory, called organismic integration theory (OIT) ». Les composites « controlled motivation » (externe + introjectée) et « autonomous motivation » (identifiée, intégrée, intrinsèque) y sont présentés comme formés « in some studies ». La note d'attribution est conforme et le concept appartient bien au binôme Ryan & Deci.",
+      "PROSE (résumé) : la régulation externe y est définie comme « external demand or reward contingency » et le texte évoque « salient rewards or threats ». L'introjection y est définie par « to avoid guilt or anxiety ». Le soutien à la compétence, au lien (relatedness) et à l'autonomie favorise l'internalisation (p. 73-74). « Selon Ryan et Deci » présente bien la thèse comme une proposition théorique, et non comme une loi démontrée.",
+      "VIGILANCE (état de la recherche) : j'ai ouvert le manuscrit accepté de Van den Broeck et al. 2021. La tentative avec curl a échoué (connection reset) ; j'ai obtenu le PDF par WebFetch puis l'ai passé à pdftotext. Résumé, p. 2 : la méta-analyse sur 124 échantillons « support SDT, but also adds precision » ; l'introjection a « both positive and negative implications ». P. 26-27 : « linear trend » des types de motivation le long du continuum, et une structure en continuum appuyée par Howard et al. 2017/2018 ; Chemolli & Gagné 2014 (« Evidence against the continuum structure ») est cité p. ~5 comme contestation. Limites, p. ~37 : la majorité des études sont « cross-sectional correlational survey designs », d'où un « clear need for longitudinal and quasi-experimental field research that would meet more causality criteria ». Le résumé de la carte reste attribué (« Selon Ryan et Deci »), ne présente pas de taille d'effet et ne promet aucun résultat. Ces réserves n'en inversent pas le sens. Non bloquant : un approfondissement pourrait mentionner le débat sur le continuum et le caractère surtout corrélationnel des preuves au travail.",
+      "SOURCES : verify_reference (conclusive: true, aucun écart) sur les quatre DOI. 10.1037/0003-066X.55.1.68 correspond à Ryan & Deci 2000, American Psychologist. 10.1177/20413866211006173 correspond à Van den Broeck, Howard, Van Vaerenbergh, Leroy, Gagné 2021, Organizational Psychology Review. 10.3102/00346543071001001 correspond à Deci, Koestner, Ryan 2001, Review of Educational Research. 10.1038/s44159-022-00056-w correspond à Gagné et al. 2022, Nature Reviews Psychology. La page PMC9088153 confirme vol. 1(7), p. 378-392. Je n'ai pas ouvert le PDF de Deci, Koestner & Ryan 2001 : seule la notice a été contrôlée.",
+      "HOOK : formulé comme une question, sans affirmation. Le cadrage « travail » est porté par la méta-analyse de Van den Broeck et al. 2021, qui porte sur la motivation au travail."
+    ]
+  },
+  "notes": [
+    "RÉDACTION (rédacteur de cartes, 2026-12-11), d'après corpus/evidence/motivation-autonome-et-controlee/lecture.json seul, sans recherche. title, hook, summary, attribution_note et sources rédigés ; citation recopiée sans retouche de la lecture primaire. review laissé en PENDING.",
+    "TITRE : « La qualité de la motivation » rend la question de la p. 69 (« what kind of motivation is being exhibited at any given time ») et la formulation des réserves de la lecture (la qualité de la motivation compte). Il évite à dessein « autonome » et « contrôle » (homonymie avec regulation-controle-autonome, Reynaud) et « autonomie » (propriété de l'emploi dans cinq-dimensions-de-l-emploi). L'id reste celui du dossier.",
+    "HOOK, appuis : p. 69, « People can be motivated because they value an activity or because there is strong external coercion » (« parce qu'on y tient » rend « value an activity », « sous la contrainte » rend « external coercion ») ; le travail est posé par la primaire p. 68 (« wait listlessly for the weekend as they go about their jobs ») et p. 74 (« why employees show no initiative »). La question n'affirme aucun effet sur la performance.",
+    "SUMMARY, appuis : « Selon Ryan et Deci » marque le statut théorique (revue programmatique des fondateurs, réserve NATURE DE LA PRIMAIRE). « va de … au » rend le continuum p. 72-73 sans l'ériger en étapes (p. 73, pas de parcours obligé) et sans réduire la théorie à deux pôles. « récompense, menace » : régulation externe, p. 72, et contextes à récompenses ou menaces saillantes, p. 73 ; « culpabilité » : régulation introjectée, p. 72. « plein gré » rend « the feeling of volition that can accompany any act » (p. 74), non l'indépendance. « que favorise un contexte soutenant compétence, lien et autonomie » : citation p. 73-74 et conditions de l'intériorisation p. 73 ; « favorise » est en deçà du « only if » de l'auteur, choix d'omission plutôt que d'excès.",
+    "CE QUE LA CARTE ÉVITE, selon les réserves de la lecture : toute affirmation que les récompenses ou les primes sapent la motivation (la primaire p. 70 généralise au-delà du tableau 1 de Deci, Koestner et Ryan 2001 ; résultats de laboratoire, enfants et étudiants, tâches intéressantes ; controverse avec Cameron, Pierce et Eisenberger connue d'un seul côté) ; tout ordre « plus intrinsèque, plus performant » (Van den Broeck et al. 2021, p. 2 et 29 : la régulation identifiée prédit mieux la performance) ; toute causalité au travail (Van den Broeck et al. 2021, p. 38 : études surtout transversales par questionnaire ; Gagné et al. 2022 : « associated ») ; toute inefficacité des incitations (Van den Broeck et al. 2021, p. 37) ; l'universalité des besoins comme fait (postulat, p. 74-75). « récompense » n'apparaît que comme exemple de régulation externe, ce que la p. 72 porte.",
+    "SOURCES, choix des quatre : la primaire, puis la méta-analyse sur le travail (portée et limites au travail), le résumé par ses auteurs de la méta-analyse de 1999 (portée des effets des récompenses), la revue de 2022 (associations au travail, non causalité). Aucun des trois secondaires n'est extérieur à l'école de l'autodétermination (réserve INDÉPENDANCE) : ils établissent la portée reconnue par l'école, pas une évaluation externe. Les pièces non ouvertes (Eisenberger et Cameron 1996 ; méta-analyse de 1999) ne sont pas affichées. Van den Broeck et al. 2021 : volume et pages de la revue non relevés par le lecteur ; locator en pagination du manuscrit accepté. Gagné et al. 2022 : XML PMC sans pagination, locator par section."
+  ],
+  "dossier": "corpus/evidence/motivation-autonome-et-controlee/"
+}
