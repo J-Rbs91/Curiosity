@@ -3053,6 +3053,51 @@ export const generatedConcepts: Concept[] = [
     ]
   },
   {
+    "id": "motivation-autonome-et-controlee",
+    "slug": "motivation-autonome-et-controlee",
+    "title": "La qualité de la motivation",
+    "authorLabel": "Richard M. Ryan, Edward L. Deci",
+    "hookQuestion": "Travailler parce qu'on y tient ou sous la contrainte, est-ce la même motivation ?",
+    "shortExplanation": "Selon Ryan et Deci, une motivation va de la contrainte (récompense, menace, culpabilité) au plein gré, que favorise un contexte soutenant compétence, lien et autonomie.",
+    "authors": [],
+    "themes": [
+      "ce-qui-engage-au-travail"
+    ],
+    "themeLabel": "Ce qui donne envie de s'y mettre",
+    "attributionNote": "Article de synthèse de Ryan et Deci, sans données nouvelles : ils situent l'origine de la théorie dans leur livre commun de 1985. Le regroupement en motivation « autonome » et « contrôlée » y est présenté comme un usage de certaines études.",
+    "quotation": {
+      "text": "[…] un contexte ne produit de régulation autonome que s'il soutient l'autonomie, laissant la personne se sentir compétente, reliée et autonome.",
+      "reference": "Richard M. Ryan et Edward L. Deci, « Self-Determination Theory and the Facilitation of Intrinsic Motivation, Social Development, and Well-Being », American Psychologist, vol. 55, n° 1, janvier 2000, p. 68-78, p. 73-74, section « Facilitating Integration of Extrinsic Motivation », fin du dernier paragraphe de la p. 73 (la phrase passe à la p. 74)",
+      "translationNote": "Traduit pour cette fiche, traduction non publiée"
+    },
+    "sources": [
+      {
+        "label": "Richard M. Ryan et Edward L. Deci, « Self-Determination Theory and the Facilitation of Intrinsic Motivation, Social Development, and Well-Being », American Psychologist, vol. 55, n° 1, 2000, p. 68-78.",
+        "kind": "primary",
+        "reference": "p. 69-74 · 10.1037/0003-066X.55.1.68",
+        "url": "https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf"
+      },
+      {
+        "label": "Anja Van den Broeck et al., « Beyond intrinsic and extrinsic motivation: A meta-analysis on self-determination theory's multidimensional conceptualization of work motivation », Organizational Psychology Review, 2021.",
+        "kind": "secondary-academic",
+        "reference": "manuscrit accepté, p. 2, 26-30, 37-38 · 10.1177/20413866211006173",
+        "url": "https://lirias.kuleuven.be/retrieve/a4e314d7-81a1-45e7-aea8-d443d36c6e90"
+      },
+      {
+        "label": "Edward L. Deci, Richard Koestner et Richard M. Ryan, « Extrinsic Rewards and Intrinsic Motivation in Education: Reconsidered Once Again », Review of Educational Research, vol. 71, n° 1, 2001, p. 1-27.",
+        "kind": "secondary-academic",
+        "reference": "p. 1-14 · 10.3102/00346543071001001",
+        "url": "https://www.selfdeterminationtheory.org/SDT/documents/2001_DeciKoestnerRyan.pdf"
+      },
+      {
+        "label": "Marylène Gagné et al., « Understanding and shaping the future of work with self-determination theory », Nature Reviews Psychology, vol. 1, 2022, p. 378-392.",
+        "kind": "secondary-academic",
+        "reference": "introduction · 10.1038/s44159-022-00056-w",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9088153/"
+      }
+    ]
+  },
+  {
     "id": "mythe-de-l-outil-quantitatif",
     "slug": "mythe-de-l-outil-quantitatif",
     "title": "Le mythe de l'outil quantitatif",
