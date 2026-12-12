@@ -2951,6 +2951,57 @@ export const generatedConcepts: Concept[] = [
     ]
   },
   {
+    "id": "modele-exigences-ressources",
+    "slug": "modele-exigences-ressources",
+    "title": "Le modèle exigences-ressources",
+    "authorLabel": "Evangelia Demerouti, Arnold B. Bakker, Friedhelm Nachreiner, Wilmar B. Schaufeli",
+    "hookQuestion": "Épuisement et engagement d’une personne tiennent-ils aux mêmes traits de son poste ?",
+    "shortExplanation": "Cadre heuristique, surtout étayé par questionnaires : les exigences du poste (coûteuses, pas toujours néfastes) vont avec l’épuisement, ses ressources avec l’engagement.",
+    "authors": [],
+    "themes": [
+      "ce-qui-engage-au-travail"
+    ],
+    "themeLabel": "Ce qui donne envie de s'y mettre",
+    "attributionNote": "Le modèle est publié sous ce nom en 2001 par quatre signataires, dans cet ordre : Evangelia Demerouti, Arnold B. Bakker, Friedhelm Nachreiner et Wilmar B. Schaufeli, dans un article du Journal of Applied Psychology consacré à l'épuisement professionnel. Ce texte de 2001 n'a pas été ouvert : il n'est connu que par sa notice et par des citations. La citation affichée et la définition reformulée viennent d'un éditorial de 2011 signé de deux des quatre auteurs, Evangelia Demerouti et Arnold B. Bakker, lu en entier ; leurs définitions y sont plus larges que celles de 2001. L'ajout de l'engagement au travail et d'un processus motivationnel est postérieur à 2001 (Schaufeli et Bakker, 2004), et Bakker et Demerouti présentent ensuite le modèle comme une théorie.",
+    "quotation": {
+      "text": "Selon le modèle JD–R, les exigences du travail sont à l’origine d’un processus d’altération de la santé, les ressources d’un processus motivationnel.",
+      "reference": "Evangelia Demerouti et Arnold B. Bakker, « The Job Demands–Resources model: Challenges for future research », SA Journal of Industrial Psychology, 37(2), 2011, Art. #974, 9 p. (éditorial de numéro spécial), doi:10.4102/sajip.v37i2.974, Page 1 of 9, section « Introduction », 2e phrase",
+      "translationNote": "Traduit pour cette fiche, traduction non publiée"
+    },
+    "sources": [
+      {
+        "label": "Evangelia Demerouti et Arnold B. Bakker, « The Job Demands–Resources model: Challenges for future research », SA Journal of Industrial Psychology, 37(2), 2011, art. 974.",
+        "kind": "primary",
+        "reference": "p. 1-2, 4, 6 · 10.4102/sajip.v37i2.974",
+        "url": "https://sajip.co.za/index.php/sajip/article/download/974/1037"
+      },
+      {
+        "label": "Evangelia Demerouti, Arnold B. Bakker, Friedhelm Nachreiner et Wilmar B. Schaufeli, « The job demands-resources model of burnout », Journal of Applied Psychology, 86(3), 2001, p. 499-512.",
+        "kind": "primary",
+        "reference": "10.1037/0021-9010.86.3.499",
+        "url": "https://api.crossref.org/works/10.1037/0021-9010.86.3.499"
+      },
+      {
+        "label": "Wilmar B. Schaufeli et Toon W. Taris, « A Critical Review of the Job Demands-Resources Model », dans G. F. Bauer et O. Hämmig (dir.), Bridging Occupational, Organizational and Public Health, Springer, 2014, p. 43-68.",
+        "kind": "secondary-academic",
+        "reference": "p. 44-48, 55-58 · 10.1007/978-94-007-5640-3_4",
+        "url": "https://dspace.library.uu.nl/bitstreams/da02b481-1a18-4b66-872a-f151ca33c4b5/download"
+      },
+      {
+        "label": "Anja Van den Broeck, Nele De Cuyper, Hans De Witte et Maarten Vansteenkiste, « Not all job demands are equal », European Journal of Work and Organizational Psychology, 19(6), 2010, p. 735-759.",
+        "kind": "secondary-academic",
+        "reference": "résumé, discussion · 10.1080/13594320903223839",
+        "url": "https://doi.org/10.1080/13594320903223839"
+      },
+      {
+        "label": "Arnold B. Bakker, Evangelia Demerouti et Ana Sanz-Vergel, « Job Demands–Resources Theory: Ten Years Later », Annual Review of Organizational Psychology and Organizational Behavior, 10, 2023, p. 25-53.",
+        "kind": "secondary-academic",
+        "reference": "p. 34, 44 · 10.1146/annurev-orgpsych-120920-053933",
+        "url": "https://doi.org/10.1146/annurev-orgpsych-120920-053933"
+      }
+    ]
+  },
+  {
     "id": "modele-mental-et-modele-de-simulation",
     "slug": "modele-mental-et-modele-de-simulation",
     "title": "Modèle mental et modèle de simulation",

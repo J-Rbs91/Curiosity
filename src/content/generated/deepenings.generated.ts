@@ -4513,6 +4513,66 @@ export const generatedDeepenings: Deepening[] = [
     ]
   },
   {
+    "conceptId": "modele-exigences-ressources",
+    "lead": [
+      "Imaginons deux personnes qui occupent le même poste, avec la même charge. Au bout d’un an, l’une est vidée, l’autre s’y investit avec plaisir. Supposons qu’un curseur unique l’explique : trop de pression d’un côté, pas assez de l’autre. Si c’était vrai, il suffirait de baisser la pression pour obtenir des gens investis.",
+      "Le modèle exigences-ressources, proposé en 2001 par Evangelia Demerouti, Arnold B. Bakker, Friedhelm Nachreiner et Wilmar B. Schaufeli, puis prolongé par plusieurs d’entre eux, refuse ce curseur unique. Il range ce que le poste fait à la personne en deux familles, ce qu’il lui demande et ce qu’il lui apporte, chacune agissant par son propre chemin. Ce qu’il démontre vraiment, et s’il s’agit d’une théorie ou d’une manière d’ordonner les questions, se discute encore entre ses propres auteurs."
+    ],
+    "sections": [
+      {
+        "title": "Ce qui coûte et ce qui aide",
+        "paragraphs": [
+          "Dans l’éditorial de 2011 signé par Demerouti et Bakker, une exigence est un aspect physique, psychologique, social ou organisationnel du poste qui réclame un effort soutenu, physique ou psychologique, ou des compétences, et qui a donc un coût physiologique, psychologique ou les deux. Le critère est le coût, pas la nuisance : les auteurs précisent qu’une exigence n’est « not necessarily negative ». Elle devient une source de stress lorsque l’effort demandé n’est pas suivi d’une récupération suffisante. La formulation de 2001, telle que la citent Schaufeli et Taris, était plus étroite : ni aspects psychologiques du poste ni compétences, seulement un effort physique ou mental.",
+          "Une ressource se reconnaît à ce qu’elle fait ; l’une de trois fonctions suffit : aider à atteindre les objectifs du travail, réduire les exigences et leurs coûts, ou stimuler la croissance personnelle, l’apprentissage et le développement. La deuxième compte : une ressource n’est pas un simple réconfort posé à côté de la charge, elle peut agir sur la charge elle-même.",
+          "Le modèle ne fournit aucune liste fermée. Son hypothèse de départ est que chaque métier a ses propres facteurs de risque, que l’on peut ranger dans ces deux catégories. Imaginons un service hospitalier : la détresse des familles y serait une exigence, l’appui d’une collègue expérimentée une ressource ; dans un entrepôt, les deux listes seraient tout autres. L’idée d’un équilibre entre contraintes et appuis était déjà présente chez Karasek (modèle demande-latitude, 1979) et Siegrist (déséquilibre effort-récompense, 1996) ; le modèle la reprend sans fixer à l’avance quelles exigences et quelles ressources compter."
+        ]
+      },
+      {
+        "title": "Deux chemins plutôt qu’un curseur",
+        "paragraphs": [
+          "Le cadre décrit deux processus. Le premier, dit d’altération de la santé, part des exigences : chroniques, elles usent et mènent à l’épuisement professionnel et à des problèmes de santé. Le second, motivationnel, part des ressources : leur présence mène à l’engagement, leur absence au cynisme. Il en découle que ne pas être épuisé et être engagé sont deux états différents, qu’il faut interroger séparément ; un poste peu chargé mais pauvre en ressources n’a, dans cette logique, aucune raison de susciter l’envie. Cette forme à deux chemins n’est pas tout à fait celle de 2001 : selon Schaufeli et Taris, le modèle visait alors l’épuisement professionnel, les exigences liées à l’épuisement, le manque de ressources au désengagement ; l’engagement au travail et le processus motivationnel ont été ajoutés en 2004 par Schaufeli et Bakker.",
+          "Les deux chemins se touchent. Puisqu’une ressource peut réduire les exigences et leurs coûts, elle va aussi avec moins d’épuisement. Le modèle propose en outre deux croisements : les ressources amortiraient l’effet des exigences sur la tension, et elles pèseraient surtout sur l’engagement quand les exigences sont élevées.",
+          "Ces croisements sont pourtant la partie la moins solide : selon Schaufeli et Taris, « the evidence for joint effects of demands and resources is rather weak », et dans une étude qu’ils rapportent, l’effet combiné n’ajoute que peu à la simple somme des deux effets. Lire le modèle comme une recette de compensation, des ressources pour neutraliser la charge, c’est donc s’appuyer sur son étage le plus fragile. Une thèse française de 2017 qui le présente sous cet angle note elle-même que l’hypothèse d’amortissement « a reçu peu d’attention […] probablement parce que la plupart des auteurs considèrent implicitement qu’elle est valide »."
+        ]
+      },
+      {
+        "title": "Une même exigence, deux effets",
+        "paragraphs": [
+          "Van den Broeck et ses collègues ont distingué en 2010 les exigences qui font obstacle, les entraves, de celles qui stimulent, les défis. Dans leurs données, les entraves vont avec l’épuisement et avec moins de vigueur ; les défis vont avec davantage de vigueur et ne sont pas liés à l’épuisement. Ces données, recueillies en une fois et auto-rapportées, ne permettent selon les auteurs eux-mêmes aucune conclusion sur le sens des relations.",
+          "Reste à savoir qui décide qu’une exigence est un défi. En 2011, Demerouti et Bakker tenaient la question pour encore ouverte ; en 2024, ils jugent la distinction à clarifier, parce que le classement dépend de l’interprétation qu’en fait le salarié. Imaginons une échéance serrée : l’une y voit une occasion de se montrer, l’autre un obstacle ; le même trait du poste est un défi pour l’une, une entrave pour l’autre."
+        ]
+      },
+      {
+        "title": "Ce que montrent les questionnaires",
+        "paragraphs": [
+          "L’essentiel des preuves vient de questionnaires remplis par les salariés. Selon Schaufeli et Taris, la plupart des premières études étaient transversales, c’est-à-dire menées à un seul moment ; une revue de 2023 signée par Bakker, Demerouti et Sanz-Vergel ne trouve que de rares études fondées sur des observateurs ou sur d’autres méthodes que l’auto-déclaration. L’éditorial de 2011 nuance : il affirme que les hypothèses tiennent aussi sur des données objectives et décrit l’étude de 2001 comme combinant les évaluations des salariés et celles d’observateurs. Quand une personne décrit au même moment son poste et son état, on voit que les deux vont ensemble ; on ne sait pas lequel entraîne l’autre.",
+          "Les études répétées dans le temps vont plus loin sans trancher. Une méta-analyse de Lesener et ses collègues (2020, 57 échantillons, 37 324 personnes), telle que la rapporte la revue de 2023, trouve que les exigences sont liées dans la durée à l’épuisement et les ressources surtout à l’engagement. Ce sont des liens prédictifs : ce qui précède annonce ce qui suit, sans démontrer que l’un cause l’autre. Et les auteurs de 2011 reconnaissent que les analyses corrélationnelles habituelles ne permettent pas de dire à partir de quel seuil il faudrait agir.",
+          "Et la flèche ne va pas dans un seul sens. Schaufeli et Taris relèvent que le modèle pose des relations causales simples et unidirectionnelles, alors que de nombreuses études longitudinales montrent une causalité réciproque. La théorie l’a depuis intégré : l’épuisement et l’engagement prédisent aussi les exigences et les ressources (Bakker et Demerouti, 2024). On peut le comprendre ainsi : l’état de la personne fait partie de ce qui façonne son poste, ou du moins la façon dont elle le décrit."
+        ]
+      },
+      {
+        "title": "Une personne, pas une organisation",
+        "paragraphs": [
+          "Selon l’éditorial de 2011, la recherche sur ce modèle s’est faite exclusivement au niveau individuel. Schaufeli et Taris y voient essentiellement une approche de l’individu et notent que ses applications aux équipes ont parfois violé un principe simple, celui de la compatibilité des niveaux : une relation observée entre des personnes ne se transporte pas d’elle-même à des groupes.",
+          "Imaginons une direction qui lit que les ressources vont avec l’engagement et en ajoute une, la même pour tous, en attendant un service plus engagé. Elle franchit trois pas que les sources n’autorisent pas : d’une association à une cause, d’un lien entre individus à un effet sur un collectif, et d’une ressource définie par sa fonction à un dispositif identique pour tous. Le modèle ne dit pas ce qui vaut pour une organisation."
+        ]
+      },
+      {
+        "title": "Une manière de penser ou une théorie",
+        "paragraphs": [
+          "Schaufeli et Taris, dont le premier a cosigné l’article de 2001, décrivent un modèle « heuristic in nature », une façon de penser plutôt qu’un modèle unique. Pour eux, il est descriptif et non explicatif : il précise des relations entre des classes de variables sans fournir d’explication psychologique particulière, et ses deux processus découlent par définition de la manière dont exigences et ressources sont conçues. On peut le comprendre ainsi : si une exigence est par définition ce qui coûte un effort, constater qu’elle va avec l’épuisement confirme en partie la définition elle-même.",
+          "Bakker et Demerouti soutiennent l’inverse. En 2024, ils présentent une théorie influente et la disent falsifiable, c’est-à-dire exposée à être démentie par les faits, à travers neuf propositions de médiation (un effet qui passe par un état intermédiaire) et de modération (un effet dont la force dépend d’un autre facteur, comme dans les croisements évoqués plus haut).",
+          "Ce désaccord reste interne : les deux camps comptent des auteurs du modèle, et l’équipe de Van den Broeck, la plus indépendante de ces voix, travaille dans le cadre et le prolonge plutôt qu’elle ne le conteste. Ce qu’objecterait une critique extérieure au cadre, il faudra le chercher hors de ce cercle. Pour savoir en quels termes exacts le modèle a été posé d’abord, avant l’engagement et avant le mot théorie, c’est l’article de 2001 du Journal of Applied Psychology qu’il faudra lire."
+        ]
+      }
+    ],
+    "limits": [
+      "L’article de 2001 (Journal of Applied Psychology, 86(3)) n’est connu que par sa notice et par les citations qu’en font Schaufeli et Taris (2014) et Demerouti et Bakker (2011) : rien sur son contenu au-delà de ces citations, ni échantillon, ni méthodes. Schaufeli et Bakker (2004), connu par sa notice, date l’ajout de l’engagement, rien de plus.",
+      "Les méta-analyses de Lesener et al. (2020) et de Crawford, LePine et Rich (2010), ainsi que Hu et al. (2011), ne sont connues que par ce qu’en disent les textes ouverts : aucun chiffre ni résultat au-delà de ces mentions. Les neuf propositions de 2024 ne sont pas énumérées : aucune phrase sur leur contenu. Les spirales de gain et de perte (2024) et les seuils d’action (2011) ne sont que nommés : aucune explication de leur mécanisme.",
+      "Schaufeli et Taris, la revue de 2023 et la FAQ de 2024 ne sont lus que partiellement, et toutes les critiques lues viennent d’auteurs du modèle ou de chercheurs qui travaillent dans son cadre : aucune critique indépendante, aucune affirmation de consensus ou de réfutation. La lecture de la réciprocité par la perception du poste est une interprétation signalée, pas une thèse des auteurs."
+    ]
+  },
+  {
     "conceptId": "modele-mental-et-modele-de-simulation",
     "lead": [
       "Demandez à quelqu’un qui travaille depuis dix ans dans le même service qui prévient qui lorsqu’une livraison prend du retard, quelle information arrive sur quel bureau, ce que chaque équipe cherche à obtenir de son côté. Sa réponse sera fine, nuancée, souvent plus juste qu’aucune procédure écrite. Demandez-lui maintenant ce qu’il adviendra des délais si l’on double la taille du stock d’avance : la réponse viendra encore, avec la même assurance tranquille. Celle-là, elle, a de bonnes chances d’être fausse.",
