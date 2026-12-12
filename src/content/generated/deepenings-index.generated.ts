@@ -96,6 +96,7 @@ export const deepenedConceptIds: readonly ConceptId[] = [
   "mesure-devenue-cible",
   "mobilite-et-segmentation-de-l-emploi",
   "modele-du-fromage-suisse",
+  "modele-exigences-ressources",
   "modele-mental-et-modele-de-simulation",
   "modele-mondial-et-modes-de-comportement",
   "mythe-de-l-outil-quantitatif",
