@@ -1438,6 +1438,50 @@ export const generatedConcepts: Concept[] = [
     ]
   },
   {
+    "id": "desequilibre-efforts-recompenses",
+    "slug": "desequilibre-efforts-recompenses",
+    "title": "Le déséquilibre efforts-récompenses",
+    "authorLabel": "Johannes Siegrist",
+    "hookQuestion": "Un effort élevé au travail pèse-t-il plus lourd quand il n'est pas payé de retour ?",
+    "shortExplanation": "Modèle : dans le contrat de travail, un effort élevé contre peu de récompense (argent, estime, carrière) nuirait à la santé ; des cohortes l'associent à la dépression.",
+    "authors": [],
+    "themes": [
+      "ce-que-l-emploi-depose"
+    ],
+    "attributionNote": "Le modèle est de Johannes Siegrist, qui signe seul l'article que lui-même et Jian Li désignent en 2016 comme l'article de référence international original du modèle : « Adverse health effects of high-effort/low-reward conditions », Journal of Occupational Health Psychology, 1(1), 1996, p. 27-41. Auteur unique, titre, revue et millésime 1996 sont relevés sur la notice Crossref ; ce texte n'a pas été ouvert. La citation et la définition viennent d'un texte plus tardif, une revue systématique de 2016 cosignée par Johannes Siegrist et Jian Li, qui expose le modèle et fait le point sur ses preuves vingt ans après : ce n'est pas le texte fondateur, et Jian Li n'est pas coauteur du modèle.",
+    "quotation": {
+      "text": "Le modèle affirme que le manque de réciprocité (effort élevé, faible récompense) engendre de fortes émotions négatives et des réactions de stress […]",
+      "reference": "Johannes Siegrist et Jian Li, « Associations of Extrinsic and Intrinsic Components of Work Stress with Health: A Systematic Review of Evidence on the Effort-Reward Imbalance Model », International Journal of Environmental Research and Public Health, 13(4), 2016, art. 432, doi:10.3390/ijerph13040432, Section 1 « Introduction », 3e paragraphe",
+      "translationNote": "Traduit pour cette fiche, traduction non publiée"
+    },
+    "sources": [
+      {
+        "label": "Johannes Siegrist et Jian Li, « Associations of Extrinsic and Intrinsic Components of Work Stress with Health », International Journal of Environmental Research and Public Health, 13(4), 2016, art. 432.",
+        "kind": "primary",
+        "reference": "sections 1, 3 à 5 · 10.3390/ijerph13040432",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4847094/fullTextXML"
+      },
+      {
+        "label": "Johannes Siegrist, « Adverse health effects of high-effort/low-reward conditions », Journal of Occupational Health Psychology, 1(1), 1996, p. 27-41.",
+        "kind": "primary",
+        "reference": "10.1037/1076-8998.1.1.27",
+        "url": "https://doi.org/10.1037/1076-8998.1.1.27"
+      },
+      {
+        "label": "Reiner Rugulies, Birgit Aust et Ida E. H. Madsen, « Effort–reward imbalance at work and risk of depressive disorders », Scandinavian Journal of Work, Environment & Health, 43(4), 2017, p. 294-306.",
+        "kind": "secondary-academic",
+        "reference": "p. 294-295, 300-304 · 10.5271/sjweh.3632",
+        "url": "https://www.sjweh.fi/pdf-237022-144866?filename=Effort-reward-imbalance-a.pdf"
+      },
+      {
+        "label": "Mika Kivimäki et al., « Effort-reward imbalance, procedural injustice and relational injustice as psychosocial predictors of health », Occupational and Environmental Medicine, 64(10), 2007, p. 659-665.",
+        "kind": "secondary-academic",
+        "reference": "introduction, discussion · 10.1136/oem.2006.031310",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2078405/"
+      }
+    ]
+  },
+  {
     "id": "disponibilite-operationnelle",
     "slug": "disponibilite-operationnelle",
     "title": "La disponibilité opérationnelle",

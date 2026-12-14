@@ -2224,6 +2224,62 @@ export const generatedDeepenings: Deepening[] = [
     ]
   },
   {
+    "conceptId": "desequilibre-efforts-recompenses",
+    "lead": [
+      "Imaginons deux techniciennes d’un même service qui, pendant un an, enchaînent les heures supplémentaires et les remplacements au pied levé. En fin d’année, l’une obtient une promotion et les remerciements appuyés de sa hiérarchie ; l’autre n’obtient ni l’une ni les autres, et apprend que son poste pourrait être supprimé. Elles ont fourni le même effort. Sortent-elles de cette année dans le même état ?",
+      "Johannes Siegrist propose de chercher la réponse moins dans la quantité de travail que dans ce que ce travail rapporte en retour. Lui-même et Jian Li désignent son article de 1996, qu’il signe seul, comme la référence internationale originale du modèle. Ce modèle regarde l’emploi comme un échange, et tient l’échange perdant pour une source de stress aux effets durables sur la santé. C’est une hypothèse : ce qui a été établi ensuite, ce sont des associations statistiques, surtout prospectives, et non une causalité démontrée."
+    ],
+    "sections": [
+      {
+        "title": "Ce qui compte comme retour",
+        "paragraphs": [
+          "Dans leur texte de 2016, Siegrist et Li fondent le modèle sur le contrat de travail et sur un principe de réciprocité : ce que l’on reçoit en échange de ses efforts comprend l’argent, l’estime et les perspectives de carrière, c’est-à-dire la promotion et la sécurité de l’emploi. Rugulies, Aust et Madsen y ajoutent le respect. La seconde technicienne n’a donc pas besoin d’être moins payée que la première pour se trouver, selon le modèle, du côté d’une récompense faible : l’absence de perspective et la menace sur son poste relèvent déjà d’une récompense faible.",
+          "Le retour ne se juge pas non plus dans l’absolu. Kivimäki et ses coauteurs, parmi lesquels Siegrist, écrivent qu’ici l’estime est pesée contre les efforts et « does matter to the extent only that no equivalence of return is given » : elle ne compte que dans la mesure où il n’y a pas d’équivalence de retour. Cela implique qu’une même reconnaissance peut suffire à qui fournit un effort modéré et manquer à qui fournit un effort lourd."
+        ]
+      },
+      {
+        "title": "Trois situations où le déséquilibre est fréquent",
+        "paragraphs": [
+          "Selon Kivimäki et ses coauteurs, le déséquilibre est fréquent dans trois situations : quand les salariés n’ont pas d’autre choix sur le marché du travail, quand ils visent des emplois très disputés, ou quand ils présentent un engagement excessif dans leur travail. La première est une dépendance, la deuxième un choix stratégique.",
+          "La troisième situation ne vient pas de l’emploi mais de la personne. Siegrist et Li décrivent le sur-engagement comme une manière de faire face aux situations exigeantes, marquée par un engagement excessif et le désir de garder le contrôle. Le modèle distingue ainsi deux côtés : l’effort et la récompense, dits composantes extrinsèques parce qu’ils tiennent à la situation de travail, et le sur-engagement, composante intrinsèque, qui tient à la façon dont chacun s’y engage."
+        ]
+      },
+      {
+        "title": "Trois hypothèses, inégalement soutenues",
+        "paragraphs": [
+          "Siegrist et Li formulent explicitement trois hypothèses. Chacune des trois mesures, l’effort, la récompense et le sur-engagement, aurait un effet direct sur la santé. Leur combinaison, par exemple sous la forme d’un rapport qui chiffre le déséquilibre pour chaque personne, aurait un effet plus fort que chacune d’elles séparément. Enfin, le sur-engagement amplifierait l’effet du déséquilibre : à échange égal, les personnes les plus sur-engagées seraient les plus atteintes.",
+          "Dans leur revue de 2016, l’effet direct du sur-engagement est soutenu par 10 études sur 12. L’amplification ne trouve qu’un appui limité : sur 21 études qui la testent, 13 ne la confirment pas et 8 la confirment, presque toutes transversales ou cas-témoins. Les auteurs concluent eux-mêmes : « Limited support only was found ». Leur synthèse est narrative, sans calcul d’ensemble, parce que les études n’étaient pas assez comparables. Cette revue écarte par ailleurs délibérément les résultats qui ne portent que sur l’effort et la récompense : ce que l’on sait du déséquilibre lui-même vient d’autres travaux."
+        ]
+      },
+      {
+        "title": "Ce que les cohortes montrent sur la dépression",
+        "paragraphs": [
+          "Kivimäki et ses coauteurs ont suivi deux cohortes finlandaises du secteur public, mesurées en 2000-2002 puis en 2004, en excluant les personnes déjà malades au départ. Dans la plus grande, 18 066 salariés dont 78 % de femmes, le quart le plus exposé au déséquilibre présente un rapport de cotes de 1,48 (intervalle de confiance à 95 % : 1,21-1,80) pour une dépression diagnostiquée par un médecin, et de 1,83 pour une détresse psychique, après ajustement sur l’âge, le sexe, la position professionnelle et l’injustice organisationnelle. Dans la cohorte hospitalière, 4 833 personnes, l’association avec la dépression diagnostiquée n’est pas significative (1,58 ; 0,93-2,68). Le déséquilibre y était mesuré par une question d’effort et trois de récompense, des mesures de substitution dont les auteurs disent qu’elles « represent incomplete assessments of the construct ».",
+          "En 2017, Rugulies, Aust et Madsen rassemblent huit cohortes, 84 963 salariés et 2 897 nouveaux cas de dépression. L’estimation commune est de 1,49 (1,23-1,80), et sept études sur huit vont dans le sens d’un risque accru. Mais elles divergent sensiblement entre elles (hétérogénéité, mesurée par l’indice I², de 59,4 %), et une étude danoise, qui repère la dépression par l’achat d’antidépresseurs, va en sens inverse, sans être significative. Les auteurs y voient la preuve la plus forte à ce jour que le déséquilibre « may play a role in the etiology of depressive disorders » : qu’il pourrait jouer un rôle dans l’apparition de ces troubles, non qu’il la cause.",
+          "Toutes les études mesuraient le déséquilibre par les déclarations des salariés eux-mêmes, et une humeur déjà basse au départ peut produire des associations trompeuses : quelqu’un d’abattu juge peut-être son travail plus ingrat qu’il n’est. Toutes l’ont mesuré une seule fois, au début, sans savoir si l’échange est resté perdant. Certaines limites peuvent gonfler l’association, d’autres la réduire, et l’éventuel biais de publication, qui ferait paraître surtout les résultats positifs, ne peut pas être testé de façon interprétable avec moins de dix estimations. Les auteurs demandent des mesures répétées, d’autres méthodes que l’auto-déclaration et des entretiens diagnostiques."
+        ]
+      },
+      {
+        "title": "Un échange, et non une manière d’être traité",
+        "paragraphs": [
+          "Le déséquilibre ressemble à une injustice, et Kivimäki et ses coauteurs le situent dans ce cadre : il relève de l’injustice de l’échange, ou de l’injustice distributive quand des récompenses rares doivent être réparties entre plusieurs personnes. Il se distingue de la justice dite organisationnelle, qui porte sur le climat de l’encadrement et la qualité des relations avec la hiérarchie, alors que le déséquilibre porte sur la réciprocité à l’intérieur d’un contrat formel, le contrat de travail. Imaginons un chef de service courtois et équitable dans ses décisions, à la tête d’un service où aucune promotion n’est possible : la relation peut être juste et l’échange perdant. Dans leurs données, les deux mesures se recouvrent peu ; les auteurs les jugent complémentaires plutôt que redondantes, ce qui s’accorde avec l’association citée plus haut, restée visible après ajustement sur l’injustice organisationnelle.",
+          "Le modèle se distingue aussi de celui qui oppose les exigences du travail aux ressources dont on dispose pour y faire face : le déséquilibre ne mesure pas des contraintes ou des ressources pour elles-mêmes, mais un rapport d’échange. Siegrist et Li reprochent au modèle concurrent qu’un ensemble net d’hypothèses empiriquement testées sur la manière dont exigences et ressources interagissent lui manque encore ; c’est le jugement des auteurs d’un modèle rival, pas un constat indépendant."
+        ]
+      },
+      {
+        "title": "Des preuves venues surtout de l’intérieur",
+        "paragraphs": [
+          "Siegrist et Li reconnaissent eux-mêmes qu’« a potential reporting bias cannot be excluded as both authors are involved in scientific research on the ERI model since many years », et ils n’ont pas pu évaluer le biais de publication. Siegrist est coauteur de l’étude finlandaise. L’équipe de Rugulies est la plus extérieure, mais trois des huit estimations qu’elle rassemble viennent d’articles signés ou cosignés par Siegrist."
+        ]
+      }
+    ],
+    "limits": [
+      "L’article de 1996 (Siegrist seul, Journal of Occupational Health Psychology, 1(1), p. 27-41) n’est atteint que par sa notice Crossref : aucune phrase sur son contenu, ses hypothèses ou ses mesures ; seuls l’auteur, l’année et la qualification que lui donnent Siegrist et Li en 2016 sont écrits. Aucune date antérieure à 1996 n’est écrite, et « international » n’autorise aucune affirmation sur des travaux antérieurs.",
+      "Rugulies et al. 2017 est lu en partie : les p. 296-299 (caractéristiques et qualité des études) ne fondent rien. La revue de 2016 exclut les résultats sur les seules composantes extrinsèques (ouvrage de Siegrist et Wahrendorf non ouvert) : les preuves sur le déséquilibre lui-même se limitent ici à la santé mentale, via Kivimäki 2007 et Rugulies 2017.",
+      "Aucune critique extérieure au cercle de Siegrist n’a été lue ; Mayerl et al. 2020 (effets intra- et inter-individuels) n’a pas été ouvert et ne peut être invoqué. La modération par le sur-engagement n’est pas établie (8 études sur 21, presque toutes transversales ou cas-témoins). Le volet carrière des récompenses n’est nommé que « career opportunities (promotion, job security) », sans autre étiquette. Toutes les données citées sont des associations."
+    ]
+  },
+  {
     "conceptId": "disponibilite-operationnelle",
     "lead": [
       "Un appareil immobilisé à l’atelier ne tombe pas en panne. La remarque est banale, et elle suffit à fausser une mesure : quand on compte la durée moyenne entre deux défaillances, on ne compte que les heures de marche. Les journées d’immobilisation ne s’ajoutent nulle part, elles sortent simplement du calcul. Un matériel peut donc afficher des chiffres flatteurs et n’être là, dans les faits, qu’un jour sur deux. Celui qui doit s’en servir, lui, ne compte pas en heures de marche : il compte en jours, et il veut savoir si l’appareil répondra mardi matin.",
