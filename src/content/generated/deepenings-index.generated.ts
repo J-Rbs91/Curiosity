@@ -55,6 +55,7 @@ export const deepenedConceptIds: readonly ConceptId[] = [
   "definition-de-la-psychologie-economique",
   "depassement-et-effondrement",
   "deplacement-des-buts",
+  "desequilibre-efforts-recompenses",
   "disponibilite-operationnelle",
   "division-sexuelle-et-rapports-de-sexe",
   "documents-prescripteurs",

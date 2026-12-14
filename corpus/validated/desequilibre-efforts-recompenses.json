@@ -1,0 +1,94 @@
+{
+  "$schema": "../schema/carte.schema.json",
+  "id": "desequilibre-efforts-recompenses",
+  "slug": "desequilibre-efforts-recompenses",
+  "status": "VALIDATED",
+  "title": "Le déséquilibre efforts-récompenses",
+  "themes": [
+    "ce-que-l-emploi-depose"
+  ],
+  "authors": [
+    {
+      "name": "Johannes Siegrist",
+      "app_author_id": null
+    }
+  ],
+  "attribution_note": "Le modèle est de Johannes Siegrist, qui signe seul l'article que lui-même et Jian Li désignent en 2016 comme l'article de référence international original du modèle : « Adverse health effects of high-effort/low-reward conditions », Journal of Occupational Health Psychology, 1(1), 1996, p. 27-41. Auteur unique, titre, revue et millésime 1996 sont relevés sur la notice Crossref ; ce texte n'a pas été ouvert. La citation et la définition viennent d'un texte plus tardif, une revue systématique de 2016 cosignée par Johannes Siegrist et Jian Li, qui expose le modèle et fait le point sur ses preuves vingt ans après : ce n'est pas le texte fondateur, et Jian Li n'est pas coauteur du modèle.",
+  "quotation": {
+    "text": "Le modèle affirme que le manque de réciprocité (effort élevé, faible récompense) engendre de fortes émotions négatives et des réactions de stress […]",
+    "attributed_to": null,
+    "reference": "Johannes Siegrist et Jian Li, « Associations of Extrinsic and Intrinsic Components of Work Stress with Health: A Systematic Review of Evidence on the Effort-Reward Imbalance Model », International Journal of Environmental Research and Public Health, 13(4), 2016, art. 432, doi:10.3390/ijerph13040432.",
+    "locator": "Section 1 « Introduction », 3e paragraphe",
+    "language": "fr",
+    "original_text": "The model asserts that lack of reciprocity (high effort in combination with low reward) generates strong negative emotions and stress responses […]",
+    "original_language": "en",
+    "translation": {
+      "kind": "in-house",
+      "translator": "Traduction de travail du lecteur primaire du corpus, non publiée. Phrase complète de l'original : « The model asserts that lack of reciprocity (high effort in combination with low reward) generates strong negative emotions and stress responses with adverse long-term effects on health. » Coupe finale marquée […] : « with adverse long-term effects on health » (avec des effets défavorables à long terme sur la santé) est retiré pour tenir sous 150 caractères (149) ; la coupe ne change pas le sens, la phrase reste une affirmation du modèle (« asserts ») et non un résultat. « In combination with » est rendu par une virgule dans la parenthèse. La phrase précédente du même paragraphe (« With its focus on the work contract this model is based on the principle of social reciprocity […] ») donne le cadre : la réciprocité est celle du contrat de travail.",
+      "edition": null
+    }
+  },
+  "hook": "Un effort élevé au travail pèse-t-il plus lourd quand il n'est pas payé de retour ?",
+  "summary": "Modèle : dans le contrat de travail, un effort élevé contre peu de récompense (argent, estime, carrière) nuirait à la santé ; des cohortes l'associent à la dépression.",
+  "sources": [
+    {
+      "label": "Johannes Siegrist et Jian Li, « Associations of Extrinsic and Intrinsic Components of Work Stress with Health », International Journal of Environmental Research and Public Health, 13(4), 2016, art. 432.",
+      "kind": "primary",
+      "locator": "sections 1, 3 à 5",
+      "doi_isbn": "10.3390/ijerph13040432",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4847094/fullTextXML",
+      "consulted": "full-text"
+    },
+    {
+      "label": "Johannes Siegrist, « Adverse health effects of high-effort/low-reward conditions », Journal of Occupational Health Psychology, 1(1), 1996, p. 27-41.",
+      "kind": "primary",
+      "locator": null,
+      "doi_isbn": "10.1037/1076-8998.1.1.27",
+      "url": "https://doi.org/10.1037/1076-8998.1.1.27",
+      "consulted": "metadata-only"
+    },
+    {
+      "label": "Reiner Rugulies, Birgit Aust et Ida E. H. Madsen, « Effort–reward imbalance at work and risk of depressive disorders », Scandinavian Journal of Work, Environment & Health, 43(4), 2017, p. 294-306.",
+      "kind": "secondary-academic",
+      "locator": "p. 294-295, 300-304",
+      "doi_isbn": "10.5271/sjweh.3632",
+      "url": "https://www.sjweh.fi/pdf-237022-144866?filename=Effort-reward-imbalance-a.pdf",
+      "consulted": "partial"
+    },
+    {
+      "label": "Mika Kivimäki et al., « Effort-reward imbalance, procedural injustice and relational injustice as psychosocial predictors of health », Occupational and Environmental Medicine, 64(10), 2007, p. 659-665.",
+      "kind": "secondary-academic",
+      "locator": "introduction, discussion",
+      "doi_isbn": "10.1136/oem.2006.031310",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2078405/",
+      "consulted": "full-text"
+    }
+  ],
+  "review": {
+    "reviewer": "contrôle aveugle",
+    "date": "2026-12-14",
+    "attribution": "confirmee",
+    "quotation": "verbatim",
+    "sources": "resolvent",
+    "prose": "fidele",
+    "verdict": "PASS",
+    "rounds": 1,
+    "notes": [
+      "CITATION — ouvert le texte intégral XML Europe PMC (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4847094/fullTextXML) de Siegrist & Li 2016. Section « 1. Introduction », 3e paragraphe (qui commence par « A third approach combines extrinsic and intrinsic factors within an integrative model »), on lit mot pour mot : « The model asserts that lack of reciprocity (high effort in combination with low reward) generates strong negative emotions and stress responses with adverse long-term effects on health. » L'original_text déclaré est identique jusqu'à la coupe, qui est signalée par […]. La traduction est déclarée comme traduction maison ; elle est fidèle (« in combination with » rendu par une virgule ; la fin retirée, « with adverse long-term effects on health », est restituée dans la note de traduction). Le localisateur est exact.",
+      "ATTRIBUTION — même texte, Méthodes : « the year of publication of the original international reference paper of the ERI model was 1996 [14] ». La référence 14 de la bibliographie XML est « Siegrist J. Adverse health effects of high-effort/low-reward conditions. J. Occup. Health Psychol. 1996;1:27–41, doi:10.1037/1076-8998.1.1.27 ». Crossref (verify_reference, conclusive: true, aucun écart) : un seul auteur, Johannes Siegrist, JOHP, 1996. Je n'ai pas ouvert l'article de 1996 (APA, payant) ; la carte le déclare comme metadata-only. Je n'ai trouvé aucune revendication de paternité concurrente. Kivimäki et al. 2007 (PMC2078405, ouvert) rattachent le modèle à « the fundamental sociological notion of contractual reciprocity ».",
+      "SOURCES — verify_reference, conclusive: true et aucun écart pour les quatre DOI. 10.3390/ijerph13040432 renvoie à Siegrist et Li, IJERPH, 2016 (le XML porte 13(4), 432). 10.1037/1076-8998.1.1.27 renvoie à Siegrist seul, 1996. 10.5271/sjweh.3632 renvoie à Rugulies, Aust et Madsen, 2017 : le PDF sjweh.fi, ouvert, porte en en-tête « Scand J Work Environ Health. 2017;43(4):294–306 », et la pagination 294-299 est visible dans les pieds de page. 10.1136/oem.2006.031310 renvoie à Kivimäki, Vahtera, Elovainio, Virtanen et Siegrist, OEM 2007;64(10):659–665 (page PMC ouverte). Deux points secondaires, sans motif de REWORK : (a) les libellés de Siegrist & Li, Rugulies et Kivimäki omettent les sous-titres (pour Kivimäki : « : complementary or redundant models? »), ce qui reste cohérent dans toute la carte ; (b) Kivimäki 2007 est classé « secondary-academic » alors que Siegrist en est le cinquième coauteur, ce qu'on peut préciser si on le souhaite.",
+      "PROSE, summary — « dans le contrat de travail » vient de Siegrist & Li : « With its focus on the work contract this model is based on the principle of social reciprocity ». La parenthèse « argent, estime, carrière » correspond à « rewards … include money, esteem, and career opportunities (promotion, job security) » dans le même texte, et à « money, esteem and promotion prospects including job security » chez Kivimäki 2007. « nuirait à la santé » est au conditionnel et introduit par « Modèle : ». La phrase présente donc une hypothèse du modèle, pas une loi établie, ce qui correspond au « The model asserts » de la source. « des cohortes l'associent à la dépression » : j'ai ouvert le PDF de Rugulies et al. 2017, p. 294, résumé. On y lit « eight eligible cohort studies, encompassing 84 963 employees … Seven of the eight studies suggested an increased risk … pooled random-effects estimate was 1.49 [95% CI 1.23–1.80] » et « Employees exposed to ERI were at increased risk of depressive disorder ». Les auteurs demandent aussi de nouvelles études avec des mesures répétées, d'autres méthodes que l'auto-déclaration et des entretiens diagnostiques. La carte emploie « associent », sans parler de causalité démontrée ; la formulation est donc proportionnée. Le hook est une question qui reformule la réciprocité et n'affirme rien.",
+      "VIGILANCE — j'ai cherché des synthèses et travaux contradictoires sur OpenAlex, Crossref et HAL (« effort-reward imbalance meta-analysis depression critique reverse causation » ; « déséquilibre efforts récompenses »). Semantic Scholar a répondu 429 (trop de requêtes) et n'a donc pas été interrogé. Je n'ai trouvé aucune synthèse qui contredise l'association avec la dépression. Mayerl et al. 2020 (Advances in Life Course Research, doi:10.1016/j.alcr.2020.100394), qui distingue effets intra- et inter-individuels, pourrait nuancer une lecture causale : je n'ai pas pu l'ouvrir (linkinghub puis sciencedirect.com, HTTP 403). C'est une limite d'accès, pas une réfutation. De toute façon, la carte ne prétend pas à la causalité. Hors périmètre, non bloquant : l'hypothèse de surinvestissement (over-commitment) n'est pas mentionnée dans la carte. Siegrist & Li notent d'ailleurs que « over-commitment was not associated with increased risk of depression [31] » dans une étude ; cette omission ne fausse ni le hook ni le summary."
+    ]
+  },
+  "notes": [
+    "Source primaire lue : la revue systématique de Siegrist et Li (2016), lue en entier (Europe PMC, PMC4847094), qui expose le modèle ; ce n'est pas le texte fondateur. L'article de 1996 (Siegrist seul) est affiché en metadata-only pour l'attribution et le millésime ; rien de la carte ne s'appuie sur son contenu. Aucune date antérieure à 1996 n'est écrite (réserve du lecteur).",
+    "Accroche : « par lui-même, ou faute d'un retour équivalent » s'appuie sur le principe de réciprocité du contrat de travail (Siegrist et Li 2016, section 1, 3e paragraphe) et sur « does matter to the extent only that no equivalence of return is given » (Kivimäki et al. 2007, discussion, 4e paragraphe). « Effort élevé » rend « high effort ». Formulée en question, elle ne tranche pas.",
+    "Résumé : « Modèle » et le conditionnel « nuirait » marquent le statut d'hypothèse (« The model asserts », section 1 ; trois « hypotheses », section 1, 4e paragraphe). « dans le contrat de travail » : « With its focus on the work contract ». « argent, estime, carrière » : « money, esteem, and career opportunities (promotion, job security) » ; l'expression « contrôle de statut » est volontairement absente (introuvable dans les textes ouverts). « des cohortes l'associent à la dépression » : association et non causalité, appuyée sur Rugulies et al. 2017 (huit cohortes prospectives, estimation poolée 1,49, IC 1,23-1,80, p. 294 ; « may play a role », p. 303) et Kivimäki et al. 2007 (deux cohortes finlandaises, tableaux 2-3, résultat non significatif dans la cohorte hospitalière). « Des cohortes » et non « les études » : hétérogénéité (I² 59,4 %, p. 301), mesure auto-déclarée et unique (p. 303).",
+    "Ce que la carte n'affiche pas : le sur-engagement (composante intrinsèque) et l'hypothèse de modération, dont Siegrist et Li disent eux-mêmes qu'elle n'a reçu qu'un « limited support » (section 5 ; 8 études sur 21, section 3.2) ; elle n'est donc ni présentée ni suggérée comme établie. Pas non plus la distinction avec la justice organisationnelle (Kivimäki et al. 2007) ni avec le modèle exigences-ressources, à porter dans un approfondissement.",
+    "Indépendance : Siegrist est auteur de la primaire et coauteur de Kivimäki et al. 2007 ; Rugulies et al. 2017 est l'équipe la plus extérieure ouverte, mais poole des estimations issues d'articles signés ou cosignés par Siegrist (p. 300, tableau 2). Aucune critique extérieure au cadre n'a été lue. Les preuves sur les seules composantes extrinsèques sont exclues de la revue de 2016 (section 4) : l'association à la dépression vient des deux sources secondaires, restreinte à la santé mentale.",
+    "Localisateurs par section pour 2016 et 2007 (PDF éditeurs en HTTP 403, versions Europe PMC et PMC lues) ; pages imprimées pour Rugulies et al. (p. 296-299 non lues, d'où consulted partial). Thème : ce-que-l-emploi-depose, existant, sans domain (hérité : work-psychology).",
+    "Libellés des sources : sous-titres retirés pour tenir sous 230 caractères (Siegrist et Li 2016 : « A Systematic Review of Evidence on the Effort-Reward Imbalance Model » ; Rugulies et al. 2017 : « A systematic review and meta-analysis of prospective cohort studies » ; Kivimäki et al. 2007 : « complementary or redundant models? »). Les titres complets figurent dans la lecture et dans quotation.reference. Kivimäki et al. 2007 abrégé en « et al. » pour la même raison ; cosignataires : Jussi Vahtera, Marko Elovainio, Marianna Virtanen et Johannes Siegrist."
+  ],
+  "dossier": "corpus/evidence/desequilibre-efforts-recompenses/"
+}
