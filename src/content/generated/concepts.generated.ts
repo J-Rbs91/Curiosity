@@ -3046,6 +3046,38 @@ export const generatedConcepts: Concept[] = [
     ]
   },
   {
+    "id": "modele-integratif-de-la-confiance",
+    "slug": "modele-integratif-de-la-confiance",
+    "title": "Modèle intégratif de la confiance",
+    "authorLabel": "Roger C. Mayer, James H. Davis, F. David Schoorman",
+    "hookQuestion": "Faire confiance à quelqu'un dans une organisation, est-ce déjà prendre un risque ?",
+    "shortExplanation": "Modèle : accepter d'être vulnérable à autrui dépendrait de sa capacité, bienveillance, intégrité perçues et de la propension à se fier ; on ne risque qu'en agissant.",
+    "authors": [],
+    "themes": [
+      "organisation-formelle-reelle"
+    ],
+    "attributionNote": "Article cosigné par Roger C. Mayer, James H. Davis et F. David Schoorman, dans cet ordre (Academy of Management Review, 1995). Le modèle se présente comme une intégration : la définition prolonge celle de Gambetta (1988) en y ajoutant la vulnérabilité, et les trois facteurs de la fiabilité (capacité, bienveillance, intégrité) sont repris de la littérature antérieure. Ce qui revient aux trois auteurs est l'assemblage : ce qui mène à la confiance, la confiance elle-même et la prise de risque qui en résulte. Malgré le titre, le modèle porte sur la confiance d'une personne envers une autre au sein d'une organisation, non sur la confiance envers l'organisation.",
+    "quotation": {
+      "text": "En somme, la confiance est une disposition à être vulnérable envers une autre partie, mais tenir une telle attitude ne comporte aucun risque.",
+      "reference": "Roger C. Mayer, James H. Davis et F. David Schoorman, « An Integrative Model of Organizational Trust », Academy of Management Review, vol. 20, n° 3, juillet 1995, p. 709-734, doi:10.2307/258792, p. 726, section « Risk Taking in Relationship », avant-dernier paragraphe, première phrase",
+      "translationNote": "Traduit pour cette fiche, traduction non publiée"
+    },
+    "sources": [
+      {
+        "label": "Roger C. Mayer, James H. Davis et F. David Schoorman, « An Integrative Model of Organizational Trust », Academy of Management Review, vol. 20, n° 3, 1995, p. 709-734.",
+        "kind": "primary",
+        "reference": "p. 712, 717-720, 724-726, 729-730 · 10.2307/258792",
+        "url": "https://makinggood.ac.nz/media/1270/mayeretal_1995_organizationaltrust.pdf"
+      },
+      {
+        "label": "F. David Schoorman, Roger C. Mayer et James H. Davis, « An Integrative Model of Organizational Trust: Past, Present, and Future », Academy of Management Review, vol. 32, n° 2, 2007, p. 344-354.",
+        "kind": "secondary-academic",
+        "reference": "p. 344-348, 352 · 10.5465/amr.2007.24348410",
+        "url": "https://typeset.io/pdf/an-integrative-model-of-organizational-trust-past-present-zzxdl4x7uc.pdf"
+      }
+    ]
+  },
+  {
     "id": "modele-mental-et-modele-de-simulation",
     "slug": "modele-mental-et-modele-de-simulation",
     "title": "Modèle mental et modèle de simulation",
