@@ -1775,6 +1775,45 @@ export const generatedConcepts: Concept[] = [
     ]
   },
   {
+    "id": "encastrement",
+    "slug": "encastrement",
+    "title": "Encastrement",
+    "authorLabel": "Mark Granovetter",
+    "hookQuestion": "Ni atome isolé, ni exécutant de normes : dans quoi l'acteur économique agit-il ?",
+    "shortExplanation": "Argument théorique : l'action économique est encastrée dans des relations personnelles concrètes et en cours, souvent nécessaires à la confiance mais non suffisantes.",
+    "authors": [],
+    "themes": [
+      "reseaux-et-relations"
+    ],
+    "themeLabel": "Réseaux et relations",
+    "domain": "organizational-sociology",
+    "attributionNote": "Article signé de Mark Granovetter seul. Le mot « embeddedness » n'est pas de lui : l'article rattache lui-même la position de l'encastrement à l'école substantiviste en anthropologie, identifiée en particulier à Karl Polanyi. Granovetter redéfinit le terme en l'étendant à toute action économique, y compris dans les sociétés modernes, et en le rapportant à des réseaux concrets de relations.",
+    "quotation": {
+      "text": "Leurs tentatives d’action intentionnelle sont au contraire encastrées dans des systèmes concrets et continus de relations sociales.",
+      "reference": "« Economic Action and Social Structure: The Problem of Embeddedness », American Journal of Sociology, vol. 91, n° 3, novembre 1985, p. 481-510, DOI 10.1086/228311, p. 487",
+      "translationNote": "Traduit pour cette fiche, traduction non publiée"
+    },
+    "sources": [
+      {
+        "label": "Mark Granovetter, « Economic Action and Social Structure: The Problem of Embeddedness », American Journal of Sociology, vol. 91, n° 3, 1985, p. 481-510.",
+        "kind": "primary",
+        "reference": "p. 481-510 (thèse p. 487) · 10.1086/228311",
+        "url": "https://sociology.stanford.edu/sites/sociology/files/economic_action_and_social_structure.pdf"
+      },
+      {
+        "label": "Jens Beckert, « The Great Transformation of Embeddedness: Karl Polanyi and the New Economic Sociology », MPIfG Discussion Paper 07/1, Cologne, Max Planck Institute for the Study of Societies, 2007.",
+        "kind": "secondary-academic",
+        "reference": "p. 7-11, 16-19",
+        "url": "https://hdl.handle.net/10419/19938"
+      },
+      {
+        "label": "Nuno Miguel Cardoso Machado, « Karl Polanyi and the New Economic Sociology: Notes on the Concept of (Dis)embeddedness », RCCS Annual Review, n° 3, 2011, p. 119-140.",
+        "kind": "secondary-academic",
+        "url": "https://mpra.ub.uni-muenchen.de/48957/"
+      }
+    ]
+  },
+  {
     "id": "environnement-capacitant",
     "slug": "environnement-capacitant",
     "title": "Environnement capacitant",
