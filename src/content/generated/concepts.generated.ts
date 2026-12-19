@@ -2701,6 +2701,45 @@ export const generatedConcepts: Concept[] = [
     ]
   },
   {
+    "id": "liaison-verticale-en-dyade",
+    "slug": "liaison-verticale-en-dyade",
+    "title": "Liaison verticale en dyade",
+    "authorLabel": "Fred Dansereau, George Graen, William J. Haga",
+    "hookQuestion": "Un même chef dirige-t-il tous ses subordonnés de la même manière ?",
+    "shortExplanation": "Parmi 60 cadres d’une seule organisation, un même chef influence certains par l’échange, d’autres par l’autorité. Étude non expérimentale, explication hypothétique.",
+    "authors": [],
+    "themes": [
+      "organisation-formelle-reelle"
+    ],
+    "themeLabel": "Organisation réelle vs organisation formelle",
+    "attributionNote": "Approche nommée « vertical dyad linkage » par Dansereau, Graen et Haga (1975) ; « liaison verticale en dyade » est une traduction de travail. Le nom « leader-member exchange » (LMX) et l'adossement à la théorie de l'échange social de Blau sont postérieurs à l'article, qui s'inscrit dans la théorie des rôles.",
+    "quotation": {
+      "text": "[…] un même supérieur peut établir des relations de « leadership » avec certains de ses membres et, en même temps, de « supervision » avec d’autres.",
+      "reference": "Fred Dansereau, George Graen et William J. Haga, « A Vertical Dyad Linkage Approach to Leadership within Formal Organizations: A Longitudinal Investigation of the Role Making Process », Organizational Behavior and Human Performance, vol. 13, n° 1, 1975, p. 46-78, p. 76, « Conclusion »",
+      "translationNote": "Traduit pour cette fiche, traduction non publiée"
+    },
+    "sources": [
+      {
+        "label": "F. Dansereau, G. Graen, W. J. Haga, « A Vertical Dyad Linkage Approach to Leadership within Formal Organizations: A Longitudinal Investigation of the Role Making Process », Organizational Behavior and Human Performance, 13, 1975.",
+        "kind": "primary",
+        "reference": "p. 46-78 · 10.1016/0030-5073(75)90005-7",
+        "url": "https://hdl.handle.net/10945/61488"
+      },
+      {
+        "label": "R. Martin, G. Thomas, A. Legood et S. Dello Russo, « Leader–member exchange (LMX) differentiation and work outcomes: Conceptual clarification and critical review », Journal of Organizational Behavior, 39(2), 2018, p. 151-168.",
+        "kind": "secondary-academic",
+        "reference": "p. 151-165 · 10.1002/job.2202",
+        "url": "https://doi.org/10.1002/job.2202"
+      },
+      {
+        "label": "I. Andersen, R. Buch et B. Kuvaas, « A Literature Review of Social and Economic Leader–Member Exchange », Frontiers in Psychology, 11, 2020, article 1474.",
+        "kind": "secondary-academic",
+        "reference": "p. 1-3 · 10.3389/fpsyg.2020.01474",
+        "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.01474/pdf"
+      }
+    ]
+  },
+  {
     "id": "ligne-d-approvisionnement-ignoree",
     "slug": "ligne-d-approvisionnement-ignoree",
     "title": "La ligne d'approvisionnement ignorée",
