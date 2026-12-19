@@ -3009,3 +3009,10 @@ septième fois.
 - Aucun `BLOCKED_SOURCE`. Les trois cartes de la PR #165 (`criticite-technique-contre-poids-financier`, `critique-de-l-utilite-esperee-subjective`, `critique-de-l-homo-oeconomicus`) ont été écartées du lot avant tout travail.
 - File restante : 63 cartes jamais auditées hors PR #165, 31 en protocole 3, 9 refusées.
 - Anomalies : le comptage de mots diffère entre rapports de réécriture et `corpus:deepen --check` ; `package-lock.json` modifié avant la routine, volontairement non commité ; la branche de session imposée est `claude/sleepy-dijkstra-ro2dne`, non `routine/corpus-…` ; les reviewers n'écrivent pas leurs fichiers, `review.md` est consigné par l'orchestrateur.
+
+## 2026-12-19 : nouvelle carte `liaison-verticale-en-dyade`
+
+- Mission A : piste retenue après scout, `liaison-verticale-en-dyade` (Dansereau, Graen & Haga 1975, thème `organisation-formelle-reelle`). Primaire en texte intégral (copie NPS Calhoun), critique Martin et al. 2018 en texte intégral, Andersen et al. 2020 en partiel. Contrôleur aveugle `PASS` au tour 1.
+- Approfondissement : `FACTCHECK_PASS` 84/84 après deux boucles de correction (C011, C023, C024, C059, C078 puis C017, C054, tous par retrait ou resserrement), audit pédagogique `PEDAGOGY_PASS`, style `STYLE_PASS` (2 occurrences relevées, sous le seuil).
+- Pistes écartées : contrat psychologique, justice organisationnelle, job crafting, silence organisationnel, conflit de tâche, burnout (primaires fermées) ; routines organisationnelles (Feldman & Pentland 2003, dépôt eScholarship refusant un client sans navigateur, non contourné) ; pensée de groupe (copie d'archive non institutionnelle, périmètre à trancher) ; différenciation-intégration et dépendance aux ressources (prêt numérique restreint).
+- Anomalie : `corpus-orchestrator` n'a pas l'outil de délégation ; la chaîne a été pilotée depuis la session principale.

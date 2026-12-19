@@ -1,0 +1,100 @@
+{
+  "$schema": "../schema/carte.schema.json",
+  "id": "liaison-verticale-en-dyade",
+  "slug": "liaison-verticale-en-dyade",
+  "status": "VALIDATED",
+  "title": "Liaison verticale en dyade",
+  "themes": [
+    "organisation-formelle-reelle"
+  ],
+  "domain": null,
+  "theme_labels": {
+    "organisation-formelle-reelle": "Organisation réelle vs organisation formelle"
+  },
+  "authors": [
+    {
+      "name": "Fred Dansereau",
+      "app_author_id": null
+    },
+    {
+      "name": "George Graen",
+      "app_author_id": null
+    },
+    {
+      "name": "William J. Haga",
+      "app_author_id": null
+    }
+  ],
+  "attribution_note": "Approche nommée « vertical dyad linkage » par Dansereau, Graen et Haga (1975) ; « liaison verticale en dyade » est une traduction de travail. Le nom « leader-member exchange » (LMX) et l'adossement à la théorie de l'échange social de Blau sont postérieurs à l'article, qui s'inscrit dans la théorie des rôles.",
+  "quotation": {
+    "text": "[…] un même supérieur peut établir des relations de « leadership » avec certains de ses membres et, en même temps, de « supervision » avec d’autres.",
+    "reference": "Fred Dansereau, George Graen et William J. Haga, « A Vertical Dyad Linkage Approach to Leadership within Formal Organizations: A Longitudinal Investigation of the Role Making Process », Organizational Behavior and Human Performance, vol. 13, n° 1, 1975, p. 46-78.",
+    "locator": "p. 76, « Conclusion »",
+    "language": "fr",
+    "original_text": "In conclusion, the results of this investigation imply that contrary to most contemporary models of leadership a given superior can establish \"leadership\" relationships with some of his members and at the same time establish \"supervision\" relationships with other of his members.",
+    "original_language": "en",
+    "translation": {
+      "kind": "in-house",
+      "translator": "Traduction de travail (Curiosity)",
+      "edition": null
+    }
+  },
+  "hook": "Un même chef dirige-t-il tous ses subordonnés de la même manière ?",
+  "summary": "Parmi 60 cadres d’une seule organisation, un même chef influence certains par l’échange, d’autres par l’autorité. Étude non expérimentale, explication hypothétique.",
+  "sources": [
+    {
+      "label": "F. Dansereau, G. Graen, W. J. Haga, « A Vertical Dyad Linkage Approach to Leadership within Formal Organizations: A Longitudinal Investigation of the Role Making Process », Organizational Behavior and Human Performance, 13, 1975.",
+      "kind": "primary",
+      "locator": "p. 46-78",
+      "doi_isbn": "10.1016/0030-5073(75)90005-7",
+      "url": "https://hdl.handle.net/10945/61488",
+      "consulted": "full-text"
+    },
+    {
+      "label": "R. Martin, G. Thomas, A. Legood et S. Dello Russo, « Leader–member exchange (LMX) differentiation and work outcomes: Conceptual clarification and critical review », Journal of Organizational Behavior, 39(2), 2018, p. 151-168.",
+      "kind": "secondary-academic",
+      "locator": "p. 151-165",
+      "doi_isbn": "10.1002/job.2202",
+      "url": "https://doi.org/10.1002/job.2202",
+      "consulted": "full-text"
+    },
+    {
+      "label": "I. Andersen, R. Buch et B. Kuvaas, « A Literature Review of Social and Economic Leader–Member Exchange », Frontiers in Psychology, 11, 2020, article 1474.",
+      "kind": "secondary-academic",
+      "locator": "p. 1-3",
+      "doi_isbn": "10.3389/fpsyg.2020.01474",
+      "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.01474/pdf",
+      "consulted": "partial"
+    }
+  ],
+  "review": {
+    "reviewer": "contrôle aveugle",
+    "date": "2026-12-19",
+    "attribution": "confirmee",
+    "quotation": "verbatim",
+    "sources": "resolvent",
+    "prose": "fidele",
+    "verdict": "PASS",
+    "rounds": 1,
+    "notes": [
+      "Source primaire ouverte moi-même : https://hdl.handle.net/10945/61488 résout vers calhoun.nps.edu (DSpace NPS, item 0a0566c5-dce7-4da1-b9d9-3868db9a1e5d). PDF téléchargé via l'API DSpace (bitstream f6023679-2481-44f9-ae2d-4418df09be8f, « A_Vertical_Dyad_Linkage_Approach_to_Lead.pdf », 1,59 Mo, 33 p.), texte extrait par pdftotext. En-tête imprimé : « ORGANIZATIONAL BEHAVIOR AND HUMAN PERFORMANCE 13, 46-78 (1975) » ; auteurs « FRED DANSEREAU, JR. (SUNY Buffalo), GEORGE GRAEN (Illinois), WILLIAM J. HAGA (Naval Postgraduate School) » ; « RECEIVED: October 3, 1973 ».",
+      "ATTRIBUTION : le titre même de l'article porte « A Vertical Dyad Linkage Approach to Leadership within Formal Organizations », signé des trois auteurs annoncés. Martin et al. (copie auteur Aston, voir plus bas) attribuent la thèse centrale de la différenciation à « Dansereau, Graen & Haga, 1975; Graen & Cashman, 1975 » ; Andersen et al. 2020, p. 2 : « when introduced to the scholarly literature close to 50 years ago, the LMX theory was referred to as the vertical dyad linkage (VDL) theory [...] was \"rebranded\" to the \"LMX theory\" and started increasingly to rely on Blau (1964) SET ». La note d'attribution (nom LMX et fondement dans l'échange social postérieurs) est portée par ce passage d'Andersen et par la p. 49 de l'article, note 3 : « Jacobs' (1971) view was reconceptualized in terms of role theory » ; aucune référence à Blau dans la bibliographie p. 76-78.",
+      "NUANCE sur attribution_note, examinée et jugée non disqualifiante : l'article de 1975 emploie lui-même le vocabulaire de l'échange, y compris social. Résumé p. 46 : « Approaching leadership as an exchange relationship which develops within the vertical dyad » ; p. 50 : « the purpose of the present study was to examine how early attempts [...] contribute to the development of social exchanges in the dyad » ; il s'appuie sur Jacobs (1971), « Leadership and exchange in formal organizations ». Ce qui est postérieur, c'est l'adossement explicite à la théorie de l'échange social de Blau (1964), le cadre de 1975 étant la théorie des rôles. Formulation plus exacte suggérée, sans en faire un motif de reprise : « ... et l'adossement à la théorie de l'échange social de Blau sont postérieurs ; l'article de 1975 s'inscrit dans la théorie des rôles ».",
+      "CITATION : lue dans le PDF, section « CONCLUSION », page imprimée 76 (l'en-tête « 76 DANSEREAU, GRAEN AND HAGA » précède le paragraphe, l'en-tête 77 tombe dans la bibliographie qui suit) : « In conclusion, the results of this investigation imply that contrary to most contemporary models of leadership a given superior can establish \"leadership\" relationships with some of his members and at the same time establish \"supervision\" relationships with other of his members. » original_text identique mot pour mot. La traduction affichée est déclarée (in-house), fidèle, et la coupe du début de phrase est signalée par […]. Locator « p. 76, Conclusion » exact.",
+      "SOURCES 1/3 : verify_reference sur 10.1016/0030-5073(75)90005-7 conclusive=true, aucun écart (Crossref : Dansereau, Graen, Haga, OBHP, 1975). Pagination 46-78 et vol. 13 n° 1 confirmées par l'en-tête du PDF et la citation de la notice NPS (« 13.1 (1975): 46-78 »).",
+      "SOURCES 2/3 : 10.1002/job.2202, verify_reference conclusive=true, seul écart signalé « année attendue 2018, notice 2017 ». Vérifié sur api.crossref.org : published-online 2017-06-27, published-print 2018-02, vol. 39, n° 2, p. 151-168. La fiche cite le numéro imprimé : 2018 est correct. Le PDF Wiley (pdfdirect) m'a renvoyé HTTP 403 ; j'ai ouvert la copie auteur sur publications.aston.ac.uk/id/eprint/30382 (PDF), dont l'introduction dit : « The central tenet of LMX theory is that, through engaging in different types of social exchanges, leaders differentiate in the way they treat their followers [...] (Dansereau, Graen & Haga, 1975; Graen & Cashman, 1975). This approach contrasts with the hitherto dominant perspective that leaders treat all their followers in the same way (termed 'average leadership style' approach). » La revue signale aussi des résultats incohérents sur les effets de la différenciation (« Such inconsistent findings... », « inconsistent relationships between LMX variation and performance »).",
+      "SOURCES 3/3 : 10.3389/fpsyg.2020.01474, verify_reference conclusive=true, aucun écart. PDF Frontiers ouvert (6 p.) ; le passage sur l'origine VDL et le glissement vers Blau se lit p. 1-2, cohérent avec le locator « p. 1-3 » et consulted=partial.",
+      "PROSE : résumé « Parmi 60 cadres d'une seule organisation » : p. 51 « The participants in this investigation were 60 managers whose positions formed the administrative pyramid atop a housing division within a large public university » (17 d'entre eux interrogés aussi comme supérieurs). « un même chef influence certains par l'échange, d'autres par l'autorité » : résumé p. 46, « superiors typically employed both leadership and supervision techniques within their units. With a select subset of their members, superiors developed leadership exchanges (influence without authority), and with others, superiors developed only supervision relationships (influence based primarily upon authority) ». « Étude non expérimentale, explication hypothétique » : dispositif longitudinal par entretiens en quatre vagues sur 9 mois (p. 51), sans manipulation ; la discussion parle de « these results suggest » (p. 75) et la conclusion de « imply », et l'article demande « Much more research is needed to determine the boundary conditions » (p. 76). L'accroche est une question qui n'affirme rien. Vigilance management : la carte ne présente ni la LMX comme loi, ni la différenciation comme bénéfique, ni de causalité ; elle restreint l'énoncé à une étude, un terrain, avec ses limites de plan. Les critiques ultérieures (mesure, différenciation aux effets incohérents) portent sur la LMX postérieure et ne contredisent pas ce que la carte affirme de l'étude de 1975.",
+      "NON ATTEINT : Gottfredson, Wright et Heaphy, « A critique of the Leader-Member Exchange construct: Back to square one », Leadership Quarterly 2020 (10.1016/j.leaqua.2020.101385) : OpenAlex ne signale aucun PDF ouvert (seulement doi.org et hdl.handle.net/10092/101393) et ne donne pas de résumé ; non lu, je n'en tire rien. Semantic Scholar a répondu 429 à la recherche de littérature. Recherche francophone (HAL/OpenAlex « échange leader-membre ») : uniquement des études appliquées (Dose, Desrumaux et al.), aucune synthèse critique de la VDL."
+    ]
+  },
+  "notes": [
+    "Accroche et résumé appuyés sur la primaire : unité d'analyse dyadique et hypothèse commune du « style moyen » (p. 47) ; leadership = influence fondée sur l'échange interpersonnel, supervision = influence fondée sur le contrat formel et l'autorité (p. 48-50) ; 60 cadres de la division logement d'une université publique, 17 supérieurs, quatre vagues de mesure sur neuf mois (p. 51, 56-57) ; 85 % des unités mêlent membres « in » et « out » (p. 59) ; résumé de l'article : « With a select subset of their members, superiors developed leadership exchanges […] and with others, superiors developed only supervision relationships » (p. 46).",
+    "« Explication hypothétique » : les raisons de la différenciation (temps limité du supérieur, engagement non obtenable par l'autorité, choix des membres jugés fiables) sont au conditionnel chez les auteurs (p. 72-75) et ne sont pas testées. Plan prédictif mais non expérimental : la latitude de négociation peut refléter une sélection antérieure (p. 74, 76).",
+    "La carte ne présente la différenciation ni comme efficace ni comme nuisible : la primaire parle d'un rôle possiblement « instrumental » (p. 71, conditionnel), et Martin et al. (2018, p. 157-159, 164) rapportent des effets positifs, nuls ou négatifs selon les études, avec de nombreux modérateurs. Les écarts de départ (55 % out contre 34 % in, p. 70) sont rapportés sans test statistique et ne sont pas repris sur la carte.",
+    "Andersen, Buch et Kuvaas (2020, p. 2), lu partiellement, est retenu pour attester que le nom LMX et l'adossement à la théorie de l'échange social de Blau sont postérieurs à l'article de 1975. Graen et Uhl-Bien (1995) et Graen et Cashman (1975) n'ont pas été ouverts et ne sont pas cités comme appui. Dose et al. (2019) n'atteste que l'usage francophone « échanges leader-membre » et n'est pas affiché.",
+    "Traduction de la citation : coupe initiale « In conclusion, the results of this investigation imply that contrary to most contemporary models of leadership » ; la phrase est donc une implication que les auteurs tirent de leurs résultats. « Leadership » et « supervision » sont des termes techniques entre guillemets dans l'original (p. 48-50). Aucune traduction française publiée n'a été trouvée.",
+    "Auteurs de Martin et al. (2018) et d'Andersen et al. (2020) donnés par leurs initiales : la lecture ne porte pas les prénoms."
+  ],
+  "dossier": null
+}

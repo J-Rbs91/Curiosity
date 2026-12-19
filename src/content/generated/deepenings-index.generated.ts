@@ -88,6 +88,7 @@ export const deepenedConceptIds: readonly ConceptId[] = [
   "inertie-structurelle-et-selection",
   "isomorphisme-institutionnel",
   "le-trouble-vient-des-politiques",
+  "liaison-verticale-en-dyade",
   "ligne-d-approvisionnement-ignoree",
   "loi-airain-oligarchie",
   "loi-de-campbell",
