@@ -1,0 +1,84 @@
+{
+  "$schema": "../schema/carte.schema.json",
+  "id": "technologie-invisible",
+  "slug": "technologie-invisible",
+  "status": "VALIDATED",
+  "title": "Technologie invisible",
+  "themes": [
+    "comportements-organisationnels"
+  ],
+  "theme_labels": {
+    "comportements-organisationnels": "Comportements organisationnels"
+  },
+  "authors": [
+    {
+      "name": "Michel Berry",
+      "app_author_id": null
+    }
+  ],
+  "attribution_note": "Formule et synthèse de Michel Berry (1983), qui rend compte d'un programme collectif du Centre de recherche en gestion de l'École polytechnique. Le modèle de comportement des agents vient d'un texte cosigné avec Jean-Claude Moisdon et Claude Riveline ; le cas des acheteurs, d'une étude de Gérard de Pouvourville ; la « machine de gestion », de Jacques Girin.",
+  "quotation": {
+    "text": "[…] tous les instruments mis en œuvre sont les éléments d'une technologie qui serait invisible et ainsi d'autant plus redoutable.",
+    "reference": "Michel Berry, Une technologie invisible ? L'impact des instruments de gestion sur l'évolution des systèmes humains, Centre de recherche en gestion de l'École polytechnique, juin 1983, 60 p. (texte de synthèse et annexe). Archive ouverte HAL, hal-00263141 (déposé le 11 mars 2008) : https://hal.science/hal-00263141",
+    "locator": "Section 6, « Une technologie invisible ? », deuxième paragraphe, p. 31 (folio imprimé ; p. 32 du PDF HAL, qui ajoute une page de garde).",
+    "language": "fr",
+    "original_text": null,
+    "original_language": null,
+    "translation": {
+      "kind": "none",
+      "translator": null,
+      "edition": null
+    }
+  },
+  "hook": "Qui commande une organisation : ses dirigeants ou ses instruments de gestion ?",
+  "summary": "Thèse tirée d’études cliniques : l’agent règle ses choix sur les paramètres où il se sent jugé ; les outils de gestion orientent ainsi l’organisation sans qu’on le voie.",
+  "sources": [
+    {
+      "label": "Michel Berry, Une technologie invisible ? L'impact des instruments de gestion sur l'évolution des systèmes humains, Centre de recherche en gestion, École polytechnique, 1983.",
+      "kind": "primary",
+      "locator": "p. 5-44",
+      "doi_isbn": null,
+      "url": "https://hal.science/hal-00263141/document",
+      "consulted": "full-text"
+    },
+    {
+      "label": "F. Aggeri et J. Labatut, « La gestion au prisme de ses instruments. Une analyse généalogique des approches théoriques fondées sur les instruments de gestion », Finance Contrôle Stratégie, 13(3), 2010, p. 5-37.",
+      "kind": "secondary-academic",
+      "locator": "section 1 (folios 7-10, version HAL)",
+      "doi_isbn": null,
+      "url": "https://hal.inrae.fr/hal-02659906/document",
+      "consulted": "partial"
+    }
+  ],
+  "review": {
+    "reviewer": "contrôle aveugle",
+    "date": "2026-12-20",
+    "attribution": "confirmee",
+    "quotation": "verbatim",
+    "sources": "resolvent",
+    "prose": "fidele",
+    "verdict": "PASS",
+    "rounds": 1,
+    "notes": [
+      "Source primaire ouverte moi-même : https://hal.science/hal-00263141/document (PDF, 61 p., texte extrait par pdftotext). Page de garde HAL : « Michel Berry. Une technologie invisible - L'impact des instruments de gestion sur l'évolution des systèmes humains. 1983. hal-00263141 », « Submitted on 11 Mar 2008 », licence CC BY-ND 4.0. Page de titre : « CENTRE DE RECHERCHE EN GESTION DE L'ÉCOLE POLYTECHNIQUE / UNE TECHNOLOGIE INVISIBLE ? / Michel BERRY / Juin 1983 ». L'avertissement (p. 2) précise que le document est le « texte de synthèse » d'un rapport collectif DGRST d'avril 1983, auquel est jointe en annexe I la controverse avec G. de Pouvourville : conforme à la référence et à l'attribution_note.",
+      "ATTRIBUTION : titre et formule sont de Berry, seul signataire du texte de synthèse. Les apports annoncés dans attribution_note sont tous attestés dans le texte : p. 11, « Le présent travail tire parti d'un modèle de comportement des agents présenté dans \"Qu'est-ce que la Recherche en Gestion ?\" (1) » et réf. 1 p. 44 « M. BERRY, J.C. MOISDON, C. RIVELINE », Informatique et Gestion, sept.-oct. 1979 ; p. 12, « Je remercie G. de Pouvourville de m'avoir laissé volontiers exploiter à plusieurs reprises une partie de son travail » (cas des achats) ; p. 15, « C'est dans cette perspective qu'à été proposée par J. Girin une métaphore : celle de \"machine de gestion\" (15) ». Aggeri et Labatut (voir plus bas) attribuent aussi la synthèse à Berry : « Une première synthèse est proposée par Michel Berry dans un rapport au ministère de la recherche au titre révélateur : « Une technologie invisible » ». Écart mineur hors carte : Aggeri et Labatut datent le texte Berry-Moisdon-Riveline de 1978, Berry de 1979 ; la fiche ne donne pas de date, rien à corriger.",
+      "CITATION : PDF p. 32, folio imprimé 31 (le folio « 30 » apparaît à la page précédente, le « 31 » au pied de celle-ci), section « 6. UNE TECHNOLOGIE INVISIBLE ? », deuxième paragraphe : « Mais si l'on affiche un grand respect pour les lois imposées par la matière on semble ignorer celles imposées par les instruments de gestion ; et c'est ainsi que tous les instruments mis en œuvre sont les éléments d'une technologie qui serait invisible et ainsi d'autant plus redoutable. » Le texte de la fiche est identique mot pour mot à partir de « tous les instruments », la coupe est signalée par […]. Locator exact (section, paragraphe, folio et décalage PDF). Texte en français, sans traduction : translation.kind = none correct. Remarque : le sommaire (p. 3) annonce la section 6 en p. 32, mais elle commence bien au folio 31 dans le corps du texte ; le locator suit le corps, c'est le bon choix.",
+      "SOURCES 1/2 : URL HAL résolue, notice conforme (auteur, titre, CRG École polytechnique, juin 1983, 60 p. de contenu après la page de garde HAL). Le locator « p. 5-43 » couvre l'introduction (p. 5) jusqu'à la conclusion ; les dernières lignes de la conclusion débordent en p. 44, avant « RÉFÉRENCES ». Écart négligeable, sans motif de reprise ; « p. 5-44 » serait plus exact.",
+      "SOURCES 2/2 : https://hal.inrae.fr/hal-02659906/document ouvert (PDF, 30 p.). Notice HAL : « Franck Aggeri, Julie Labatut. La gestion au prisme de ses instruments : Une analyse généalogique des approches théoriques fondées sur les instruments de gestion. Finance Contrôle Stratégie, 2010, 13 (3), pp.5-37 ». Section 1.2 « UNE TECHNOLOGIE INVISIBLE OU LA PROBLEMATIQUE OUTILS/ORGANISATION » aux folios 7-9 de la version HAL, cohérent avec le locator « section 1 (folios 7-10) » et consulted = partial. Pas de DOI affiché, donc verify_reference sans objet.",
+      "PROSE, accroche : « Qui commande une organisation : ses dirigeants ou ses instruments de gestion ? » est une question qui reprend l'alternative posée par Berry lui-même, résumé p. 4 : « En première approximation, c'est l'intendance qui commande et non les volontés ; cela ne nie pas la possibilité de tout changement conscient ». Elle n'affirme rien au-delà.",
+      "PROSE, résumé : « Thèse tirée d'études cliniques » : p. 8, « Le matériau d'observation a été recueilli à travers des études cliniques (1) (2) ». « l'agent règle ses choix sur les paramètres où il se sent jugé » : p. 11, « parmi ces paramètres il privilégie ceux sur lesquels il se sent jugé et règle logiquement ses choix de manière à optimiser les jugements dont il se sent l'objet ». « les outils de gestion orientent ainsi l'organisation sans qu'on le voie » : résumé p. 4, instruments « engendrant des choix et des comportements échappant aux prises des hommes, parfois à leur conscience » ; p. 31, « on semble ignorer celles imposées par les instruments de gestion ». Le verbe « orientent » est plus faible que les « lois parfois aussi inflexibles que les machines techniques » de Berry (p. 31) : la carte ne force pas le texte.",
+      "VIGILANCE MANAGEMENT : le statut est correctement donné (« Thèse », issue d'études cliniques, et non loi démontrée). Limites lues dans le texte, qui ne rendent pas le résumé trompeur : Berry dit que les études cliniques surreprésentent les crises (p. 8, « la présence des chercheurs est donc associée à des crises ») ; il indique p. 12-13 que le modèle initial a été « reformul[é] », moins applicable en haut de la hiérarchie et hors de l'entreprise, la notion de paramètre numérique étant remplacée par celle d'instruments d'analyse ; p. 31 il précise que les exécutants « ont souvent conscience de ces déterminismes », l'invisibilité concernant surtout les dirigeants et les savoirs. Travaux ultérieurs ouverts : Aggeri et Labatut, folio 9, notent qu'à partir des années 1980 le sens des outils évolue chez Moisdon, « moins à normer les comportements qu'à créer et à propager du savoir » ; Toki 2019 (https://hal.science/hal-02165511/document, p. 6-7) résume le courant de l'appropriation : l'outil « peut certes, gouverner la conduite des acteurs, il ne peut en revanche l'imposer (Bernoux, 2004) », contre une vision selon laquelle il pourrait « induire, de manière déterministe » des comportements (Lorino, 2002). Ces travaux nuancent un déterminisme fort. Or la carte n'en affirme pas : « orientent » et « Thèse » restent compatibles. Suggestion facultative, non requise : préciser « surtout aux yeux des dirigeants » après « sans qu'on le voie », si les plafonds le permettent.",
+      "NON ATTEINT : Detchessahar et Journé, « Une approche narrative des outils de gestion », RFG 2007 (10.3166/rfg.174.77-92). Je l'ai demandé à archives-rfg.revuesonline.com/gratuit/RFG33_174_07-Detch-174.pdf : la connexion a été coupée par le proxy (ws_closed_mid_exchange). Non lu, je n'en tire rien. Grimand 2007 (hal-04475392) ouvert : il ne cite pas Berry, mais il décrit des perspectives instrumentale, socio-politique et psycho-cognitive de l'appropriation qui vont dans le même sens que Toki. Semantic Scholar a répondu 429 ; OpenAlex et Crossref n'ont renvoyé aucune critique visant directement Berry 1983."
+    ]
+  },
+  "notes": [
+    "Accroche appuyée sur la conclusion : « en première approximation c'est l'intendance qui commande et non les volontés des dirigeants » (p. 42) ; « intendance » y désigne les procédures et instruments concrets. C'est une question : elle ne tranche pas, et la réserve « en première approximation » (p. 7, 42) reste à l'auteur.",
+    "Résumé. « Thèse » : titre interrogatif, phrase citée au conditionnel (p. 31), mécanisme présenté comme un « modèle » et un « parti d'analyse » (p. 11, 13). « tirée d'études cliniques » : le texte est une synthèse d'études cliniques d'équipe, sans méthode ni mesure exposées (avertissement p. 2, p. 8). « l'agent règle ses choix sur les paramètres où il se sent jugé » : p. 11 (petit nombre d'informations, paramètres sur lesquels il se sent jugé, choix réglés logiquement pour optimiser ces jugements). « orientent ainsi l'organisation » : les instruments conduisent les organisations dans des directions voulues parfois par personne (p. 5). « sans qu'on le voie » : « on semble ignorer » les lois qu'ils imposent (p. 6, 31), et section 6 (p. 31-40).",
+    "Non repris, volontairement : effets nocifs (l'auteur pose des effets vertueux et pervers, p. 8), surcoût de 15 % des acheteurs (« apparent » et conditionnel, p. 12), lecture de Vacher (2005) qui durcit le cas (« conséquence désastreuse », « jusqu'à la faillite »), filiation foucaldienne (Aggeri et Labatut 2010 ; Aggeri 2021), absente de la bibliographie du rapport. La carte ne fait pas des agents des automates : le comportement est dit rationnel et local (p. 12-13).",
+    "Titre : la page de titre porte un point d'interrogation, absent de la notice HAL ; le concept est affiché sans lui. Les notices des sources ne gardent que le titre du rapport (avec son point d'interrogation, comme sur la page de titre).",
+    "Sources : la primaire n'a pas de DOI ; identifiant HAL hal-00263141, pointé par l'URL. Aggeri et Labatut (2010) n'ont pas de DOI dans la lecture (seulement HAL hal-02659906) ; retenus pour situer le rapport comme « première synthèse » d'un courant d'approche par les instruments de gestion, lecture de proximité (auteurs du Centre de gestion scientifique), pas critique indépendante. Auteurs donnés par leurs initiales : la lecture ne porte pas les prénoms. Vacher (2005) et Aggeri (2021) non affichés (durcissement et attribution foucaldienne non fondée sur le texte).",
+    "Aucune critique indépendante n'a été ouverte (lecture, réserve « Ce que je n'ai pas pu ouvrir ») ; l'objection de 1982 sur la généralisation d'un cas particulier (annexe, p. 48) reste sans réponse de l'auteur. La carte évite donc toute formulation de loi générale.",
+    "Thème : comportements-organisationnels, libellé repris de corpus/validated/deplacement-des-buts.json et de src/content/themes.ts ; domaine hérité, non déclaré. Frontières avec mesure devenue cible, loi de Campbell et déplacement des buts : voir la lecture."
+  ],
+  "dossier": null
+}
