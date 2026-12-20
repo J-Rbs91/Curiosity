@@ -4949,6 +4949,38 @@ export const generatedConcepts: Concept[] = [
     ]
   },
   {
+    "id": "technologie-invisible",
+    "slug": "technologie-invisible",
+    "title": "Technologie invisible",
+    "authorLabel": "Michel Berry",
+    "hookQuestion": "Qui commande une organisation : ses dirigeants ou ses instruments de gestion ?",
+    "shortExplanation": "Thèse tirée d’études cliniques : l’agent règle ses choix sur les paramètres où il se sent jugé ; les outils de gestion orientent ainsi l’organisation sans qu’on le voie.",
+    "authors": [],
+    "themes": [
+      "comportements-organisationnels"
+    ],
+    "themeLabel": "Comportements organisationnels",
+    "attributionNote": "Formule et synthèse de Michel Berry (1983), qui rend compte d'un programme collectif du Centre de recherche en gestion de l'École polytechnique. Le modèle de comportement des agents vient d'un texte cosigné avec Jean-Claude Moisdon et Claude Riveline ; le cas des acheteurs, d'une étude de Gérard de Pouvourville ; la « machine de gestion », de Jacques Girin.",
+    "quotation": {
+      "text": "[…] tous les instruments mis en œuvre sont les éléments d'une technologie qui serait invisible et ainsi d'autant plus redoutable.",
+      "reference": "Michel Berry, Une technologie invisible ? L'impact des instruments de gestion sur l'évolution des systèmes humains, Centre de recherche en gestion de l'École polytechnique, juin 1983, 60 p. (texte de synthèse et annexe). Archive ouverte HAL, hal-00263141 (déposé le 11 mars 2008) : https://hal.science/hal-00263141, Section 6, « Une technologie invisible ? », deuxième paragraphe, p. 31 (folio imprimé ; p. 32 du PDF HAL, qui ajoute une page de garde)."
+    },
+    "sources": [
+      {
+        "label": "Michel Berry, Une technologie invisible ? L'impact des instruments de gestion sur l'évolution des systèmes humains, Centre de recherche en gestion, École polytechnique, 1983.",
+        "kind": "primary",
+        "reference": "p. 5-44",
+        "url": "https://hal.science/hal-00263141/document"
+      },
+      {
+        "label": "F. Aggeri et J. Labatut, « La gestion au prisme de ses instruments. Une analyse généalogique des approches théoriques fondées sur les instruments de gestion », Finance Contrôle Stratégie, 13(3), 2010, p. 5-37.",
+        "kind": "secondary-academic",
+        "reference": "section 1 (folios 7-10, version HAL)",
+        "url": "https://hal.inrae.fr/hal-02659906/document"
+      }
+    ]
+  },
+  {
     "id": "theorie-des-perspectives",
     "slug": "theorie-des-perspectives",
     "title": "La théorie des perspectives",

@@ -7337,6 +7337,65 @@ export const generatedDeepenings: Deepening[] = [
     ]
   },
   {
+    "conceptId": "technologie-invisible",
+    "lead": [
+      "Une direction annonce une priorité nouvelle et l’inscrit dans ses plans. Six mois plus tard, les services travaillent à peu près comme avant. On cherche alors un responsable, un chef qui freine ou une équipe qui résiste. Une autre explication ne désigne personne. Chacun continue de faire ce sur quoi il est compté et jugé, et ces comptes n’ont pas changé.",
+      "Michel Berry développe cette idée en 1983, dans un rapport du Centre de recherche en gestion de l’École polytechnique qui fait la synthèse de plusieurs années d’études menées sur le terrain par une équipe. Il appelle instruments de gestion tous les « moyens matériels et intellectuels proposés aux agents ou qui leur sont imposés pour mesurer, classer, évaluer, choisir » : ratios, tableaux de bord, nomenclatures, critères de choix, procédures, systèmes informatiques. Sa thèse est que ces outils ne sont pas de simples relais de la volonté des dirigeants. Ils pèsent sur les décisions à la manière d’une technique, mais d’une technique dont on semble ignorer les lois."
+    ],
+    "sections": [
+      {
+        "title": "Les acheteurs tenus au centième près",
+        "paragraphs": [
+          "L’exemple qui porte le raisonnement vient d’une étude de Gérard de Pouvourville sur les acheteurs d’une grande entreprise de l’industrie mécanique. Chaque acheteur était jugé sur la dérive des prix de sa famille de pièces. Les acheteurs tenaient leurs objectifs au centième près. Pour y parvenir, ils acceptaient des prix de départ élevés sur les pièces nouvelles, puisque celles-ci n’entraient pas dans l’indice, et ils répartissaient leurs commandes entre des fournisseurs pratiquant des prix différents, d’où des écarts du simple au double entre des pièces semblables.",
+          "La hiérarchie, jugée elle-même sur l’agrégation des mêmes objectifs, n’avait aucune raison d’intervenir, puisque ses propres chiffres étaient bons. Les comportements étaient en outre uniformes, quel que soit l’âge ou l’expérience de l’acheteur. Ce n’était donc pas une affaire de caractère ou de compétence, mais de situation. Berry les dit « rationnels mais guidés par une logique locale et relative ».",
+          "Il faut lire ce cas avec la prudence de l’auteur. Le surcoût qu’il en tire, 15 %, est qualifié d’« apparent » et calculé sous l’hypothèse que les fournisseurs ne profitent pas de leur position pour augmenter leurs prix. Plus loin, Berry range ce surcoût parmi les marges qui permettent à une organisation de fonctionner sans trop de heurts. Et dans sa réponse publiée en annexe, Pouvourville précise que l’étude date de 1974-1975 et que l’entreprise était performante, ce qui empêche de présenter le cas comme une perte sèche ou comme une fraude."
+        ]
+      },
+      {
+        "title": "Peu d’informations, et celles qui jugent",
+        "paragraphs": [
+          "Le cas des acheteurs illustre un modèle de comportement que Berry reprend de « Qu’est-ce que la recherche en gestion ? », un texte écrit avec Jean-Claude Moisdon et Claude Riveline. L’agent n’y utilise qu’un très petit nombre d’informations, privilégie les paramètres chiffrés et, parmi eux, ceux sur lesquels il se sent jugé ; puis il règle logiquement ses choix pour que ces jugements lui soient favorables. Berry note par ailleurs que, faute de temps, les agents jugent sur des « abrégés ».",
+          "Dans une grande organisation, des personnes différentes placées devant les mêmes outils font alors des choix identiques, surprenants vus de l’extérieur mais rationnels vus de leur poste. Berry en tire une formule, « plus un choix est précipité plus il est prévisible ». On peut le comprendre ainsi : moins on a le temps de réfléchir, plus on s’en remet aux abrégés, et plus le résultat se lit d’avance dans les critères.",
+          "Ce modèle ne fait pas des agents des automates. Chacun s’adapte de façon rationnelle à son environnement immédiat ; c’est la juxtaposition de ces adaptations locales qui produit un résultat que personne n’a choisi. Berry présente d’ailleurs ce mécanisme comme un « modèle » et un parti d’analyse, pas comme une loi établie, et il admet l’avoir reformulé : plus haut dans la hiérarchie, ou à l’hôpital et dans l’administration, les problèmes se chiffrent mal et les finalités sont ambiguës, si bien que le paramètre numérique cède la place à des instruments d’analyse plus larges."
+        ]
+      },
+      {
+        "title": "Des chiffres qui finissent par masquer",
+        "paragraphs": [
+          "Si chacun optimise ce qui le mesure, les instruments en viennent, selon Berry, à masquer la réalité qu’ils sont censés décrire, comme chez les acheteurs dont les objectifs tenus recouvraient des écarts de prix entre pièces semblables. L’agent isolé qui s’écarte de ces outils passe alors pour le seul mauvais gestionnaire. Un acheteur qui accepterait une hausse sur une pièce suivie par l’indice pour obtenir un meilleur prix d’ensemble verrait ses chiffres se dégrader, et c’est lui qu’on remarquerait.",
+          "Au-delà d’une certaine taille, ces outils forment un ensemble auquel les agents se soumettent plus qu’ils ne s’en servent. Berry reprend ici une métaphore de Jacques Girin, tirée de Marx : la « machine de gestion ». Et comme chaque service a ses propres outils de contrôle, partiels et spécialisés, chacun suit une logique différente. Les conflits entre services ne tiennent alors pas d’abord aux personnes ; ils sont, écrit Berry, inscrits dans les structures et les procédures. L’organisation tient malgré tout grâce à un certain flou sur l’information et à un excédent de moyens, que Berry rapproche de la zone de flou de Crozier et du slack de Cyert et March."
+        ]
+      },
+      {
+        "title": "Invisible pour qui décide, moins pour qui exécute",
+        "paragraphs": [
+          "On affiche, note Berry, un grand respect pour les lois imposées par la matière, celles des instruments de production, mais on semble ignorer celles qu’imposent les instruments de gestion. D’où la phrase, au conditionnel, sur une technologie « qui serait invisible et ainsi d’autant plus redoutable ». Le conditionnel compte : le titre même du rapport porte un point d’interrogation.",
+          "Il donne plusieurs raisons à cet aveuglement. Notre conception de la gestion fait primer les volontés : on préfère l’hypothèse « machiavélique », qui cherche des coupables, à l’hypothèse « mécanique », qui cherche des déterminants. Les exécutants, eux, sentent ces mécanismes, mais ils s’en accommodent localement et ne les signalent pas ; ce que le système vit comme un comportement mécanique, l’agent peut même le vivre comme une marge de liberté et le fruit de son habileté. Les dirigeants, absorbés par les cas exceptionnels où ils décident vraiment, étendent cette liberté à l’ensemble des affaires, une « illusion d’optique ». Enfin, l’économie, les sciences de gestion et la sociologie des organisations ignorent souvent les instruments ou les tiennent pour des moyens parfaits.",
+          "Le rapport conclut que « en première approximation c’est l’intendance qui commande et non les volontés des dirigeants ». L’intendance désigne ici les procédures et les instruments concrets, et la réserve « en première approximation » est de l’auteur : il ne nie pas la possibilité d’une action consciente sur les organisations."
+        ]
+      },
+      {
+        "title": "Une thèse tirée de crises",
+        "paragraphs": [
+          "Le rapport est une synthèse d’études cliniques, c’est-à-dire d’interventions de chercheurs dans des organisations réelles, et il n’expose ni méthode, ni échantillon, ni mesure. Berry signale lui-même un biais : les chercheurs sont appelés quand ça va mal, et les organisations bien portantes les sollicitent rarement. Il précise que tout instrument a à la fois des effets vertueux et des effets pervers, et que son texte insiste sur les seconds par parti pris de diagnostic.",
+          "Une objection a visé dès 1982 l’étude de Pouvourville : le président de la Compagnie des dirigeants d’approvisionnement et acheteurs de France lui reprochait d’avoir fait d’un cas particulier une théorie générale. Berry publie la controverse en annexe, mais il y voit un rejet affectif d’une analyse admise intellectuellement, et ne répond pas sur la question de la généralisation. Le passage d’un cas observé à un mécanisme général reste donc une généralisation de l’auteur."
+        ]
+      },
+      {
+        "title": "De la loi de Campbell aux outils d’apprentissage",
+        "paragraphs": [
+          "Lorsqu’un indicateur devient un objectif et se dégrade, on parle de mesure devenue cible ou de loi de Campbell : l’accent est mis sur la corruption de la mesure. Chez Berry, le comportement induit est une adaptation rationnelle, l’excédent qu’elle crée est en partie utile au fonctionnement, et l’objet dépasse l’indicateur : nomenclatures, procédures, critères de choix, idées devenues réflexes comme la règle du moins-disant. Le déplacement des buts décrit chez Merton des règles devenues fins en soi ; Berry reproche à ces travaux de s’interroger peu sur l’origine des règles et sur la possibilité de les changer.",
+          "Aggeri et Labatut situent en 2010 ce rapport comme la « première synthèse » d’un courant français qui étudie la gestion à travers ses instruments. Ils notent qu’à partir des années 1980, la recherche s’est déplacée vers les outils comme supports d’apprentissage : selon eux, chez Moisdon, les outils servent alors moins à normer les comportements qu’à créer et propager du savoir. D’autres travaux sur l’appropriation des outils vont dans le même sens : un outil peut orienter la conduite des acteurs sans pouvoir l’imposer."
+        ]
+      }
+    ],
+    "limits": [
+      "Seul le rapport de Berry (1983, hal-00263141) est lu en entier. Aggeri et Labatut (2010) sont lus en partie (section 1, folios 7-10) : rien sur le reste de l’article. Aggeri (2021), lu sur ses deux mentions de Berry, affirme une filiation foucaldienne absente de la bibliographie du rapport : le texte lecteur n’en dit rien.",
+      "Berry, Moisdon et Riveline, « Qu’est-ce que la recherche en gestion ? » (1978 ou 1979, date non tranchée), n’est pas lu : rien sur son contenu au-delà de ce que Berry lui attribue. Detchessahar et Journé (2007), Chiapello et Gilbert (2013) et les articles du rapport collectif (Annales des Mines 1981) ne sont pas lus.",
+      "Aucune critique indépendante n’est lue : les commentaires disponibles sont de proximité, et l’objection de 1982 sur la généralisation reste sans réponse de l’auteur, d’où l’absence de toute formulation de loi. Les travaux sur l’appropriation ne sont connus que par le résumé de Toki (2019), pas par Bernoux. Le surcoût de 15 % est « apparent » et conditionnel ; les formules durcies de Vacher (2005) sont écartées."
+    ]
+  },
+  {
     "conceptId": "theorie-des-perspectives",
     "lead": [
       "Deux personnes ont ce soir exactement la même somme sur leur compte. La première a gagné cent euros dans la journée, la seconde en a perdu cent. Demandez-leur si la journée a été bonne : elles ne répondront pas la même chose. Proposez-leur un pari : il y a peu de chances qu’elles le prennent de la même façon. Leur situation, arrêtée à cet instant précis, est pourtant la même.",

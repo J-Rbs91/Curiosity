@@ -146,6 +146,7 @@ export const deepenedConceptIds: readonly ConceptId[] = [
   "substitution-des-problemes-aux-secteurs",
   "systeme-concret-systeme-construit",
   "systemographie",
+  "technologie-invisible",
   "theorie-des-perspectives",
   "theories-normatives-du-choix-sous-risque",
   "tolerance-economique-suppose-le-controle",
