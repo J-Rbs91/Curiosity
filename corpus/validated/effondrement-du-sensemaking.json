@@ -1,0 +1,95 @@
+{
+  "$schema": "../schema/carte.schema.json",
+  "id": "effondrement-du-sensemaking",
+  "slug": "effondrement-du-sensemaking",
+  "status": "VALIDATED",
+  "title": "Effondrement du sensemaking",
+  "themes": [
+    "decision",
+    "comportements-organisationnels"
+  ],
+  "theme_labels": {
+    "decision": "Décision",
+    "comportements-organisationnels": "Comportements organisationnels"
+  },
+  "authors": [
+    {
+      "name": "Karl E. Weick",
+      "app_author_id": null
+    }
+  ],
+  "attribution_note": "Article signé du seul Karl E. Weick, « The Collapse of Sensemaking in Organizations: The Mann Gulch Disaster », Administrative Science Quarterly, vol. 38, n° 4, 1993, p. 628-652 ; version révisée de la conférence Katz-Newcomb donnée à l'université du Michigan les 23 et 24 avril 1993 (note liminaire de l'article). L'expression « collapse of sensemaking » est celle du titre de Weick. Deux notions qu'il mobilise sont antérieures à l'article : le sensemaking lui-même, dont Weick donne ici « l'idée de base » en s'appuyant sur Morgan, Frost et Pondy (1983), et l'« épisode cosmologique », qu'il renvoie à son propre texte de 1985 (« Cosmos vs. chaos », Organizational Dynamics, p. 51-52, non ouvert). Le récit des faits n'est pas de Weick : il réanalyse le livre de Norman Maclean, Young Men and Fire (1992), dont il reprend la chronologie et la pagination. L'idée que la désintégration du groupe déclenche la panique, et non l'inverse, est empruntée à Freud (Psychologie des foules et analyse du moi), que Weick cite contre McDougall (1920).",
+  "quotation": {
+    "text": "Ce qui rend un tel épisode si dévastateur, c’est que le sens de ce qui se passe et les moyens de reconstruire ce sens s’effondrent ensemble.",
+    "attributed_to": null,
+    "reference": "Karl E. Weick, « The Collapse of Sensemaking in Organizations: The Mann Gulch Disaster », Administrative Science Quarterly, vol. 38, n° 4, 1993, p. 628-652, DOI 10.2307/2393339. Lu dans la réimpression autorisée par ASQ publiée par l'USDA Forest Service (Missoula Technology and Development Center), Findings From the Wildland Firefighters Human Factors Workshop, appendice E : https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm95512855/page18.htm",
+    "locator": "page18.htm, section « Cosmology Episodes in Mann Gulch », 6e paragraphe, dernière phrase (pagination ASQ non reproduite dans la réimpression).",
+    "language": "fr",
+    "original_text": "What makes such an episode so shattering is that both the sense of what is occurring and the means to rebuild that sense collapse together.",
+    "original_language": "en",
+    "translation": {
+      "kind": "in-house",
+      "translator": "Traduction de l'agent lecteur (Curiosity), sans coupe (140 caractères). « Such an episode » renvoie à l'épisode cosmologique défini dans les deux phrases précédentes (« A cosmology episode occurs when people suddenly and deeply feel that the universe is no longer a rational, orderly system ») : la carte doit garder ce référent visible. « Shattering » est rendu par « dévastateur » ; « the sense of what is occurring » par « le sens de ce qui se passe », qui garde l'ambiguïté voulue entre compréhension et signification. « Collapse together » (« s'effondrent ensemble ») est le cœur de la thèse : ce n'est pas seulement la compréhension qui se perd, ce sont aussi les moyens de la reconstruire. Aucune traduction française publiée de l'article n'a été trouvée.",
+      "edition": null
+    }
+  },
+  "hook": "Que devient une équipe quand ce qu’elle voit cesse peu à peu de faire sens ?",
+  "summary": "Lecture discutée, par Weick, d’un seul incendie (Mann Gulch, 1949) : sens de la situation et structure de rôles de l’équipe se défont ensemble, l’un entraînant l’autre.",
+  "sources": [
+    {
+      "label": "K. E. Weick, « The Collapse of Sensemaking in Organizations: The Mann Gulch Disaster », Administrative Science Quarterly, 38(4), 1993, p. 628-652.",
+      "kind": "primary",
+      "locator": "p. 628-652",
+      "doi_isbn": "10.2307/2393339",
+      "url": "https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm95512855/page18.htm",
+      "consulted": "full-text"
+    },
+    {
+      "label": "R. Holt et J. Cornelissen, « Sensemaking Revisited », Management Learning, 45(5), 2014, p. 525-539.",
+      "kind": "secondary-academic",
+      "locator": "manuscrit, p. 3-4 et 23-26",
+      "doi_isbn": "10.1177/1350507613486422",
+      "url": "https://research-api.cbs.dk/ws/files/45526380/robin_holt_sensemaking_revisited_postprint.pdf",
+      "consulted": "partial"
+    },
+    {
+      "label": "H. Schildt, S. Mantere et J. Cornelissen, « Power in Sensemaking Processes », Organization Studies, 41(2), 2020, p. 241-265.",
+      "kind": "secondary-academic",
+      "locator": "p. 241-246, 255",
+      "doi_isbn": "10.1177/0170840619847718",
+      "url": "https://repub.eur.nl/pub/126878/0170840619847718.pdf",
+      "consulted": "partial"
+    }
+  ],
+  "review": {
+    "reviewer": "contrôle aveugle",
+    "date": "2026-12-21",
+    "attribution": "confirmee",
+    "quotation": "verbatim",
+    "sources": "resolvent",
+    "prose": "fidele",
+    "verdict": "PASS",
+    "rounds": 1,
+    "notes": [
+      "OUTIL — Le serveur MCP documentary (verify_reference) était hors service (CONNECTION_CLOSED) : aucun appel possible. Les DOI ont été contrôlés directement sur l'API Crossref (api.crossref.org/works/<doi>), les textes téléchargés par curl.",
+      "ATTRIBUTION — Réimpression USDA Forest Service ouverte (https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm95512855/page18.htm, HTTP 200, 50 740 o). En-tête : « Reprinted from The Collapse of Sensemaking in Organizations: The Mann Gulch Disaster by Karl E. Weick published in Administrative Science Quarterly Volume 38 (1993): 628-652 by permission of Administrative Science Quarterly » et « This is a revised version of the Katz-Newcomb lecture presented at the University of Michigan, April 23-24, 1993 ». Crossref sur 10.2307/2393339 : auteur unique « Karl E. Weick », ASQ 38(4), p. 628, 1993-12. Les antériorités déclarées par la fiche se lisent dans le texte : « l call this a cosmology episode (Weick, 1985: 51-52) » ; « in the words of Morgan, Frost, and Pondy (1983: 24) » ; « Unlike earlier formulations, such as McDougall's (1920), which had argued that panic leads to group disintegration, Freud, reversing this causality, argued that group disintegration precipitates panic ». Le récit est bien repris de Maclean (« described in Norman Maclean's (1992) award-winning book Young Men and Fire »). Le concept d'effondrement du sensemaking, tel que nommé et articulé, est de Weick.",
+      "CITATION — Même page, section <h4> « Cosmology Episodes in Mann Gulch » ; en comptant les <p> depuis ce titre, la phrase est la dernière du 6e paragraphe (le 7e commence par « Stated more informally, a cosmology episode feels like vu jàdé »). Texte lu : « A cosmology episode occurs when people suddenly and deeply feel that the universe is no longer a rational, orderly system. What makes such an episode so shattering is that both the sense of what is occurring and the means to rebuild that sense collapse together. » L'original_text de la fiche est identique mot pour mot ; la traduction française est déclarée maison, sans coupe, et rend fidèlement la phrase. Le locator est exact. Pagination ASQ non reproduite dans la réimpression : je ne l'ai pas vérifiée (texte JSTOR non ouvert, aucun contournement tenté).",
+      "SOURCES 1/3 — Weick 1993 : Crossref confirme titre, auteur, revue, vol. 38, n° 4, première page 628 ; l'en-tête de la réimpression donne 628-652. L'URL résout vers le texte intégral annoncé.",
+      "SOURCES 2/3 — Holt & Cornelissen : Crossref sur 10.1177/1350507613486422 donne « Sensemaking revisited », Robin Holt, Joep Cornelissen, Management Learning 45(5), p. 525-539 (publication en ligne 2013-05-22, numéro 2014 : l'année 2014 affichée est celle du fascicule, correcte). Postprint CBS téléchargé (HTTP 200, application/pdf, 726 046 o) : p. 3 du manuscrit, résumé « revisiting Weick's seminal reading of Norman MacLean's book surrounding the tragic events of a 1949 forest fire at Mann Gulch » ; p. 23-25, « What Weick offers is itself a lucid selection; narrating, in a style that has almost deceptive appeal (Rowlinson, 2004), a compelling scene into something not emphasized in Maclean […] what Mann Gulch tells us is less about failures in maintaining organizational sense, and more about the erratic and indifferent behavior of the natural forces beyond our control (Basbøll, 2010; Whiteman and Cooper, 2011) ». Locator cohérent.",
+      "SOURCES 3/3 — Schildt, Mantere & Cornelissen : Crossref sur 10.1177/0170840619847718 donne « Power in Sensemaking Processes », trois auteurs dans cet ordre, Organization Studies 41(2), p. 241-265 (en ligne 2019, fascicule 2020). PDF EUR repub téléchargé (HTTP 200, 589 977 o). p. 246 : « in a re-analysis of the Mann Gulch fire, Weick (1993) details how the firefighters shift from their initial goal of extinguishing the fire to mere survival » ; Mann Gulch aussi p. 255. Le texte revient sur Mann Gulch p. 256 (« unsuccessful attempt at suppressive sensegiving ») et p. 257 (« the team leader's failure to provide a plausible shared understanding led individual firefighters to formulate private understandings ») : le locator est incomplet sans être faux.",
+      "PROSE — Résumé : « sens de la situation et structure de rôles de l'équipe se défont ensemble, l'un entraînant l'autre » correspond au résumé de l'article, « analyzed as the interactive disintegration of role structure and sensemaking in a minimal organization », et à la structure de rôles décrite dans la même section (« the crew at Mann Gulch is an organization by virtue of a role structure of interlocking routines »). « D'un seul incendie (Mann Gulch, 1949) » et « lecture discutée, par Weick » gardent visibles le statut du texte : une réanalyse d'un cas unique, reconstruit à partir de Maclean, dont l'interprétation est contestée (Holt & Cornelissen p. 23-25, cités plus haut ; Basbøll 2010 et Whiteman & Cooper 2011 cités par eux, non ouverts). Pas de généralisation présentée comme une loi. Accroche : « cesse peu à peu de faire sens » s'appuie sur le texte, « less and less of what they saw made sense: The crew expects a 10:00 fire but grows uneasy when this fire does not act like one ». Ce caractère progressif ne contredit pas le « suddenly » de la définition de l'épisode cosmologique, qui nomme l'aboutissement de l'effondrement. La forme interrogative n'affirme rien de plus.",
+      "NON ATTEINT — Version ASQ/JSTOR (pagination d'origine) non ouverte ; Basbøll 2010 et Whiteman & Cooper 2011 non ouverts, connus seulement par la citation de Holt & Cornelissen, donc sans valeur probante pour leur contenu propre. Aucune de ces lacunes ne change les quatre réponses."
+    ]
+  },
+  "notes": [
+    "Accroche : « peu à peu de faire sens » rend la phrase de Weick selon laquelle, l’équipe rationalisant l’image d’un « feu de 10 heures », de moins en moins de ce qu’elle voit fait sens (section Sensemaking, page18) ; elle ne dit ni panique ni obstination, que la lecture demande de ne pas donner pour des faits.",
+    "Résumé, « lecture […] d’un seul incendie » : réanalyse interprétative d’un cas unique, à partir du récit de Maclean (1992), non une étude à données propres (réserve 1 de la lecture ; introduction, page18). « Discutée » : Holt et Cornelissen (2014, manuscrit p. 23-24) rapportent les discontinuités que Basbøll (2010, non ouvert) relève entre Weick et Maclean, et jugent la lecture de Weick sélective (citant Rowlinson, 2004) ; Maclean n’a pas été ouvert, les écarts allégués ne sont donc ni confirmés ni infirmés.",
+    "Résumé, « sens de la situation et structure de rôles se défont ensemble, l’un entraînant l’autre » : thèse de Weick, « The disaster at Mann Gulch was produced by the interrelated collapse of sensemaking and structure » (Cosmology Episodes, dernier paragraphe), et boucle amplificatrice d’écart où des processus qui se constituent mutuellement peuvent se détruire mutuellement (page19, Structures for Resilience). Présentée comme interprétation d’un cas, sans causalité générale : la généralisation à d’autres organisations est chez Weick une analogie, et aucune source lue ne rapporte de test empirique de cette boucle (réserves 2 et 5).",
+    "Non repris sur la carte : chiffres du drame (tirés de Maclean, non contrôlés), absence de décès depuis 1949 (énoncé de 1993 non vérifié), quatre sources de résilience (propositions non testées), échec de leadership de Dodge.",
+    "Distinctions : la lecture note que corpus/validated/depassement-et-effondrement.json porte sur un autre concept (dépassement et effondrement des systèmes) ; la carte ne s’en distingue pas dans sa prose, faute de place et parce que le titre et l’objet (une équipe, un incendie) suffisent à les séparer. Le dossier ne dit rien de conscience-de-la-situation : aucune distinction n’est affichée ni proposée, elle serait sans appui. Le concept plus large « sensemaking » (énaction, Weick 1979 et 1995) reste en file (rang 16) et n’est pas couvert ici.",
+    "Thèmes : « decision » en premier parce que Weick construit le sensemaking contre l’orthodoxie de la décision (« il n’y a rien à décider » tant que le sens n’est pas refait, section Sensemaking) ; « comportements-organisationnels » en rattachement pour la désintégration de la structure de rôles. Domaine hérité (organizational-sociology), non déclaré.",
+    "Citation recopiée de la lecture sans retouche ; pagination ASQ non établie (réimpression USDA sans pagination de revue, JSTOR non ouvert), d’où un locator par page web et section. Le locator de source primaire « p. 628-652 » est la pagination de l’article, pas celle de la copie lue.",
+    "Revues de synthèse (Sandberg et Tsoukas 2015 ; Maitlis et Christianson 2014 ; Brown, Colville et Pye 2015) non ouvertes par le lecteur : rien n’en est tiré."
+  ],
+  "dossier": null
+}
