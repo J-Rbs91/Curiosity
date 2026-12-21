@@ -1775,6 +1775,46 @@ export const generatedConcepts: Concept[] = [
     ]
   },
   {
+    "id": "effondrement-du-sensemaking",
+    "slug": "effondrement-du-sensemaking",
+    "title": "Effondrement du sensemaking",
+    "authorLabel": "Karl E. Weick",
+    "hookQuestion": "Que devient une équipe quand ce qu’elle voit cesse peu à peu de faire sens ?",
+    "shortExplanation": "Lecture discutée, par Weick, d’un seul incendie (Mann Gulch, 1949) : sens de la situation et structure de rôles de l’équipe se défont ensemble, l’un entraînant l’autre.",
+    "authors": [],
+    "themes": [
+      "decision",
+      "comportements-organisationnels"
+    ],
+    "themeLabel": "Décision",
+    "attributionNote": "Article signé du seul Karl E. Weick, « The Collapse of Sensemaking in Organizations: The Mann Gulch Disaster », Administrative Science Quarterly, vol. 38, n° 4, 1993, p. 628-652 ; version révisée de la conférence Katz-Newcomb donnée à l'université du Michigan les 23 et 24 avril 1993 (note liminaire de l'article). L'expression « collapse of sensemaking » est celle du titre de Weick. Deux notions qu'il mobilise sont antérieures à l'article : le sensemaking lui-même, dont Weick donne ici « l'idée de base » en s'appuyant sur Morgan, Frost et Pondy (1983), et l'« épisode cosmologique », qu'il renvoie à son propre texte de 1985 (« Cosmos vs. chaos », Organizational Dynamics, p. 51-52, non ouvert). Le récit des faits n'est pas de Weick : il réanalyse le livre de Norman Maclean, Young Men and Fire (1992), dont il reprend la chronologie et la pagination. L'idée que la désintégration du groupe déclenche la panique, et non l'inverse, est empruntée à Freud (Psychologie des foules et analyse du moi), que Weick cite contre McDougall (1920).",
+    "quotation": {
+      "text": "Ce qui rend un tel épisode si dévastateur, c’est que le sens de ce qui se passe et les moyens de reconstruire ce sens s’effondrent ensemble.",
+      "reference": "Karl E. Weick, « The Collapse of Sensemaking in Organizations: The Mann Gulch Disaster », Administrative Science Quarterly, vol. 38, n° 4, 1993, p. 628-652, DOI 10.2307/2393339. Lu dans la réimpression autorisée par ASQ publiée par l'USDA Forest Service (Missoula Technology and Development Center), Findings From the Wildland Firefighters Human Factors Workshop, appendice E : https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm95512855/page18.htm, page18.htm, section « Cosmology Episodes in Mann Gulch », 6e paragraphe, dernière phrase (pagination ASQ non reproduite dans la réimpression).",
+      "translationNote": "Traduit pour cette fiche, traduction non publiée"
+    },
+    "sources": [
+      {
+        "label": "K. E. Weick, « The Collapse of Sensemaking in Organizations: The Mann Gulch Disaster », Administrative Science Quarterly, 38(4), 1993, p. 628-652.",
+        "kind": "primary",
+        "reference": "10.2307/2393339",
+        "url": "https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm95512855/page18.htm"
+      },
+      {
+        "label": "R. Holt et J. Cornelissen, « Sensemaking Revisited », Management Learning, 45(5), 2014, p. 525-539.",
+        "kind": "secondary-academic",
+        "reference": "manuscrit, p. 3-4 et 23-26 · 10.1177/1350507613486422",
+        "url": "https://research-api.cbs.dk/ws/files/45526380/robin_holt_sensemaking_revisited_postprint.pdf"
+      },
+      {
+        "label": "H. Schildt, S. Mantere et J. Cornelissen, « Power in Sensemaking Processes », Organization Studies, 41(2), 2020, p. 241-265.",
+        "kind": "secondary-academic",
+        "reference": "p. 241-246, 255 · 10.1177/0170840619847718",
+        "url": "https://repub.eur.nl/pub/126878/0170840619847718.pdf"
+      }
+    ]
+  },
+  {
     "id": "encastrement",
     "slug": "encastrement",
     "title": "Encastrement",
