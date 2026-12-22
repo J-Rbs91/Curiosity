@@ -3066,6 +3066,50 @@ export const generatedConcepts: Concept[] = [
     ]
   },
   {
+    "id": "modele-demande-latitude-de-decision",
+    "slug": "modele-demande-latitude-de-decision",
+    "title": "Le modèle demande-latitude de décision",
+    "authorLabel": "Robert A. Karasek",
+    "hookQuestion": "La tension psychologique au travail tient-elle aux seules exigences du poste ?",
+    "shortExplanation": "Modèle : fortes exigences et faible latitude (décider, user de ses compétences) vont avec plus de tension psychologique. L’effet propre de leur combinaison est peu étayé.",
+    "authors": [],
+    "themes": [
+      "ce-que-l-emploi-depose"
+    ],
+    "themeLabel": "Ce que l'emploi laisse sur soi",
+    "attributionNote": "Robert A. Karasek (« Robert A. Karasek, Jr. » sur la page de titre) signe seul l'article de juin 1979 qui expose ce modèle et le met à l'épreuve d'enquêtes nationales suédoise et états-unienne. Il l'y appelle « job strain model » et le qualifie de modèle de gestion du stress ; l'appellation « demande-latitude » (ou demande-contrôle) relève de l'usage ultérieur. Le soutien social, souvent présenté comme la troisième dimension du modèle, n'est pas dans ce texte : il lui a été ajouté plus tard (Johnson et Hall, 1988 ; Karasek et Theorell, 1990).",
+    "quotation": {
+      "text": "Le modèle postule que la tension psychologique résulte […] des effets conjoints des exigences d’un travail et du degré de liberté de décision […].",
+      "reference": "Robert A. Karasek, Jr., « Job Demands, Job Decision Latitude, and Mental Strain: Implications for Job Redesign », Administrative Science Quarterly, vol. 24, n° 2, juin 1979, p. 285-308, DOI 10.2307/2392498, p. 287, section « The Job Strain Model », première phrase",
+      "translationNote": "Traduit pour cette fiche, traduction non publiée"
+    },
+    "sources": [
+      {
+        "label": "Robert A. Karasek, Jr., « Job Demands, Job Decision Latitude, and Mental Strain: Implications for Job Redesign », Administrative Science Quarterly, 24(2), 1979, p. 285-308.",
+        "kind": "primary",
+        "reference": "p. 287-295, 299, 303 · 10.2307/2392498",
+        "url": "https://doi.org/10.2307/2392498"
+      },
+      {
+        "label": "I. E. H. Madsen, S. T. Nyberg, L. L. Magnusson Hanson et al., « Job strain as a risk factor for clinical depression », Psychological Medicine, 47(8), 2017, p. 1342-1356.",
+        "kind": "secondary-academic",
+        "reference": "résumé, résultats, discussion · 10.1017/S003329171600355X",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5471831/"
+      },
+      {
+        "label": "H. Burr, G. Müller, U. Rose et al., « The Demand-Control Model as a Predictor of Depressive Symptoms », International Journal of Environmental Research and Public Health, 18(16), 2021, art. 8328.",
+        "kind": "secondary-academic",
+        "reference": "résumé, introduction, discussion · 10.3390/ijerph18168328",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8391232/"
+      },
+      {
+        "label": "V. Langevin et S. Boini, « Job Content Questionnaire (JCQ). Questionnaire dit de Karasek », Références en santé au travail (INRS), n° 173, mars 2023, p. 131-134.",
+        "kind": "francophone-reception",
+        "url": "https://www.inrs.fr/dms/inrs/CataloguePapier/DMT/TI-FRPS-2/frps2.pdf"
+      }
+    ]
+  },
+  {
     "id": "modele-du-fromage-suisse",
     "slug": "modele-du-fromage-suisse",
     "title": "Modèle du fromage suisse",
