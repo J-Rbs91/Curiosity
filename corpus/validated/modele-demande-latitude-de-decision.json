@@ -1,0 +1,98 @@
+{
+  "$schema": "../schema/carte.schema.json",
+  "id": "modele-demande-latitude-de-decision",
+  "slug": "modele-demande-latitude-de-decision",
+  "status": "VALIDATED",
+  "title": "Le modèle demande-latitude de décision",
+  "themes": [
+    "ce-que-l-emploi-depose"
+  ],
+  "theme_labels": {
+    "ce-que-l-emploi-depose": "Ce que l'emploi laisse sur soi"
+  },
+  "authors": [
+    {
+      "name": "Robert A. Karasek",
+      "app_author_id": null
+    }
+  ],
+  "attribution_note": "Robert A. Karasek (« Robert A. Karasek, Jr. » sur la page de titre) signe seul l'article de juin 1979 qui expose ce modèle et le met à l'épreuve d'enquêtes nationales suédoise et états-unienne. Il l'y appelle « job strain model » et le qualifie de modèle de gestion du stress ; l'appellation « demande-latitude » (ou demande-contrôle) relève de l'usage ultérieur. Le soutien social, souvent présenté comme la troisième dimension du modèle, n'est pas dans ce texte : il lui a été ajouté plus tard (Johnson et Hall, 1988 ; Karasek et Theorell, 1990).",
+  "quotation": {
+    "text": "Le modèle postule que la tension psychologique résulte […] des effets conjoints des exigences d’un travail et du degré de liberté de décision […].",
+    "reference": "Robert A. Karasek, Jr., « Job Demands, Job Decision Latitude, and Mental Strain: Implications for Job Redesign », Administrative Science Quarterly, vol. 24, n° 2, juin 1979, p. 285-308, DOI 10.2307/2392498.",
+    "locator": "p. 287, section « The Job Strain Model », première phrase",
+    "language": "fr",
+    "original_text": "The model postulates that psychological strain results not from a single aspect of the work environment, but from the joint effects of the demands of a work situation and the range of decision-making freedom (discretion) available to the worker facing those demands.",
+    "original_language": "en",
+    "translation": {
+      "kind": "in-house",
+      "translator": "Traduction de travail du lecteur primaire du corpus, non publiée ; aucune traduction française publiée de l'article n'a été repérée. Deux coupes marquées […], imposées par les 150 caractères (146) : « non d'un seul aspect de l'environnement de travail, mais » et « (discretion) dont dispose le travailleur confronté à ces exigences ». Elles ne retournent pas le sens. « The demands of a work situation » est resserré en « exigences d'un travail » ; « range of decision-making freedom » est rendu par « degré de liberté de décision » (littéralement « étendue »). « Postule » traduit « postulates » et doit rester : c'est une hypothèse du modèle.",
+      "edition": null
+    }
+  },
+  "hook": "La tension psychologique au travail tient-elle aux seules exigences du poste ?",
+  "summary": "Modèle : fortes exigences et faible latitude (décider, user de ses compétences) vont avec plus de tension psychologique. L’effet propre de leur combinaison est peu étayé.",
+  "sources": [
+    {
+      "label": "Robert A. Karasek, Jr., « Job Demands, Job Decision Latitude, and Mental Strain: Implications for Job Redesign », Administrative Science Quarterly, 24(2), 1979, p. 285-308.",
+      "kind": "primary",
+      "locator": "p. 287-295, 299, 303",
+      "doi_isbn": "10.2307/2392498",
+      "url": "https://doi.org/10.2307/2392498",
+      "consulted": "full-text"
+    },
+    {
+      "label": "I. E. H. Madsen, S. T. Nyberg, L. L. Magnusson Hanson et al., « Job strain as a risk factor for clinical depression », Psychological Medicine, 47(8), 2017, p. 1342-1356.",
+      "kind": "secondary-academic",
+      "locator": "résumé, résultats, discussion",
+      "doi_isbn": "10.1017/S003329171600355X",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5471831/",
+      "consulted": "partial"
+    },
+    {
+      "label": "H. Burr, G. Müller, U. Rose et al., « The Demand-Control Model as a Predictor of Depressive Symptoms », International Journal of Environmental Research and Public Health, 18(16), 2021, art. 8328.",
+      "kind": "secondary-academic",
+      "locator": "résumé, introduction, discussion",
+      "doi_isbn": "10.3390/ijerph18168328",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8391232/",
+      "consulted": "partial"
+    },
+    {
+      "label": "V. Langevin et S. Boini, « Job Content Questionnaire (JCQ). Questionnaire dit de Karasek », Références en santé au travail (INRS), n° 173, mars 2023, p. 131-134.",
+      "kind": "francophone-reception",
+      "locator": "p. 131-134",
+      "doi_isbn": null,
+      "url": "https://www.inrs.fr/dms/inrs/CataloguePapier/DMT/TI-FRPS-2/frps2.pdf",
+      "consulted": "full-text"
+    }
+  ],
+  "review": {
+    "reviewer": "contrôle aveugle",
+    "date": "2026-12-22",
+    "attribution": "confirmee",
+    "quotation": "verbatim",
+    "sources": "resolvent",
+    "prose": "fidele",
+    "verdict": "PASS",
+    "rounds": 1,
+    "notes": [
+      "ATTRIBUTION. Article de 1979 ouvert en texte intégral (copie JSTOR de 25 p. hébergée par movingforwardnetwork.com). Signature unique « Robert A. Karasek, Jr. ». Le texte nomme « the job strain model » (p. 287) et le dit « stress-management model » (résumé, p. 285) ; les données sont suédoises et états-uniennes (p. 289). La recherche de « latitude model » et de « control model » n'y donne rien, ce qui s'accorde avec une appellation ultérieure. Soutien social absent du modèle de 1979 : p. 303, « the impact of social relations at the group and organizational level is not considered ». Ajout ultérieur : l'INRS (p. 131) le date de Karasek et Theorell 1990 ; Johnson et Hall 1988 vérifié par sa seule notice Crossref (10.2105/ajph.78.10.1336), texte non ouvert.",
+      "CITATION. Première phrase de la section « THE JOB STRAIN MODEL », p. 287 (page contrôlée aussi en image) : l'original anglais de la fiche est identique mot pour mot. La traduction est déclarée, les deux coupes sont signalées par […] et ne retournent pas le sens.",
+      "SOURCES. Notices Crossref conformes pour les trois DOI (titre, revue, volume, numéro, année ; pagination 1342-1356 pour Madsen, article 8328 pour Burr ; première page seule, 285, pour Karasek, 285-308 étant donné par la page JSTOR). Madsen et Burr : texte intégral obtenu par Europe PMC, parcouru dans les passages utiles. PDF INRS ouvert : Langevin et Boini, n° 173, mars 2023, p. 131-134, conforme. Les titres de Madsen et de Burr sont donnés sans leur sous-titre, sans ambiguïté.",
+      "PROSE, première phrase. Karasek p. 287 : « Job strain occurs when job demands are high and job decision latitude is low ». La latitude réunit « decision authority » et « intellectual discretion » (p. 290), d'où « décider, user de ses compétences ». « Vont avec » reste une association, présentée comme celle du modèle : pas de causalité affirmée.",
+      "PROSE, seconde phrase. Burr et al. 2021 : pas d'interaction (RERI = −0,26, IC 95 % −0,91 ; 0,40) et, sur les quatre analyses antérieures, « None of the studies found statistical interaction », avec la réserve qu'elles testaient la multiplicativité. Madsen et al. 2017 : « There was no statistical interaction between demands and control ». Synthèses recherchées indépendamment, lues au niveau du résumé : Häusser et al. 2010 (83 études), effets interactifs « very weak overall » mais effets additifs presque toujours trouvés si l'échantillon suffit ; Gonzalez-Mulé et al. 2021 (77 échantillons), « weak support for the multiplicative model and some support for the additive model ». « Peu étayé » est proportionné : ni réfutation ni consensus. L'accroche est une question et n'affirme rien d'indu.",
+      "Hors motif. Karasek (1979, note 6) avertit que le terme multiplicatif usuel peut conclure à tort à l'absence d'interaction ; Häusser et al. relient l'effet tampon à la correspondance entre demandes et contrôle. « Peu étayé » reste compatible avec ces réserves.",
+      "NON ATTEINT. Outil verify_reference indisponible (serveur documentary : connexion fermée) ; vérification faite directement par l'API Crossref. Page Göttingen de Häusser et al. : HTTP 403, résumé lu par OpenAlex. Textes intégraux de Häusser 2010 et de Gonzalez-Mulé 2021 non ouverts."
+    ]
+  },
+  "notes": [
+    "Accroche : « not from a single aspect of the work environment » (Karasek 1979, p. 287). Question ouverte, sans affirmer que la latitude annule ou compense l'effet des exigences.",
+    "Résumé : « Modèle » garde le statut de postulat (« The model postulates », p. 287). La parenthèse reprend les deux mesures de la latitude, autorité de décision et usage des compétences (p. 289-290, 307). « Vont avec » énonce une association, non une causalité. Les exigences visées sont psychologiques, non physiques (p. 291).",
+    "« L'effet propre de leur combinaison est peu étayé » : Karasek reconnaît « only moderate evidence for an interaction effect » (p. 293) ; Madsen et al. (2017) et Burr et al. (2021) ne trouvent pas d'interaction statistique. Il s'agit de l'interaction au-delà des effets additifs, non de l'association de chaque dimension avec la tension.",
+    "Non affiché : données de 1979 limitées à des hommes salariés, suédois et états-uniens (p. 289) ; aucune intervention évaluée ; relation possiblement réciproque entre « job strain » et symptômes (Madsen et al. 2017). « Job strain » désigne la configuration de travail (exigences élevées, latitude faible) et non l'état de la personne (« mental strain ») ; la carte n'emploie donc pas « tension au travail ».",
+    "Le texte de 1979 a été lu sur une copie JSTOR hébergée par un tiers ; la source affichée pointe vers le DOI pour des raisons de droits. L'URL lue figure dans la lecture primaire.",
+    "Sources non affichées car connues par leur seul résumé : Van der Doef et Maes (1999), de Lange et al. (2003), Häusser et al. (2010), Johnson et Hall (1988). Karasek et Theorell (1990) n'a pas été ouvert. Le soutien social n'apparaît que dans la note d'attribution, comme ajout postérieur à 1979. Bouville (2013), lu en introduction seulement, est aussi écarté.",
+    "Thème : ce-que-l-emploi-depose, déjà porté par desequilibre-efforts-recompenses, parce que le modèle porte sur la tension que la situation de travail laisse à la personne."
+  ],
+  "dossier": "corpus/evidence/modele-demande-latitude-de-decision/"
+}
