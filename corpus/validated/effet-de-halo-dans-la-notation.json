@@ -1,0 +1,105 @@
+{
+  "$schema": "../schema/carte.schema.json",
+  "id": "effet-de-halo-dans-la-notation",
+  "slug": "effet-de-halo-dans-la-notation",
+  "status": "VALIDATED",
+  "title": "Effet de halo dans la notation",
+  "themes": [
+    "juger-quelqu-un-apte"
+  ],
+  "domain": null,
+  "theme_labels": {
+    "juger-quelqu-un-apte": "Juger quelqu'un apte à un emploi"
+  },
+  "authors": [
+    {
+      "name": "Edward L. Thorndike",
+      "app_author_id": null
+    }
+  ],
+  "attribution_note": "Article signé par Edward L. Thorndike seul (1920). Il nomme cette erreur constante « halo » (p. 28) ; l'expression « halo effect » ne figure pas dans son texte. Le phénomène avait été signalé avant lui : en 1907, Frederic L. Wells décrit, à propos de jugements sur des écrivains, une erreur constante du même ordre, sans employer le mot. Thorndike ne le cite pas.",
+  "quotation": {
+    "text": "De toute évidence, un halo de mérite général s'étend jusqu'à influencer la note donnée à l'aptitude particulière, ou inversement.",
+    "attributed_to": null,
+    "reference": "Edward L. Thorndike, « A Constant Error in Psychological Ratings », Journal of Applied Psychology, vol. 4, n° 1, 1920, p. 25-29.",
+    "locator": "p. 27",
+    "language": "fr",
+    "original_text": "Obviously a halo of general merit is extended to influence the rating for the special ability, or vice versa.",
+    "original_language": "en",
+    "translation": {
+      "kind": "in-house",
+      "translator": "Traduction de travail (Curiosity)",
+      "edition": null
+    }
+  },
+  "hook": "Peut-on noter une qualité de quelqu'un sans noter toute sa personne ?",
+  "summary": "Selon Thorndike, un sentiment général sur une personne colore la note de chacune de ses qualités. Des notes qui se ressemblent ne suffisent pourtant pas à le prouver.",
+  "sources": [
+    {
+      "label": "Edward L. Thorndike, « A Constant Error in Psychological Ratings », Journal of Applied Psychology, 4(1), 1920.",
+      "kind": "primary",
+      "locator": "p. 25-29",
+      "doi_isbn": "10.1037/h0071663",
+      "url": "https://www.gwern.net/doc/psychology/personality/1920-thorndike.pdf",
+      "consulted": "full-text"
+    },
+    {
+      "label": "F. E. Saal, R. G. Downey et M. A. Lahey, « Rating the ratings: Assessing the psychometric quality of rating data », Psychological Bulletin, 88(2), 1980, p. 413-428.",
+      "kind": "secondary-academic",
+      "locator": "p. 413-417 et 423-426",
+      "doi_isbn": "10.1037/0033-2909.88.2.413",
+      "url": "https://gwern.net/doc/statistics/order/comparison/1980-saal.pdf",
+      "consulted": "partial"
+    },
+    {
+      "label": "K.-Y. Jin et M. M. Chiu, « A mixture Rasch facets model for rater's illusory halo effects », Behavior Research Methods, 54, 2022, p. 2750-2764.",
+      "kind": "secondary-academic",
+      "locator": "p. 2750-2751",
+      "doi_isbn": "10.3758/s13428-021-01721-3",
+      "url": "https://link.springer.com/content/pdf/10.3758/s13428-021-01721-3.pdf",
+      "consulted": "partial"
+    },
+    {
+      "label": "F. L. Wells, A Statistical Study of Literary Merit, with Remarks on Some New Phases of the Method, Archives of Psychology, n° 7, 1907.",
+      "kind": "secondary-academic",
+      "locator": "p. 7-8 et 21",
+      "doi_isbn": null,
+      "url": "https://archive.org/details/statistical_study_of_literary_merit",
+      "consulted": "partial"
+    }
+  ],
+  "review": {
+    "reviewer": "contrôle aveugle",
+    "date": "2026-12-23",
+    "attribution": "confirmee",
+    "quotation": "verbatim",
+    "sources": "resolvent",
+    "prose": "fidele",
+    "verdict": "PASS",
+    "rounds": 1,
+    "notes": [
+      "Source primaire ouverte moi-même en entier : https://www.gwern.net/doc/psychology/personality/1920-thorndike.pdf (5 p., pages imprimées 25-29, texte extrait par pdftotext). Signature : « By EDWARD L THORNDIKE, Teachers College, Columbia University », seul auteur.",
+      "ATTRIBUTION : p. 28, « (2) the constant error of the \"halo,\" as we may call it » ; p. 29, « the constant error of the halo, as we have called it ». Thorndike nomme donc lui-même l'erreur. Le mot « halo » apparaît déjà p. 25 et 27, mais l'acte de nommer est bien p. 28. « halo effect » est absent du texte. Wells n'y est pas cité : la seule note de bas de page renvoie à « The Selection of Military Aviators ». Saal et al. (p. 414) confirment l'antériorité : « Although references to the phenomenon appeared in the work of Wells (1909) and Webb (1915), one of the first landmarks [...] was Thorndike's (1920) research on halo ».",
+      "CITATION : p. 27, fin du paragraphe sur les huit évaluateurs d'aviateurs, avant l'en-tête de la p. 28 : « Obviously a halo of general merit is extended to influence the rating for the special ability, or vice versa. » original_text identique mot pour mot, phrase complète, sans coupe. Traduction déclarée (in-house) et fidèle.",
+      "SOURCES 1/4, Thorndike : verify_reference conclusive=true, aucun écart ; Crossref donne vol. 4, n° 1, p. 25-29.",
+      "SOURCES 2/4, Saal, Downey et Lahey 1980 : conclusive=true, aucun écart ; Crossref 88(2), 413-428. PDF gwern ouvert, p. 414, 415, 424 et 425 lues. P. 424 : « If the ratee is a uniformly high- or low-performing individual, such a small variance value could point to the presence of halo when, in fact, the ratee is the consistent factor. » P. 415 : l'interprétation forte, celle de Thorndike, « can only be demonstrated through an experimental approach ». Consulted=partial et locators cohérents.",
+      "SOURCES 3/4, Jin et Chiu 2022 : conclusive=true, aucun écart ; Crossref 54(6), 2750-2764. PDF Springer ouvert, p. 2750-2751 lues : « existing analytic methods fail to identify whether similar ratings stem from homogeneous criteria (true halo) or rater bias (illusory halo) » (résumé) ; « True halo is the real overlap among rating criteria, whereas illusory halo is a rater bias ».",
+      "SOURCES 4/4, Wells 1907 : la notice archive.org résout (Archives of Psychology n° 7, août 1907) ; texte OCR ouvert. P. 7 : dix écrivains américains notés sur le mérite général puis sur dix qualités. P. 21 : « There is a possibility of one rather disturbing constant error in measures of this nature [...] a tendency to grade for general merit at the same time as for the qualities, and to allow an individual's general position to influence his position in the qualities. » Le mot « halo » est absent du texte OCR. La note d'attribution est exacte.",
+      "PROSE : première phrase du résumé attribuée (« Selon Thorndike ») et portée par la p. 25, « to think of the person in general as rather good or rather inferior and to color the judgments of the qualities by this general feeling », et par la conclusion p. 28-29 (« unable to treat an individual as a compound of separate qualities »). Seconde phrase portée par Saal et al. p. 424 et Jin et Chiu p. 2750-2751. L'accroche est une question et n'affirme rien.",
+      "VIGILANCE SCIENTIFIQUE : résumé de Murphy, Jako et Anhalt 1993 (10.1037/0021-9010.78.2.218), lu via OpenAlex : « all of the major elements of this conception of halo are either wrong or problematic » ; il invoque des « unresolved confounds of true and illusory halo ». C'est l'objection la plus forte trouvée. Elle ne renverse pas la carte, qui attribue la thèse à Thorndike sans la donner pour établie et dit dès le résumé que la ressemblance des notes ne prouve pas l'erreur.",
+      "Suggestion hors motif de reprise : ajouter Murphy, Jako et Anhalt 1993 aux sources, après lecture, renforcerait la seconde phrase.",
+      "NON ATTEINT : texte intégral de Murphy et al. 1993, non ouvert (OpenAlex ne signale pas de PDF libre ; une page tierce du résumé a répondu HTTP 429) ; je n'en connais que le résumé. Semantic Scholar a répondu 429 à la recherche. Recherche francophone (HAL/OpenAlex, « effet de halo évaluation ») : aucune synthèse sur la notation du personnel dans les résultats rendus, ce qui ne vaut pas absence."
+    ]
+  },
+  "notes": [
+    "Résumé, première phrase : Thorndike, p. 25, « a marked tendency to think of the person in general as rather good or rather inferior and to color the judgments of the qualities by this general feeling ». Le halo joue dans les deux sens, favorable ou défavorable. « Selon Thorndike » marque une inférence tirée de corrélations jugées trop élevées et trop égales (p. 27), sans expérience qui isole le mécanisme.",
+    "Résumé, seconde phrase : Saal, Downey et Lahey (1980, p. 424), une faible dispersion entre dimensions peut venir d'une personne réellement constante ; Jin et Chiu (2022, p. 2750-2751) distinguent halo réel (recouvrement véritable des critères) et halo illusoire (biais du notateur).",
+    "Non repris sur la carte : l'incapacité de tout notateur, même capable, est une conviction de l'auteur (« The writer has become convinced », p. 28-29) ; noter chaque qualité séparément sur des faits est une prescription non testée dans l'article (p. 29).",
+    "Citation : la phrase porte sur la notation d'aviateurs par huit officiers (p. 27) ; « special ability » y désigne l'aptitude technique au pilotage. Phrase complète, sans coupe. Aucune traduction française publiée n'a été trouvée.",
+    "Wells (1907) est affiché pour l'antériorité seulement (p. 21) ; ce n'est ni un texte de Thorndike ni un commentaire sur lui, et « secondary-academic » est le niveau disponible le plus proche. Numéro de page déduit du texte océrisé, non vérifié sur l'image.",
+    "Murphy, Jako et Anhalt (1993) et Balzer et Sulsky (1992), critiques plus radicales de la notion, ne sont connus que par leurs résumés (articles en accès fermé) : non affichés et non invoqués comme appui. Cooper (1981) n'a pas pu être ouvert.",
+    "Le titre « Effet de halo dans la notation » est le nôtre ; aucun texte académique français attestant l'expression n'a pu être ouvert.",
+    "Thème : le titre convient, mais sa description dans src/content/themes.ts se borne à la psychotechnique française de 1922 à 1931, alors que l'article est américain, de 1920, et porte sur la notation par un supérieur."
+  ],
+  "dossier": null
+}
