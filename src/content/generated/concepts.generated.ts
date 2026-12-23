@@ -1737,6 +1737,51 @@ export const generatedConcepts: Concept[] = [
     ]
   },
   {
+    "id": "effet-de-halo-dans-la-notation",
+    "slug": "effet-de-halo-dans-la-notation",
+    "title": "Effet de halo dans la notation",
+    "authorLabel": "Edward L. Thorndike",
+    "hookQuestion": "Peut-on noter une qualité de quelqu'un sans noter toute sa personne ?",
+    "shortExplanation": "Selon Thorndike, un sentiment général sur une personne colore la note de chacune de ses qualités. Des notes qui se ressemblent ne suffisent pourtant pas à le prouver.",
+    "authors": [],
+    "themes": [
+      "juger-quelqu-un-apte"
+    ],
+    "themeLabel": "Juger quelqu'un apte à un emploi",
+    "attributionNote": "Article signé par Edward L. Thorndike seul (1920). Il nomme cette erreur constante « halo » (p. 28) ; l'expression « halo effect » ne figure pas dans son texte. Le phénomène avait été signalé avant lui : en 1907, Frederic L. Wells décrit, à propos de jugements sur des écrivains, une erreur constante du même ordre, sans employer le mot. Thorndike ne le cite pas.",
+    "quotation": {
+      "text": "De toute évidence, un halo de mérite général s'étend jusqu'à influencer la note donnée à l'aptitude particulière, ou inversement.",
+      "reference": "Edward L. Thorndike, « A Constant Error in Psychological Ratings », Journal of Applied Psychology, vol. 4, n° 1, 1920, p. 25-29, p. 27",
+      "translationNote": "Traduit pour cette fiche, traduction non publiée"
+    },
+    "sources": [
+      {
+        "label": "Edward L. Thorndike, « A Constant Error in Psychological Ratings », Journal of Applied Psychology, 4(1), 1920.",
+        "kind": "primary",
+        "reference": "p. 25-29 · 10.1037/h0071663",
+        "url": "https://www.gwern.net/doc/psychology/personality/1920-thorndike.pdf"
+      },
+      {
+        "label": "F. E. Saal, R. G. Downey et M. A. Lahey, « Rating the ratings: Assessing the psychometric quality of rating data », Psychological Bulletin, 88(2), 1980, p. 413-428.",
+        "kind": "secondary-academic",
+        "reference": "p. 413-417 et 423-426 · 10.1037/0033-2909.88.2.413",
+        "url": "https://gwern.net/doc/statistics/order/comparison/1980-saal.pdf"
+      },
+      {
+        "label": "K.-Y. Jin et M. M. Chiu, « A mixture Rasch facets model for rater's illusory halo effects », Behavior Research Methods, 54, 2022, p. 2750-2764.",
+        "kind": "secondary-academic",
+        "reference": "p. 2750-2751 · 10.3758/s13428-021-01721-3",
+        "url": "https://link.springer.com/content/pdf/10.3758/s13428-021-01721-3.pdf"
+      },
+      {
+        "label": "F. L. Wells, A Statistical Study of Literary Merit, with Remarks on Some New Phases of the Method, Archives of Psychology, n° 7, 1907.",
+        "kind": "secondary-academic",
+        "reference": "p. 7-8 et 21",
+        "url": "https://archive.org/details/statistical_study_of_literary_merit"
+      }
+    ]
+  },
+  {
     "id": "effet-societal",
     "slug": "effet-societal",
     "title": "Effet sociétal",
