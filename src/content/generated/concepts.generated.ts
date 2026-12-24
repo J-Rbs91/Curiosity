@@ -2691,6 +2691,56 @@ export const generatedConcepts: Concept[] = [
     ]
   },
   {
+    "id": "isolement-et-tension-au-travail",
+    "slug": "isolement-et-tension-au-travail",
+    "title": "L'iso-strain, isolement et tension au travail",
+    "authorLabel": "Jeffrey V. Johnson, Ellen M. Hall, Töres Theorell",
+    "hookQuestion": "Pour évaluer un travail tendu, faut-il compter aussi les contacts entre collègues ?",
+    "shortExplanation": "Un score joint exigences fortes, faible contrôle et peu de contacts entre collègues. Hypothèse : il serait associé à la mortalité cardiovasculaire. Résultats partagés.",
+    "authors": [],
+    "themes": [
+      "ce-que-l-emploi-depose"
+    ],
+    "themeLabel": "Ce que l'emploi laisse sur soi",
+    "attributionNote": "Jeffrey V. Johnson, Ellen M. Hall et Töres Theorell signent l'article de 1989 qui présente « iso-strain » comme une variable nouvelle, construite pour cette étude, et la met à l'épreuve. L'idée d'ajouter le soutien social au modèle de Robert Karasek est antérieure : Johnson et Hall l'exposent en 1988 sous le nom de modèle demande-contrôle-soutien, sans employer le mot « iso-strain ». Les auteurs renvoient aussi à des travaux de Johnson seul, dont une monographie de 1986.",
+    "quotation": {
+      "text": "Nous appelons cette mesure « iso-strain » parce qu’elle représente la combinaison de l’isolement social et de la tension au travail.",
+      "reference": "Jeffrey V. Johnson, Ellen M. Hall et Töres Theorell, « Combined effects of job strain and social isolation on cardiovascular disease morbidity and mortality in a random sample of the Swedish male working population », Scandinavian Journal of Work, Environment & Health, vol. 15, n° 4, août 1989, p. 271-279, DOI 10.5271/sjweh.1852, p. 273, colonne de gauche, premier paragraphe de « Construction of the iso-strain indicator » (section commencée p. 272), deuxième phrase de la page",
+      "translationNote": "Traduit pour cette fiche, traduction non publiée"
+    },
+    "sources": [
+      {
+        "label": "Johnson et al., « Combined effects of job strain and social isolation on cardiovascular disease morbidity and mortality in a random sample of the Swedish male working population », Scand. J. Work Environ. Health, 15(4), 1989.",
+        "kind": "primary",
+        "reference": "p. 272-277, annexe p. 279 · 10.5271/sjweh.1852",
+        "url": "https://www.sjweh.fi/article/1852"
+      },
+      {
+        "label": "J. V. Johnson et E. M. Hall, « Job Strain, Work Place Social Support, and Cardiovascular Disease », American Journal of Public Health, 78(10), 1988, p. 1336-1342.",
+        "kind": "primary",
+        "reference": "p. 1336-1341 · 10.2105/AJPH.78.10.1336",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1349434/"
+      },
+      {
+        "label": "H. Kuper et M. Marmot, « Job strain, job demands, decision latitude, and risk of coronary heart disease within the Whitehall II study », Journal of Epidemiology and Community Health, 57(2), 2003, p. 147-153.",
+        "kind": "secondary-academic",
+        "reference": "p. 150-151 · 10.1136/jech.57.2.147",
+        "url": "https://discovery.ucl.ac.uk/id/eprint/6737/"
+      },
+      {
+        "label": "J. P. Bonde, S. Skaaby, E. M. Flachs et al., « The demands–control–support work stress model and risk of ischemic heart disease », Scandinavian Journal of Work, Environment & Health, 52(4), 2026, p. 360-370.",
+        "kind": "secondary-academic",
+        "reference": "résultats, tableau 3, conclusion · 10.5271/sjweh.4299",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13344107/"
+      },
+      {
+        "label": "V. Langevin et S. Boini, « Job Content Questionnaire (JCQ). Questionnaire dit de Karasek », Références en santé au travail (INRS), n° 173, mars 2023, p. 131-134.",
+        "kind": "francophone-reception",
+        "url": "https://www.inrs.fr/dms/inrs/CataloguePapier/DMT/TI-FRPS-2/frps2.pdf"
+      }
+    ]
+  },
+  {
     "id": "isomorphisme-institutionnel",
     "slug": "isomorphisme-institutionnel",
     "title": "Isomorphisme institutionnel",
