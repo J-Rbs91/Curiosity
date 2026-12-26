@@ -4051,6 +4051,57 @@ export const generatedConcepts: Concept[] = [
     ]
   },
   {
+    "id": "pouvoir-avec-et-pouvoir-sur",
+    "slug": "pouvoir-avec-et-pouvoir-sur",
+    "title": "Pouvoir-avec et pouvoir-sur",
+    "authorLabel": "Mary Parker Follett",
+    "hookQuestion": "Le pouvoir se réduit-il à obtenir d’autrui qu’il fasse ce que l’on veut ?",
+    "shortExplanation": "Follett oppose le pouvoir exercé sur autrui à celui qu’engendre l’action conjointe. Distinction proposée sans enquête ; selon Abizadeh, les deux ne s’excluent pas.",
+    "authors": [],
+    "themes": [
+      "pouvoir"
+    ],
+    "themeLabel": "Pouvoir",
+    "attributionNote": "Mary Parker Follett (signature du livre : M. P. Follett) pose la distinction dans Creative Experience, paru en avril 1924, au chapitre X intitulé « Power ». Elle y emploie « power-with » et « power-over », et dans l'introduction « coactive » et « coercive ». Les termes français sont une traduction.",
+    "quotation": {
+      "text": "Pour l’instant […], je suis encline à faire cette distinction : le pouvoir authentique est le pouvoir-avec, le pseudo-pouvoir, le pouvoir-sur.",
+      "reference": "M. P. Follett, Creative Experience, New York, Longmans, Green and Co., 1924 (réimpression de janvier 1930), chap. X, « Power », p. 188-189",
+      "translationNote": "Traduit pour cette fiche, traduction non publiée"
+    },
+    "sources": [
+      {
+        "label": "M. P. Follett, Creative Experience, New York, Longmans, Green and Co., 1924 (réimpression de janvier 1930).",
+        "kind": "primary",
+        "reference": "chap. X, « Power », p. 179-194",
+        "url": "https://archive.org/details/creativeexperien00foll"
+      },
+      {
+        "label": "A. Abizadeh, « The Grammar of Social Power: Power-to, Power-with, Power-despite and Power-over », Political Studies, 2023 (en ligne 2021).",
+        "kind": "secondary-academic",
+        "reference": "10.1177/0032321721996941",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9893304/"
+      },
+      {
+        "label": "S. L. Pratt, « American Power: Mary Parker Follett and Michel Foucault », Foucault Studies, n° 11, 2011, p. 76-91.",
+        "kind": "secondary-academic",
+        "reference": "p. 82-91 · 10.22439/fs.v0i11.3207",
+        "url": "https://doi.org/10.22439/fs.v0i11.3207"
+      },
+      {
+        "label": "E. Cardin-Trudeau, A Realist Defence of Expansive Democracy: Reclaiming Mary Parker Follett for Democratic Theory, thèse de doctorat, University of Toronto, 2026.",
+        "kind": "secondary-academic",
+        "reference": "p. 178-187",
+        "url": "https://utoronto.scholaris.ca/bitstreams/1502d566-a418-43ee-9f3f-b8cf01803471/download"
+      },
+      {
+        "label": "M. Fiol, « Contrôler pour penser, penser pour contrôler. L'apport de Mary P. Follett », congrès Comptabilité et Connaissances, 2005.",
+        "kind": "francophone-reception",
+        "reference": "p. 9-10",
+        "url": "https://shs.hal.science/halshs-00581197v1"
+      }
+    ]
+  },
+  {
     "id": "precarite-des-trajectoires",
     "slug": "precarite-des-trajectoires",
     "title": "Précarité des trajectoires",
