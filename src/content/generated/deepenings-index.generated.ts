@@ -156,6 +156,7 @@ export const deepenedConceptIds: readonly ConceptId[] = [
   "travail-sale-et-division-morale-du-travail",
   "trois-etats-psychologiques-critiques",
   "trois-sigmas-arbitrage-de-cout",
+  "trois-types-de-domination-legitime",
   "valeur-comme-fait-psychologique",
   "zones-incertitude"
 ];
