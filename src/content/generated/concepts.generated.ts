@@ -5510,6 +5510,59 @@ export const generatedConcepts: Concept[] = [
     ]
   },
   {
+    "id": "trois-types-de-domination-legitime",
+    "slug": "trois-types-de-domination-legitime",
+    "title": "Les trois types de domination légitime",
+    "authorLabel": "Max Weber",
+    "hookQuestion": "Au nom de quoi une domination se prétend-elle légitime ?",
+    "shortExplanation": "Weber classe les dominations selon la légitimité revendiquée : règles légales, traditions sacrées ou charisme reconnu à une personne. Ces types idéaux sont rarement purs.",
+    "authors": [
+      "weber"
+    ],
+    "themes": [
+      "autorite-domination"
+    ],
+    "themeLabel": "Autorité et domination",
+    "attributionNote": "La typologie est de Max Weber seul, qui l'a exposée dans plusieurs textes ; elle est citée ici dans la version d'Économie et société, volume posthume de 1922. Le mot « charisme » n'est pas de lui : il dit l'emprunter au vocabulaire du christianisme ancien.",
+    "quotation": {
+      "text": "Toute domination cherche au contraire à éveiller et à entretenir la croyance en sa « légitimité ».",
+      "reference": "Max Weber, Wirtschaft und Gesellschaft, Tübingen, J. C. B. Mohr (Paul Siebeck), 1922, p. 122, chap. III, § 1",
+      "translationNote": "Traduit pour cette fiche, traduction non publiée"
+    },
+    "sources": [
+      {
+        "label": "Max Weber, Wirtschaft und Gesellschaft (Grundriss der Sozialökonomik, III. Abteilung), Tübingen, J. C. B. Mohr (Paul Siebeck), 1922.",
+        "kind": "primary",
+        "reference": "chap. III, § 1-2, p. 122-124",
+        "url": "https://archive.org/details/wirtschaftundges00webeuoft"
+      },
+      {
+        "label": "Max Weber, « Les trois types purs de la domination légitime », trad. Elisabeth Kauffmann, Sociologie, 5(3), 2014.",
+        "kind": "primary",
+        "reference": "p. 291-302 · 10.3917/socio.053.0291",
+        "url": "https://journals.openedition.org/sociologie/2387"
+      },
+      {
+        "label": "François Chazel, « La sociologie wébérienne de la domination », Revue européenne des sciences sociales, 57(1), 2019.",
+        "kind": "francophone-reception",
+        "reference": "p. 17-41 · 10.4000/ress.4883",
+        "url": "https://journals.openedition.org/ress/4883"
+      },
+      {
+        "label": "Yves Sintomer et Jérémie Gauthier, « Les types purs de la domination légitime : forces et limites d'une trilogie », Sociologie, 5(3), 2014.",
+        "kind": "francophone-reception",
+        "reference": "p. 319-333 · 10.3917/socio.053.0319",
+        "url": "https://journals.openedition.org/sociologie/2330"
+      },
+      {
+        "label": "Amanda R. Greene, « Legitimacy without Liberalism: A Defense of Max Weber's Standard of Political Legitimacy », Analyse & Kritik, 39(2), 2017.",
+        "kind": "secondary-academic",
+        "reference": "p. 295-323 · 10.1515/auk-2017-0017",
+        "url": "https://discovery.ucl.ac.uk/id/eprint/10040262/"
+      }
+    ]
+  },
+  {
     "id": "valeur-comme-fait-psychologique",
     "slug": "valeur-comme-fait-psychologique",
     "title": "La valeur comme fait psychologique",
