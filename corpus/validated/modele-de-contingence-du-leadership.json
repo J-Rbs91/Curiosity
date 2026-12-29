@@ -1,0 +1,98 @@
+{
+  "$schema": "../schema/carte.schema.json",
+  "id": "modele-de-contingence-du-leadership",
+  "slug": "modele-de-contingence-du-leadership",
+  "status": "VALIDATED",
+  "title": "Modèle de contingence du leadership",
+  "themes": [
+    "organisation-formelle-reelle"
+  ],
+  "domain": null,
+  "theme_labels": {
+    "organisation-formelle-reelle": "Organisation réelle vs organisation formelle"
+  },
+  "authors": [
+    {
+      "name": "Fred E. Fiedler",
+      "app_author_id": null
+    }
+  ],
+  "attribution_note": "Modèle signé du seul Fiedler dans un rapport de mai 1963, qui cite des descriptions antérieures de dimensions de groupe voisines (Cartwright et Zander, Hemphill, Schutz). L’opposition « orienté tâche » / « orienté relation » est la formule de présentations ultérieures.",
+  "quotation": {
+    "text": "[…] le type particulier de comportement du leader qui est efficace dépend du degré auquel la situation groupe-tâche où il opère est favorable.",
+    "reference": "Fred E. Fiedler, A Contingency Model for the Prediction of Leadership Effectiveness, Technical Report No. 10, Group Effectiveness Research Laboratory, University of Illinois, mai 1963.",
+    "locator": "p. 17, « A Theoretical Model of Group Effectiveness »",
+    "language": "fr",
+    "original_text": "The important point is that the particular type of leader behavior which is effective is contingent upon the favorableness of the group-task situation within which the leader operates.",
+    "original_language": "en",
+    "translation": {
+      "kind": "in-house",
+      "translator": "Traduction de travail (Curiosity)",
+      "edition": null
+    }
+  },
+  "hook": "Un même type de leader réussit-il dans toutes les situations ?",
+  "summary": "Fiedler postule que les leaders directifs réussissent mieux si la situation leur est très favorable ou très défavorable, les permissifs entre les deux. Modèle contesté.",
+  "sources": [
+    {
+      "label": "F. E. Fiedler, A Contingency Model for the Prediction of Leadership Effectiveness, Technical Report No. 10, Group Effectiveness Research Laboratory, University of Illinois, mai 1963.",
+      "kind": "primary",
+      "locator": "p. 1-46",
+      "doi_isbn": null,
+      "url": "https://archive.org/details/DTIC_AD0409275",
+      "consulted": "full-text"
+    },
+    {
+      "label": "S. C. Shiflett, The Contingency Model: Some Implications of Its Statistical and Methodological Properties, US Army Medical Research Laboratory, Fort Knox, 1972.",
+      "kind": "secondary-academic",
+      "locator": null,
+      "doi_isbn": null,
+      "url": "https://archive.org/details/DTIC_AD0750583",
+      "consulted": "full-text"
+    },
+    {
+      "label": "W. H. Hendrix, Contingency Approaches to Leadership: A Review and Synthesis, rapport AFHRL-TR-76-17, Air Force Human Resources Laboratory, juin 1976.",
+      "kind": "secondary-academic",
+      "locator": "p. 14-17 et 27-28",
+      "doi_isbn": null,
+      "url": "https://files.eric.ed.gov/fulltext/ED130013.pdf",
+      "consulted": "partial"
+    },
+    {
+      "label": "E. P. Crehan, A Meta-Analysis of Fiedler’s Contingency Model of Leadership Effectiveness, thèse d’Ed.D., University of British Columbia, 1984.",
+      "kind": "secondary-academic",
+      "locator": "p. ii-iii, 10-29, 67-72, 253-271",
+      "doi_isbn": "10.14288/1.0055775",
+      "url": "https://doi.org/10.14288/1.0055775",
+      "consulted": "partial"
+    }
+  ],
+  "review": {
+    "reviewer": "contrôle aveugle",
+    "date": "2026-12-29",
+    "attribution": "confirmee",
+    "quotation": "verbatim",
+    "sources": "resolvent",
+    "prose": "fidele",
+    "verdict": "PASS",
+    "rounds": 1,
+    "notes": [
+      "ATTRIBUTION. Ouvert l'OCR intégral du rapport (https://archive.org/download/DTIC_AD0409275/DTIC_AD0409275_djvu.txt). Page de titre : « A Contingency Model for the Prediction of Leadership Effectiveness / Fred E. Fiedler / Technical Report No. 10 / May, 1963 ». Osgood, Stolurow et Triandis n'y figurent que comme responsables du contrat ONR, pas comme auteurs. Le texte dit que les trois dimensions « have previously been described in similar terms by others » et cite Cartwright et Zander (1960), Hemphill (1950), Schutz : la note d'attribution est exacte. Le couple « task-oriented » / « relationship-oriented » n'est pas la terminologie du modèle dans ce rapport, qui oppose « controlling, managing, directive (low LPC) » à « permissive, considerate, passive (high LPC) » ; Hendrix (1976) emploie bien la formule task-/relationship-oriented.",
+      "CITATION. La phrase originale se lit mot pour mot juste après le repère « -17- », dans la section « A Theoretical Model of Group Effectiveness » (ouverte avant la p. 13 ; la section suivante commence p. 19). La traduction est déclarée, fidèle, et la coupe de « The important point is that » est signalée par […].",
+      "SOURCES. Fiedler 1963 : titre, numéro, date conformes, pagination jusqu'à -46-. Shiflett : OCR DTIC_AD0750583 ouvert, auteur, titre, Fort Knox, 17 août 1972 (rapport n° 996) conformes. Hendrix : PDF ERIC ED130013 ouvert, AFHRL-TR-76-17, juin 1976 ; le modèle de Fiedler est exposé à partir de la p. 14 et évalué p. 27 et suivante, conforme. Crehan : le site UBC oppose une vérification de navigateur (doi.org, open.library.ubc.ca et circle.ubc.ca essayés), mais DataCite et l'API UBC (https://oc-index.library.ubc.ca/collections/831/items/1.0055775) donnent la notice et le texte intégral : Doctor of Education - EdD, 1984, University of British Columbia. DataCite affiche 2010, date de mise en ligne, non une erreur de la carte. Sommaire compatible avec les pages annoncées ; pages 253-271 non relues une à une.",
+      "PROSE. Rapport 1963, p. 13 : les leaders « controlling, managing, and directive (low LPC) » « are better able to cope with group task conditions which are either very favorable or very unfavorable » ; les « permissive, considerate, passive (high LPC) » « tend to perform best under moderately favorable or unfavorable conditions ». Le résumé le rend exactement, et « postule » garde le statut d'hypothèse : l'appui empirique est fait de corrélations médianes, sans causalité affirmée par la carte.",
+      "PROSE, état de la recherche. « Modèle contesté » est exact et proportionné : Hendrix rapporte l'absence de validité prédictive selon Graen et al. (1970), l'échec dans six octants sur huit selon Ashour (1973), les réponses de Fiedler et de Chemers et Skrzypek (1972), et parle de « heated controversy ». Crehan (résumé) : « widely cited, yet highly controversial » ; validité « neither confirmed nor disconfirmed » faute de standardisation. Les synthèses plus favorables (Strube et Garcia, 1981 ; Peters, Hartke et Pohlmann, 1985) ne sont connues ici que par des tiers (Crehan, recherche web), articles originaux non ouverts ; elles confirment un débat et non une réfutation, ce que dit la carte.",
+      "Outil verify_reference : serveur documentary indisponible, donc non utilisé ; vérifications faites par accès direct."
+    ]
+  },
+  "notes": [
+    "Résumé, prédiction : p. 13, leaders « controlling, managing, and directive (low LPC) » mieux à même de faire face à des conditions « either very favorable or very unfavorable » ; leaders « permissive, considerate, passive (high LPC) » meilleurs « under moderately favorable or unfavorable conditions, i.e., in Octants IV, V, and VI ». « Leur est favorable » : favorable au leader, définition p. 3. La réussite est celle du groupe (p. 2, 13).",
+    "« Postule » : « predicated on the assumption » (résumé du rapport), « postulating » (p. 41). Soutien dit « preliminary » (résumé), classification « post hoc » (p. 30), validation supplémentaire « essential » (p. 42). Il s’agit de corrélations médianes, non d’effets causaux ; octant VI sans donnée, octant VII à .05 (p. 15).",
+    "« Modèle contesté » : critiques statistiques chez Shiflett (1972) ; « The predictive validity of Fiedler’s model is still in question » (Hendrix, 1976, p. 28) ; « can be neither confirmed nor disconfirmed » (Crehan, 1984, p. iii). Contesté ne veut pas dire réfuté : Shiflett juge prématuré de rejeter le modèle. Les lectures directes s’arrêtent à 1984.",
+    "Le type de leader est estimé par le score LPC, c’est-à-dire la façon dont il décrit la personne avec laquelle il a le moins bien travaillé (p. 11-12). Le score n’est pas nommé sur la carte, faute de place pour le définir. La prose compare des types de leaders et ne dit pas qu’un leader change de style selon la situation.",
+    "Citation : coupe initiale « The important point is that ». « Favorableness » est rendu par « degré auquel […] est favorable ». Aucune traduction française publiée trouvée.",
+    "Primaire : corps du texte lu en entier ; le tableau 2 (p. 20-29) n’a été lu sur l’image que pour la p. 20.",
+    "Non ouverts : Fiedler (1964 et 1967), Strube et Garcia (1981), Peters, Hartke et Pohlmann (1985), Schriesheim, Tepper et Tetrault (1994). Rien ne leur est attribué sur la carte. Luc (2017) et Pesqueux (2020), réception francophone lue partiellement, ne sont pas affichés : le premier vise les approches de contingence en général, le second se contredit sur l’adaptation du style."
+  ],
+  "dossier": null
+}

@@ -3161,6 +3161,50 @@ export const generatedConcepts: Concept[] = [
     ]
   },
   {
+    "id": "modele-de-contingence-du-leadership",
+    "slug": "modele-de-contingence-du-leadership",
+    "title": "Modèle de contingence du leadership",
+    "authorLabel": "Fred E. Fiedler",
+    "hookQuestion": "Un même type de leader réussit-il dans toutes les situations ?",
+    "shortExplanation": "Fiedler postule que les leaders directifs réussissent mieux si la situation leur est très favorable ou très défavorable, les permissifs entre les deux. Modèle contesté.",
+    "authors": [],
+    "themes": [
+      "organisation-formelle-reelle"
+    ],
+    "themeLabel": "Organisation réelle vs organisation formelle",
+    "attributionNote": "Modèle signé du seul Fiedler dans un rapport de mai 1963, qui cite des descriptions antérieures de dimensions de groupe voisines (Cartwright et Zander, Hemphill, Schutz). L’opposition « orienté tâche » / « orienté relation » est la formule de présentations ultérieures.",
+    "quotation": {
+      "text": "[…] le type particulier de comportement du leader qui est efficace dépend du degré auquel la situation groupe-tâche où il opère est favorable.",
+      "reference": "Fred E. Fiedler, A Contingency Model for the Prediction of Leadership Effectiveness, Technical Report No. 10, Group Effectiveness Research Laboratory, University of Illinois, mai 1963, p. 17, « A Theoretical Model of Group Effectiveness »",
+      "translationNote": "Traduit pour cette fiche, traduction non publiée"
+    },
+    "sources": [
+      {
+        "label": "F. E. Fiedler, A Contingency Model for the Prediction of Leadership Effectiveness, Technical Report No. 10, Group Effectiveness Research Laboratory, University of Illinois, mai 1963.",
+        "kind": "primary",
+        "reference": "p. 1-46",
+        "url": "https://archive.org/details/DTIC_AD0409275"
+      },
+      {
+        "label": "S. C. Shiflett, The Contingency Model: Some Implications of Its Statistical and Methodological Properties, US Army Medical Research Laboratory, Fort Knox, 1972.",
+        "kind": "secondary-academic",
+        "url": "https://archive.org/details/DTIC_AD0750583"
+      },
+      {
+        "label": "W. H. Hendrix, Contingency Approaches to Leadership: A Review and Synthesis, rapport AFHRL-TR-76-17, Air Force Human Resources Laboratory, juin 1976.",
+        "kind": "secondary-academic",
+        "reference": "p. 14-17 et 27-28",
+        "url": "https://files.eric.ed.gov/fulltext/ED130013.pdf"
+      },
+      {
+        "label": "E. P. Crehan, A Meta-Analysis of Fiedler’s Contingency Model of Leadership Effectiveness, thèse d’Ed.D., University of British Columbia, 1984.",
+        "kind": "secondary-academic",
+        "reference": "p. ii-iii, 10-29, 67-72, 253-271 · 10.14288/1.0055775",
+        "url": "https://doi.org/10.14288/1.0055775"
+      }
+    ]
+  },
+  {
     "id": "modele-demande-latitude-de-decision",
     "slug": "modele-demande-latitude-de-decision",
     "title": "Le modèle demande-latitude de décision",
