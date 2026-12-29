@@ -97,6 +97,7 @@ export const deepenedConceptIds: readonly ConceptId[] = [
   "mecanismes-de-l-objectif",
   "mesure-devenue-cible",
   "mobilite-et-segmentation-de-l-emploi",
+  "modele-de-contingence-du-leadership",
   "modele-du-fromage-suisse",
   "modele-exigences-ressources",
   "modele-mental-et-modele-de-simulation",

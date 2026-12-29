@@ -4567,6 +4567,68 @@ export const generatedDeepenings: Deepening[] = [
     ]
   },
   {
+    "conceptId": "modele-de-contingence-du-leadership",
+    "lead": [
+      "Une équipe de tir de missiles effectue un compte à rebours : la marche à suivre est fixée d’avance et presque aucun écart n’est permis. Un comité cherche des idées pour le pique-nique annuel : son responsable n’en sait pas plus que les autres, et il ne peut guère ordonner à quelqu’un de s’y prendre d’une manière précise. Ces deux exemples viennent de Fred Fiedler.",
+      "Dans un rapport de 1963, Fiedler postule que les comportements et attitudes du leader qui maximisent la performance du groupe dépendent de la situation groupe-tâche où le leader et son groupe opèrent. Son modèle vise surtout les groupes dont les membres doivent coopérer pour atteindre un but commun. La réussite dont il parle est celle du groupe dans sa tâche."
+    ],
+    "sections": [
+      {
+        "title": "Une situation favorable au leader",
+        "paragraphs": [
+          "Fiedler classe les situations selon la facilité qu’a le leader à faire exécuter la tâche par le groupe. C’est le sens qu’il donne à « favorable » : favorable au leader, dans sa position face au groupe. Le mot ne dit pas que l’équipe obtiendra de meilleurs résultats qu’une autre.",
+          "Trois éléments entrent dans ce classement. Le premier est la relation entre le leader et les membres : est-il accepté, choisi ? Le deuxième est la structure de la tâche, c’est-à-dire sa clarté : le but est-il net, y a-t-il une seule voie pour l’atteindre, peut-on vérifier que la décision était bonne ? Le troisième est le pouvoir attaché au poste : récompenses, sanctions, autorité appuyée par l’organisation. Le président d’un comité de bénévoles, qui en a peu, peut devoir passer par la persuasion.",
+          "Fiedler range ces éléments dans cet ordre d’importance, la relation d’abord, le pouvoir du poste en dernier. Il s’agit d’une hypothèse de départ. En coupant chacun en deux (relation bonne ou plutôt mauvaise, tâche structurée ou non, pouvoir fort ou faible), il obtient huit cases, qu’il appelle des octants. L’octant I réunit les trois atouts, l’octant VIII n’en a aucun. Il reconnaît que l’ordre des cases entre ces deux bouts pourrait être différent, et que traiter les trois éléments comme s’ils pesaient autant est presque certainement une simplification.",
+          "L’ordre d’importance est d’ailleurs discuté. Dans une étude de 1967, issue du même laboratoire, 141 étudiants ont décrit le comportement qu’ils attendaient du leader le plus efficace dans chacune des huit situations. Leurs réponses variaient surtout avec les relations et le pouvoir du poste, assez peu avec la structure de la tâche, que Fiedler plaçait en deuxième. Elles portent toutefois sur des attentes et ne mettent pas directement le modèle à l’épreuve."
+        ]
+      },
+      {
+        "title": "Le collègue avec qui l’on a le moins bien travaillé",
+        "paragraphs": [
+          "Pour caractériser le leader, Fiedler passe par un questionnaire. Il lui demande de penser à toutes les personnes avec qui il a travaillé, de choisir celle avec laquelle cela s’est le moins bien passé, puis de la noter sur une série d’échelles. La somme des notes donne le score LPC, pour least preferred co-worker, le collègue le moins apprécié. Ce collègue n’appartient généralement pas au groupe actuel, et le score ne dit rien de sa valeur : il renseigne sur le regard de celui qui le décrit.",
+          "Celui qui décrit ce collègue en termes assez favorables a un LPC élevé. Fiedler l’interprète comme un leader plutôt permissif, attentif aux sentiments des autres et aux bonnes relations dans le groupe. Un LPC bas signale à ses yeux un leader plutôt directif, qui contrôle et intervient, et qui se soucie davantage de la tâche que de la satisfaction. Le passage du questionnaire au comportement est donc une interprétation. Elle a d’ailleurs bougé : les auteurs de l’étude de 1967 notent que Fiedler insiste désormais sur les motivations du leader plutôt que sur ses conduites."
+        ]
+      },
+      {
+        "title": "Directifs aux extrémités, permissifs entre les deux",
+        "paragraphs": [
+          "Fiedler prédit que les leaders directifs, à LPC bas, réussissent mieux quand la situation leur est très favorable ou très défavorable, et que les leaders permissifs, à LPC élevé, réussissent mieux entre les deux. Le même type de leader se trouve ainsi associé à des situations opposées. Pour le cas très défavorable, il avance une explication : le groupe risque de se désagréger si l’intervention active et le contrôle du leader ne maintiennent pas les membres sur le travail à faire.",
+          "Entre les deux, le raisonnement change. Quand un leader accepté fait face à une tâche ambiguë, du genre de celle du pique-nique, une attitude permissive peut aider les membres à mieux participer et à apporter plus d’idées, qui mèneront peut-être à une bonne solution. Ces explications restent des interprétations : la première n’a pas été testée pour elle-même, et Fiedler formule la seconde au conditionnel.",
+          "Le modèle compare ainsi des types de leaders placés dans des situations différentes. Il ne décrit pas un bon leader qui serait directif le lundi et permissif le mardi selon les besoins : le score est traité comme une caractéristique de la personne."
+        ]
+      },
+      {
+        "title": "Ce que contiennent les huit cases",
+        "paragraphs": [
+          "La courbe de 1963 résume des corrélations entre le score LPC et la performance des groupes, tirées d’études déjà réalisées. Une corrélation négative signifie que les groupes dirigés par des leaders à LPC bas, les directifs, ont eu tendance à mieux réussir ; une corrélation positive, que l’avantage allait aux permissifs. Dans les octants I, II et III, les valeurs médianes sont négatives (−0,52, −0,58 et −0,41). Elles deviennent positives dans les octants IV et V (0,40 et 0,42). À l’autre bout, celle de l’octant VIII est de nouveau négative (−0,43).",
+          "L’octant VI, où Fiedler attend de meilleurs résultats des permissifs, ne contient aucune donnée. L’octant VII, juste à côté, donne une médiane de 0,05, soit pratiquement aucun lien entre le score et la performance. L’octant II ne repose que sur trois corrélations.",
+          "Les études existaient avant le classement, et Fiedler parle lui-même du caractère post hoc de celui-ci, établi après coup. Il ajoute quelques essais de validation, qu’il juge préliminaires, et tous ne vont pas dans son sens. Lors d’un exercice sur l’intégration raciale d’un ensemble de logements, les groupes dont l’atmosphère était mal notée contredisent la prédiction. Il juge très probable que cette tâche demandait un contrôle inhabituel, tout en admettant que les explications trouvées après coup sont toujours suspectes."
+        ]
+      },
+      {
+        "title": "Changer la situation, et ce que cela coûte peut-être",
+        "paragraphs": [
+          "Si la réussite dépend de l’accord entre un leader et une situation, on peut agir sur la situation. Fiedler prend le cas d’un leader à LPC élevé dans l’octant VIII : relations médiocres, tâche floue, peu de pouvoir. Il lui conseille de travailler ses relations avec le groupe. S’il y parvient, le groupe passe dans l’octant IV, où son style devrait mieux convenir. Fiedler n’écarte pas pour autant la formation : il envisage d’apprendre à un leader à modifier ses attitudes à mesure que la tâche avance, ou de changer de leader d’une phase à l’autre.",
+          "En 1972, Samuel Shiflett avertit que changer la situation pour l’accorder au style du leader peut dégrader la performance. Une corrélation dit quels leaders font mieux que les autres à l’intérieur d’une case ; elle ne dit pas à quel niveau se situent les résultats de cette case. Imaginons que les groupes placés dans une situation A obtiennent en moyenne 70 points, et ceux d’une situation B, 50. Un leader mal assorti à A peut y faire 65, et n’atteindre que 55 dans B, où il est pourtant au-dessus de la moyenne. Passer de A à B, pour s’accorder à son style, ferait baisser la performance."
+        ]
+      },
+      {
+        "title": "Des tests qui ne s’accordent pas",
+        "paragraphs": [
+          "Shiflett relève aussi que les échantillons de Fiedler comptent le plus souvent six à huit groupes, et que la plupart des corrélations ne sont pas statistiquement significatives. Il juge pourtant prématuré d’abandonner le modèle et demande des expériences mieux contrôlées. En 1976, William Hendrix, qui passe en revue les approches de ce genre, considère que la validité prédictive reste en question. Il rapporte aussi que, dans une étude, la fidélité du score LPC d’une passation à l’autre tombait à 0,31.",
+          "En 1984, la thèse d’Ellen Crehan rassemble 38 études et 249 corrélations. Parmi elles, 54 % vont dans le sens prédit et 46 % dans le sens opposé. La correspondance est presque complète dans les études militaires et presque nulle en milieu scolaire. Les conclusions des auteurs sont partagées elles aussi : 15 % annoncent un soutien complet, 63 % un soutien partiel, 22 % aucun.",
+          "Ce partage ne suffit pas à trancher, car les études sont trop hétérogènes pour que leurs données soient combinées. Tant qu’une standardisation n’aura pas été obtenue, conclut Crehan, la validité du modèle ne peut être ni confirmée ni infirmée."
+        ]
+      }
+    ],
+    "limits": [
+      "Le chapitre de Fiedler de 1964 et son livre de 1967, A Theory of Leadership Effectiveness, n’ont été atteints que par leur référence : aucune phrase sur leur contenu, et rien ne permet de dire que le rapport de 1963 est la toute première formulation du modèle.",
+      "Peters, Hartke et Pohlmann (1985) et Schriesheim, Tepper et Tetrault (1994) ne sont connus que par leur notice ; Strube et Garcia (1981) l’est seulement à travers Crehan. L’état du débat établi par lecture directe s’arrête à 1984 : ne pas écrire que la question a été tranchée depuis.",
+      "Hendrix (1976) et Crehan (1984) ont été lus en partie. Les pourcentages de Crehan viennent de son chapitre 10. L’étude sur la stabilité du LPC est rapportée par Hendrix.",
+      "Le tableau 2 du rapport de 1963 (p. 20-29) n’a été lu que pour la p. 20 : le détail étude par étude n’est pas utilisable. Les chiffres viennent du tableau 1 (p. 15) ; ce sont des associations médianes, qui n’autorisent aucune phrase sur un effet causal du style. L’exemple chiffré des situations A et B est inventé. Les passages relevés n’expliquent pas l’avantage des directifs en situation très favorable : ne pas proposer de mécanisme pour ce cas."
+    ]
+  },
+  {
     "conceptId": "modele-du-fromage-suisse",
     "lead": [
       "Dans un hôpital, une erreur de médicament doit franchir plusieurs obstacles avant d’atteindre quelqu’un : l’étiquette du flacon, la prescription relue, le contrôle fait au moment d’injecter, parfois un logiciel qui refuse une dose aberrante. Chacun de ces obstacles arrête, tous les jours, des erreurs dont personne n’entendra jamais parler. Et pourtant, de loin en loin, quelque chose passe. La question qui vient alors est presque toujours la même : qui s’est trompé ? Elle a un défaut. Elle s’arrête au dernier maillon, celui qui tenait la seringue, et elle ne demande rien aux protections d’avant, qui n’ont pas arrêté l’erreur non plus.",
