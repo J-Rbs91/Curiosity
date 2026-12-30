@@ -3647,6 +3647,45 @@ export const generatedConcepts: Concept[] = [
     ]
   },
   {
+    "id": "niveaux-de-la-culture-organisationnelle",
+    "slug": "niveaux-de-la-culture-organisationnelle",
+    "title": "Niveaux de la culture organisationnelle",
+    "authorLabel": "Edgar H. Schein",
+    "hookQuestion": "Les valeurs qu'une organisation affiche disent-elles toute sa culture ?",
+    "shortExplanation": "Selon Schein, sous les artefacts visibles et les valeurs affichées, l'essence de la culture tient à des évidences non discutées. Modèle théorique, proposé sans test.",
+    "authors": [],
+    "themes": [
+      "organisation-formelle-reelle"
+    ],
+    "themeLabel": "Organisation réelle vs organisation formelle",
+    "attributionNote": "Modèle signé du seul Schein, lu ici dans un rapport de mars 1983. Schein indique l'avoir d'abord publié dans un article de 1981. Il reprend à Kluckhohn et Strodtbeck (1961) les catégories d'hypothèses de base ; la notion de culture d'organisation ne lui appartient pas en propre.",
+    "quotation": {
+      "text": "En rester au niveau des artefacts ou des valeurs, c'est traiter des manifestations de la culture, mais non de son essence véritable.",
+      "reference": "Edgar H. Schein, Organizational Culture: A Dynamic Model, Interim Technical Report TR-ONR-13, Sloan School of Management, Massachusetts Institute of Technology, mars 1983, p. 6, « Pattern of Basic Assumptions »",
+      "translationNote": "Traduit pour cette fiche, traduction non publiée"
+    },
+    "sources": [
+      {
+        "label": "E. H. Schein, Organizational Culture: A Dynamic Model, Interim Technical Report TR-ONR-13, Sloan School of Management, Massachusetts Institute of Technology, mars 1983.",
+        "kind": "primary",
+        "reference": "p. 1-29",
+        "url": "https://archive.org/details/DTIC_ADA126613"
+      },
+      {
+        "label": "E. H. Schein, The Role of the Founder in the Creation of Organizational Culture, Technical Report TR-ONR-12, Sloan School of Management, Massachusetts Institute of Technology, mars 1983.",
+        "kind": "primary",
+        "reference": "p. 1-34",
+        "url": "https://archive.org/details/DTIC_ADA126356"
+      },
+      {
+        "label": "S. Ybema, D. Yanow et I. Sabelis, introduction à Organizational Culture, vol. 1, 2011 (manuscrit déposé, Vrije Universiteit Amsterdam).",
+        "kind": "secondary-academic",
+        "reference": "p. 4-8 du manuscrit",
+        "url": "https://research.vu.nl/ws/files/2910775/Yanow%20Ybema%20Organizational%20Culture%20Introduction.pdf"
+      }
+    ]
+  },
+  {
     "id": "niveaux-de-rationalite-economique",
     "slug": "niveaux-de-rationalite-economique",
     "title": "Niveaux de rationalité économique",
