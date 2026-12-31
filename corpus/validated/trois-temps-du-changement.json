@@ -1,0 +1,91 @@
+{
+  "$schema": "../schema/carte.schema.json",
+  "id": "trois-temps-du-changement",
+  "slug": "trois-temps-du-changement",
+  "status": "VALIDATED",
+  "title": "Dégel, mouvement et gel des normes de groupe",
+  "themes": [
+    "changement-organisationnel"
+  ],
+  "domain": null,
+  "theme_labels": {
+    "changement-organisationnel": "Changement organisationnel"
+  },
+  "authors": [
+    {
+      "name": "Kurt Lewin",
+      "app_author_id": null
+    }
+  ],
+  "attribution_note": "Kurt Lewin signe seul l'article de 1947 où une section s'intitule « Changing as Three Steps: Unfreezing, Moving, and Freezing of Group Standards » (Human Relations, vol. 1, n° 1, p. 34-35). La formule courante « unfreeze, change, refreeze » n'est pas la sienne : il écrit « freezing » (gel) et non « refreezing » (regel), et parle de normes de groupe. Sa transformation en modèle de conduite du changement en entreprise est postérieure à sa mort. Les historiens divergent sur la suite : pour Cummings, Bridgman et Brown (2016), Lewin n'a jamais élaboré un tel modèle ; pour Burnes (2020), les trois termes résument une approche mûrie depuis les années 1920.",
+  "quotation": {
+    "text": "Un changement réussi inclut donc trois aspects : dégeler (si nécessaire) le niveau actuel L1, passer au nouveau niveau L2 et y geler la vie du groupe.",
+    "reference": "Kurt Lewin, « Frontiers in Group Dynamics: Concept, Method and Reality in Social Science; Social Equilibria and Social Change », Human Relations, vol. 1, n° 1, 1947, p. 5-41, DOI 10.1177/001872674700100103",
+    "locator": "p. 35 (section D.6, « Changing as Three Steps: Unfreezing, Moving, and Freezing of Group Standards », ouverte p. 34)",
+    "language": "fr",
+    "original_text": "A successful change includes therefore three aspects: unfreezing (if necessary) the present level L1, moving to the new level L2, and freezing group life on the new level.",
+    "original_language": "en",
+    "translation": {
+      "kind": "in-house",
+      "translator": "Traduction de l'agent lecteur (Curiosity). Phrase entière, sans coupe. L1 et L2 sont en exposant dans l'original. « on the new level », répété en anglais, est rendu par « y » pour tenir sous 150 caractères. « Freezing » est rendu par « geler », jamais par « regeler » : Lewin n'écrit pas « refreezing ». Les gérondifs anglais deviennent des infinitifs. La traduction française publiée du texte n'a pas été consultée.",
+      "edition": null
+    }
+  },
+  "hook": "Pourquoi un groupe poussé à faire mieux revient-il souvent à son niveau d'avant ?",
+  "summary": "Pour Lewin, changer un groupe peut se penser ainsi : dégeler au besoin son niveau de conduite, le déplacer, geler le nouveau. Son article ne teste pas cette séquence.",
+  "sources": [
+    {
+      "label": "Kurt Lewin, « Frontiers in Group Dynamics: Concept, Method and Reality in Social Science; Social Equilibria and Social Change », Human Relations, vol. 1, n° 1, 1947, p. 5-41.",
+      "kind": "primary",
+      "locator": "p. 34-38",
+      "doi_isbn": "10.1177/001872674700100103",
+      "url": "https://doi.org/10.1177/001872674700100103",
+      "consulted": "full-text"
+    },
+    {
+      "label": "Stephen Cummings, Todd Bridgman et Kenneth G. Brown, « Unfreezing change as three steps: Rethinking Kurt Lewin's legacy for change management », Human Relations, vol. 69, n° 1, 2016, p. 33-60.",
+      "kind": "secondary-academic",
+      "locator": "p. 33-60",
+      "doi_isbn": "10.1177/0018726715577707",
+      "url": "https://doi.org/10.26686/wgtn.12735968",
+      "consulted": "full-text"
+    },
+    {
+      "label": "Bernard Burnes, « The Origins of Lewin's Three-Step Model of Change », The Journal of Applied Behavioral Science, vol. 56, n° 1, 2020, p. 32-59.",
+      "kind": "secondary-academic",
+      "locator": "p. 32-59",
+      "doi_isbn": "10.1177/0021886319892685",
+      "url": "https://doi.org/10.1177/0021886319892685",
+      "consulted": "partial"
+    }
+  ],
+  "review": {
+    "reviewer": "contrôle aveugle",
+    "date": "2026-12-31",
+    "attribution": "confirmee",
+    "quotation": "verbatim",
+    "sources": "resolvent",
+    "prose": "fidele",
+    "verdict": "PASS",
+    "rounds": 1,
+    "notes": [
+      "ATTRIBUTION. Ouvert : scan complet de l'article de Lewin (1947, p. 5-41, 37 pages plus couverture SAGE), https://lchc.ucsd.edu/MCA/Mail/xmcamail.2013_07.dir/pdfeF83xvxgaM.pdf ; pages 30 à 38 lues en image. Lewin est seul signataire. P. 34, partie D « The Creation of Permanent Changes » (ouverte p. 32), sous-section 6 : « Changing as Three Steps: Unfreezing, Moving, and Freezing of Group Standards ». La note d'attribution distingue à juste titre ce passage du modèle managérial ultérieur.",
+      "CITATION. P. 35 : « A successful change includes therefore three aspects: unfreezing (if necessary) the present level L1, moving to the new level L2, and freezing group life on the new level. » Identique à original_text ; exposants aplatis, ce qui est déclaré. Phrase entière, traduction maison déclarée et fidèle.",
+      "SOURCES. Les trois DOI résolvent (verify_reference, conclusive: true). Écarts d'année 2015/2016 (Cummings et al.) et 2019/2020 (Burnes) : la notice porte la mise en ligne, la fiche l'année du numéro ; la référence 56 (1), p. 32-59 est imprimée en tête du manuscrit de Burnes. Pages SAGE en 403 : textes lus en version acceptée (docx du dépôt de Wellington, 12735968 ; PDF du dépôt STORRE de Stirling, handle 1893/30461). La pagination imprimée de ces deux articles n'a donc pas été vérifiée page à page.",
+      "DIVERGENCE HISTORIQUE. Cummings et al., résumé : « he never developed such a model and it took form after his death » ; corps du texte : « Lewin never wrote 'refreezing' anywhere ». Burnes, conclusion : « a well-developed approach to change based on work begun in the 1920s ». La note rend les deux positions exactement.",
+      "PROSE, hook. P. 34 : « A change toward a higher level of group performance is frequently short lived; after a 'shot in the arm,' group life soon returns to the previous level. » Le « souvent » est porté par Lewin ; c'est chez lui un constat affirmé sans données à cet endroit.",
+      "PROSE, summary. « peut se penser ainsi » reprend la p. 36 : « a planned social change may be thought of as composed of unfreezing, change of level, and freezing on the new level ». « au besoin » rend « if necessary ». « Son article ne teste pas cette séquence » est exact : les expériences des p. 35-38 comparent la décision de groupe à la conférence, à l'instruction individuelle ou à la simple demande, non les trois temps. Cummings et al. : « no empirical evidence is provided or graphical illustration given of CATS ». Objection examinée : Burnes écrit que Lewin ne présente pas l'idée comme « untested », au vu des exemples donnés ; il ne montre pas pour autant un test de la séquence.",
+      "NON ATTEINT. Stouten, Rousseau et De Cremer (2018, revue des modèles de changement) : copie Aalto demandée, fichier rendu non lisible comme PDF ; contenu non utilisé. OpenAlex et Semantic Scholar en 429 ; la recherche francophone MCP n'a rien rendu, ce qui n'établit aucun silence de la littérature. La traduction française publiée de Lewin n'a pas été consultée."
+    ]
+  },
+  "dossier": null,
+  "notes": [
+    "TERMES. Lewin écrit « freezing » (gel). « Refreezing » (regel) est absent de l'article de 1947 ; selon Cummings, Bridgman et Brown (2016), il apparaît chez Festinger en 1950 puis, en management, chez Schein en 1961, qui remplace aussi « moving » par « changing ». « Unfreeze, change, refreeze » n'est donc pas la formule de Lewin.",
+    "DÉSACCORD NON TRANCHÉ. Pour Cummings, Bridgman et Brown (2016), Lewin n'a pas élaboré de modèle en trois étapes ; pour Burnes (2020), les trois termes résument une approche travaillée depuis les années 1920. Le résumé ne parle pas de « modèle ».",
+    "PORTÉE. Les expériences de 1947 comparent la décision de groupe à une conférence ou à une instruction individuelle, sans tester la séquence dégel, mouvement, gel. Pour le lait, la mesure est déclarative ; ni effectifs ni tests statistiques ne sont donnés. Aucune synthèse quantitative testant la séquence n'a été lue.",
+    "PAS DE RECETTE. Lewin écarte tout remède breveté et prévient que des dirigeants pressés de relever la production par des décisions de groupe risquent l'échec (p. 36). Le texte porte sur des groupes et des conduites sociales, non sur une méthode de conduite du changement en entreprise.",
+    "CATHARSIS. Lewin l'attribue à Allport, pour le cas particulier des préjugés (p. 35) : ni étape générale du dégel, ni idée de Lewin.",
+    "ACCÈS. Burnes (2020) a été lu en partie dans la version acceptée déposée à l'University of Stirling, la partie sur la théorie du champ (p. 6-19 du manuscrit) n'ayant pas été lue. Cummings et al. ont été lus dans le manuscrit d'auteur, sans la pagination de la revue.",
+    "SOURCE NON RETENUE. Faulx et al. (2019), lus partiellement, attestent les équivalents français mais attribuent à Lewin « unfreeze, change, refreeze », attribution contestée par Cummings et al."
+  ]
+}

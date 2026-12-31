@@ -5593,6 +5593,45 @@ export const generatedConcepts: Concept[] = [
     ]
   },
   {
+    "id": "trois-temps-du-changement",
+    "slug": "trois-temps-du-changement",
+    "title": "Dégel, mouvement et gel des normes de groupe",
+    "authorLabel": "Kurt Lewin",
+    "hookQuestion": "Pourquoi un groupe poussé à faire mieux revient-il souvent à son niveau d'avant ?",
+    "shortExplanation": "Pour Lewin, changer un groupe peut se penser ainsi : dégeler au besoin son niveau de conduite, le déplacer, geler le nouveau. Son article ne teste pas cette séquence.",
+    "authors": [],
+    "themes": [
+      "changement-organisationnel"
+    ],
+    "themeLabel": "Changement organisationnel",
+    "attributionNote": "Kurt Lewin signe seul l'article de 1947 où une section s'intitule « Changing as Three Steps: Unfreezing, Moving, and Freezing of Group Standards » (Human Relations, vol. 1, n° 1, p. 34-35). La formule courante « unfreeze, change, refreeze » n'est pas la sienne : il écrit « freezing » (gel) et non « refreezing » (regel), et parle de normes de groupe. Sa transformation en modèle de conduite du changement en entreprise est postérieure à sa mort. Les historiens divergent sur la suite : pour Cummings, Bridgman et Brown (2016), Lewin n'a jamais élaboré un tel modèle ; pour Burnes (2020), les trois termes résument une approche mûrie depuis les années 1920.",
+    "quotation": {
+      "text": "Un changement réussi inclut donc trois aspects : dégeler (si nécessaire) le niveau actuel L1, passer au nouveau niveau L2 et y geler la vie du groupe.",
+      "reference": "Kurt Lewin, « Frontiers in Group Dynamics: Concept, Method and Reality in Social Science; Social Equilibria and Social Change », Human Relations, vol. 1, n° 1, 1947, p. 5-41, DOI 10.1177/001872674700100103, p. 35 (section D.6, « Changing as Three Steps: Unfreezing, Moving, and Freezing of Group Standards », ouverte p. 34)",
+      "translationNote": "Traduit pour cette fiche, traduction non publiée"
+    },
+    "sources": [
+      {
+        "label": "Kurt Lewin, « Frontiers in Group Dynamics: Concept, Method and Reality in Social Science; Social Equilibria and Social Change », Human Relations, vol. 1, n° 1, 1947, p. 5-41.",
+        "kind": "primary",
+        "reference": "p. 34-38 · 10.1177/001872674700100103",
+        "url": "https://doi.org/10.1177/001872674700100103"
+      },
+      {
+        "label": "Stephen Cummings, Todd Bridgman et Kenneth G. Brown, « Unfreezing change as three steps: Rethinking Kurt Lewin's legacy for change management », Human Relations, vol. 69, n° 1, 2016, p. 33-60.",
+        "kind": "secondary-academic",
+        "reference": "10.1177/0018726715577707",
+        "url": "https://doi.org/10.26686/wgtn.12735968"
+      },
+      {
+        "label": "Bernard Burnes, « The Origins of Lewin's Three-Step Model of Change », The Journal of Applied Behavioral Science, vol. 56, n° 1, 2020, p. 32-59.",
+        "kind": "secondary-academic",
+        "reference": "10.1177/0021886319892685",
+        "url": "https://doi.org/10.1177/0021886319892685"
+      }
+    ]
+  },
+  {
     "id": "trois-types-de-domination-legitime",
     "slug": "trois-types-de-domination-legitime",
     "title": "Les trois types de domination légitime",
