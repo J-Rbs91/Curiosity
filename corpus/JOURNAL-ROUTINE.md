@@ -3016,3 +3016,11 @@ septième fois.
 - Approfondissement : `FACTCHECK_PASS` 84/84 après deux boucles de correction (C011, C023, C024, C059, C078 puis C017, C054, tous par retrait ou resserrement), audit pédagogique `PEDAGOGY_PASS`, style `STYLE_PASS` (2 occurrences relevées, sous le seuil).
 - Pistes écartées : contrat psychologique, justice organisationnelle, job crafting, silence organisationnel, conflit de tâche, burnout (primaires fermées) ; routines organisationnelles (Feldman & Pentland 2003, dépôt eScholarship refusant un client sans navigateur, non contourné) ; pensée de groupe (copie d'archive non institutionnelle, périmètre à trancher) ; différenciation-intégration et dépendance aux ressources (prêt numérique restreint).
 - Anomalie : `corpus-orchestrator` n'a pas l'outil de délégation ; la chaîne a été pilotée depuis la session principale.
+
+## 2026-12-31 : nouvelle carte `trois-temps-du-changement`
+
+- Mission A : piste retenue après scout, `trois-temps-du-changement` (Lewin, *Human Relations* 1(1), 1947, p. 34-36, thème `changement-organisationnel`). Primaire en texte intégral (scan OCR, p. 5 et 34-36 contrôlées sur fac-similé), Cummings, Bridgman & Brown 2016 en texte intégral (manuscrit d'auteur), Burnes 2020 en partiel. Contrôleur aveugle `PASS` au tour 1.
+- Approfondissement : `FACTCHECK_PASS` 59/59 après deux boucles de correction factuelle (C001, C023, C043, C054, C058 puis C021, C025) et deux boucles pédagogie/style (`PEDAGOGY_FAIL`/`STYLE_FAIL` au premier audit, 3 retraits au second) ; audit final `PEDAGOGY_PASS`, `STYLE_PASS` (2 occurrences, sous le seuil).
+- Pistes écartées ou en réserve : Fayol (unité de commandement, passerelle ; texte intégral FR/EN ouvert, non instruit), Follett (intégration ; recouvre `pouvoir-avec-et-pouvoir-sur`), Münsterberg (risque de doublon avec les cartes d'aptitude), Gantt (non lu). Tuckman, Latané, Janis : aucun accès libre trouvé. Cyert & March : prêt numérique restreint.
+- File restante : 10 cartes validées sans approfondissement (liste de `npm run corpus:deepen`).
+- Anomalie : `corpus-orchestrator` n'a pas l'outil de délégation, la chaîne a été pilotée depuis la session principale ; `package-lock.json` modifié avant la routine, non commité ; la branche imposée est `j.rbs/eloquent-carson-iuthyz`, non `routine/corpus-…`.
