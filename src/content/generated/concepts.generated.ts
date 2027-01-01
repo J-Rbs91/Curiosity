@@ -5685,6 +5685,55 @@ export const generatedConcepts: Concept[] = [
     ]
   },
   {
+    "id": "unite-de-commandement",
+    "slug": "unite-de-commandement",
+    "title": "Unité de commandement",
+    "authorLabel": "Henri Fayol",
+    "hookQuestion": "Que se passe-t-il quand deux chefs donnent des ordres à la même personne ?",
+    "shortExplanation": "Fayol prescrit qu'un agent ne reçoive, pour une action, d'ordres que d'un seul chef : sinon, dit-il, le trouble s'installe. Règle d'expérience, sans enquête à l'appui.",
+    "authors": [],
+    "themes": [
+      "organisation-formelle-reelle"
+    ],
+    "themeLabel": "Organisation réelle vs organisation formelle",
+    "attributionNote": "Henri Fayol signe seul Administration industrielle et générale, où l'unité de commandement est le quatrième de quatorze principes. Il ne l'a pas inventée : Taylor décrit déjà, pour la combattre, la conviction « fortement enracinée » (traduction citée par Fayol) qu'aucun ouvrier ne peut travailler sous deux chefs, et Fayol lui-même cite en 1908 le proverbe selon lequel nul ne peut servir deux maîtres. Ce qui lui revient ici est la formulation, le rang de principe et l'analyse de la « dualité de commandement ».",
+    "quotation": {
+      "text": "Pour une action quelconque, un agent ne doit recevoir des ordres que d'un seul chef.",
+      "reference": "Henri Fayol, Administration industrielle et générale. Prévoyance, organisation, commandement, coordination, contrôle, Paris, H. Dunod et E. Pinat, 1917 (extrait du Bulletin de la Société de l'Industrie Minérale, 3e livraison de 1916), p. 31 (2e partie, chap. Ier, « Principes généraux d'administration », 4° Unité de commandement)"
+    },
+    "sources": [
+      {
+        "label": "Henri Fayol, Administration industrielle et générale. Prévoyance, organisation, commandement, coordination, contrôle, Paris, H. Dunod et E. Pinat, 1917.",
+        "kind": "primary",
+        "reference": "p. 25-56, 88-99",
+        "url": "https://archive.org/details/fayol"
+      },
+      {
+        "label": "Frederick W. Taylor, Shop Management, 1911.",
+        "kind": "primary",
+        "url": "https://www.gutenberg.org/ebooks/6464"
+      },
+      {
+        "label": "Daniel A. Wren, Arthur G. Bedeian et John D. Breeze, « The foundations of Henri Fayol's administrative theory », Management Decision, vol. 40, n° 9, 2002, p. 906-918.",
+        "kind": "secondary-academic",
+        "reference": "p. 912-914 · 10.1108/00251740210441108",
+        "url": "https://doi.org/10.1108/00251740210441108"
+      },
+      {
+        "label": "Herbert A. Simon, « The Proverbs of Administration », Public Administration Review, vol. 6, n° 1, 1946, p. 53-67.",
+        "kind": "secondary-academic",
+        "reference": "p. 54-56",
+        "url": "https://web.pdx.edu/~stipakb/download/PA511/HerbertSimon-ProverbsOfAdministration.pdf"
+      },
+      {
+        "label": "Ion Georgiou, « A blast at the past: an inquiry into Herbert Simon's arguments against the principles », Public Administration, vol. 91, n° 4, 2013, p. 1015-1034.",
+        "kind": "secondary-academic",
+        "reference": "p. 1020-1023 · 10.1111/padm.12001",
+        "url": "https://doi.org/10.1111/padm.12001"
+      }
+    ]
+  },
+  {
     "id": "valeur-comme-fait-psychologique",
     "slug": "valeur-comme-fait-psychologique",
     "title": "La valeur comme fait psychologique",
