@@ -137,6 +137,7 @@ export const deepenedConceptIds: readonly ConceptId[] = [
   "resilience-fondee-sur-les-ressources",
   "retroaction-et-automatisation",
   "savoir-ouvrier-mis-en-regles",
+  "securite-psychologique",
   "seuil-d-insatisfaction-salariale",
   "seuils-de-rupture-et-d-ajustement",
   "sexe-des-operateurs",
