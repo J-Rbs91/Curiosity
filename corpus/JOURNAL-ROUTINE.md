@@ -3024,3 +3024,10 @@ septième fois.
 - Pistes écartées ou en réserve : Fayol (unité de commandement, passerelle ; texte intégral FR/EN ouvert, non instruit), Follett (intégration ; recouvre `pouvoir-avec-et-pouvoir-sur`), Münsterberg (risque de doublon avec les cartes d'aptitude), Gantt (non lu). Tuckman, Latané, Janis : aucun accès libre trouvé. Cyert & March : prêt numérique restreint.
 - File restante : 10 cartes validées sans approfondissement (liste de `npm run corpus:deepen`).
 - Anomalie : `corpus-orchestrator` n'a pas l'outil de délégation, la chaîne a été pilotée depuis la session principale ; `package-lock.json` modifié avant la routine, non commité ; la branche imposée est `j.rbs/eloquent-carson-iuthyz`, non `routine/corpus-…`.
+
+## 2027-01-02 : approfondissement `securite-psychologique`, un texte écarté
+
+- `securite-psychologique` (file rang 1, `DEEP_MISSING`, carte la plus ancienne sans approfondissement) : `CREATE_DEEP`. `FACTCHECK_PASS` 68/68 au troisième gate (C073 retiré au deuxième ; les phrases plus fortes que les appuis avaient été resserrées avant le premier), `PEDAGOGY_PASS`, `STYLE_PASS` (1 occurrence) par un auditeur distinct du rédacteur, sur le SHA livré.
+- `unite-de-commandement` : `BLOCKED` (texte non livré). Quatre gates : C007 puis C001 et C062 refusés après les deux corrections factuelles autorisées ; le verdict de C001 avait pourtant été SUPPORTED sur un texte identique au tour précédent. Aucun approfondissement publié. Reprise : une rédaction neuve, lead plus sobre (pas de vignette inventée, pas de prénoms absents des sources), ou une étude Sahlmueller 2022 ajoutée aux sources de la carte.
+- Mission ÉTENDRE non tentée : budget consommé par les deux approfondissements. Restent 10 cartes sans approfondissement.
+- Anomalie : `corpus-orchestrator` n'a pas l'outil de délégation, chaîne pilotée depuis la session principale ; `package-lock.json` modifié avant la routine, non commité ; branche imposée `j.rbs/eloquent-carson-h5ec5r`.
